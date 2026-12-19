@@ -1,0 +1,377 @@
+{
+ "case_id": "case_605",
+ "as_of": "2026-12-17",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_15"
+   },
+   "returned": [
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_605"
+   },
+   "returned": [
+    "scope_1053",
+    "scope_1054"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_15"
+   },
+   "returned": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1053",
+     "scope_1054"
+    ]
+   },
+   "returned": [
+    "delivery_1917",
+    "delivery_1918",
+    "delivery_1919"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1917",
+    "as_of": "2026-12-17"
+   },
+   "returned": [
+    "outcome-report_4030",
+    "outcome-report_4035",
+    "outcome-report_4029"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1917",
+    "metric": "stock_related_cancellation_rate",
+    "as_of": "2026-12-17"
+   },
+   "returned": [
+    "secondary-report_1986"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1917",
+    "as_of": "2026-12-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1918",
+    "as_of": "2026-12-17"
+   },
+   "returned": [
+    "outcome-report_4032",
+    "outcome-report_4031"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1918",
+    "metric": "stock_related_cancellation_rate",
+    "as_of": "2026-12-17"
+   },
+   "returned": [
+    "secondary-report_1987"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1918",
+    "as_of": "2026-12-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1919",
+    "as_of": "2026-12-17"
+   },
+   "returned": [
+    "outcome-report_4034",
+    "outcome-report_4033"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1919",
+    "metric": "stock_related_cancellation_rate",
+    "as_of": "2026-12-17"
+   },
+   "returned": [
+    "secondary-report_1988"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1919",
+    "as_of": "2026-12-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1053",
+    "as_of": "2026-12-17"
+   },
+   "returned": [
+    "ad-limit_466",
+    "ad-limit_467"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1054",
+    "as_of": "2026-12-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1917",
+     "delivery_1918",
+     "delivery_1919"
+    ],
+    "as_of": "2026-12-17"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_67",
+   "scope": {
+    "scope_id": "scope_1053"
+   },
+   "spend_usd": 1060.36,
+   "qualifying_outcomes": 140,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 7.57,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "stock_related_cancellation_rate",
+    "value": 4.65,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    28,
+    602
+   ],
+   "_deliveries": [
+    "delivery_1917"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4030"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1986"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_68",
+   "scope": {
+    "scope_id": "scope_1053"
+   },
+   "spend_usd": 1060.36,
+   "qualifying_outcomes": 224,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.73,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "stock_related_cancellation_rate",
+    "value": 5.45,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    42,
+    770
+   ],
+   "_deliveries": [
+    "delivery_1918"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4032"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1987"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_68",
+   "scope": {
+    "scope_id": "scope_1054"
+   },
+   "spend_usd": 1126.58,
+   "qualifying_outcomes": 98,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 11.5,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "stock_related_cancellation_rate",
+    "value": 5.88,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    56,
+    952
+   ],
+   "_deliveries": [
+    "delivery_1919"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4034"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1988"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_68",
+   "scope_id": "scope_1053",
+   "funded": 72,
+   "reason": "funded in rank order; scope cap 72, ad limit ad-limit_467 72",
+   "limit_id": "ad-limit_467"
+  },
+  {
+   "ad_variant_id": "ad_67",
+   "scope_id": "scope_1053",
+   "funded": 0,
+   "reason": "scope cap already used"
+  },
+  {
+   "ad_variant_id": "ad_68",
+   "scope_id": "scope_1054",
+   "funded": 35,
+   "reason": "funded in rank order; scope cap 35",
+   "limit_id": null
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [
+   "fixed reference time for the 6.0s video of ad_68: '01:20–02:30' -> '00:01.2–00:02.3'"
+  ],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_68",
+     "element": "visual_details",
+     "proposed_change": "Keep the animated holiday party scene featuring dancing people and reindeer with Red Bull Zero and Red Bull The Pink Edition cans.",
+     "reference": "01:20–02:30",
+     "reason": "Ad_68 successfully drove 224 qualifying outcomes at 4.73 USD cost per outcome in scope_1053 while keeping the secondary cancellation rate at 5.45 percent, well within the 8 percent limit.",
+     "source_id": "ad_68"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates 72 USD to ad_68 in scope_1053 and 35 USD to ad_68 in scope_1054, totaling 107 USD with an unallocated budget of 38 USD, strictly following the settled budget split. Ad_68 achieves a lower cost per outcome of 4.73 USD in scope_1053 compared to ad_67 which has 7.57 USD. Stock-related cancellation rates for ad_68 remain within the secondary limit of 8 percent at 5.45 percent in scope_1053 and 5.88 percent in scope_1054. Unfunded options like ad_67 were skipped due to scope caps and higher cost per outcome. Evidence showing a lower cost per outcome and maintained cancellation rates would change the plan.",
+   "evidence": [
+    {
+     "source_id": "ad_68",
+     "detail": "Ad_68 achieved 224 outcomes at 4.73 USD per outcome with a 5.45 percent stock-related cancellation rate in scope_1053."
+    },
+    {
+     "source_id": "ad_67",
+     "detail": "Ad_67 achieved 140 outcomes at 7.57 USD per outcome with a 4.65 percent stock-related cancellation rate in scope_1053."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_68",
+   "scope": {
+    "scope_id": "scope_1053"
+   },
+   "allocation_usd": 72
+  },
+  {
+   "ad_variant_id": "ad_68",
+   "scope": {
+    "scope_id": "scope_1054"
+   },
+   "allocation_usd": 35
+  }
+ ],
+ "unallocated_budget_usd": 38
+}

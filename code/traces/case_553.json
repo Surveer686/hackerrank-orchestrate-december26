@@ -1,0 +1,316 @@
+{
+ "case_id": "case_553",
+ "as_of": "2026-11-15",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned": [
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_553"
+   },
+   "returned": [
+    "scope_615",
+    "scope_616"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_615",
+     "scope_616"
+    ]
+   },
+   "returned": [
+    "delivery_1251",
+    "delivery_1252",
+    "delivery_1253"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1251",
+    "as_of": "2026-11-15"
+   },
+   "returned": [
+    "outcome-report_2623",
+    "outcome-report_2624"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1251",
+    "metric": "workflow_verification_failure_rate",
+    "as_of": "2026-11-15"
+   },
+   "returned": [
+    "secondary-report_1320"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1251",
+    "as_of": "2026-11-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1252",
+    "as_of": "2026-11-15"
+   },
+   "returned": [
+    "outcome-report_2625",
+    "outcome-report_2626"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1252",
+    "metric": "workflow_verification_failure_rate",
+    "as_of": "2026-11-15"
+   },
+   "returned": [
+    "secondary-report_1321"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1252",
+    "as_of": "2026-11-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1253",
+    "as_of": "2026-11-15"
+   },
+   "returned": [
+    "outcome-report_2627",
+    "outcome-report_2628"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1253",
+    "metric": "workflow_verification_failure_rate",
+    "as_of": "2026-11-15"
+   },
+   "returned": [
+    "secondary-report_1322"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1253",
+    "as_of": "2026-11-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_615",
+    "as_of": "2026-11-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_616",
+    "as_of": "2026-11-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1251",
+     "delivery_1252",
+     "delivery_1253"
+    ],
+    "as_of": "2026-11-15"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_139",
+   "scope": {
+    "scope_id": "scope_615"
+   },
+   "spend_usd": 386.16,
+   "qualifying_outcomes": 84,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.6,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "workflow_verification_failure_rate",
+    "value": 12,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    45,
+    375
+   ],
+   "_deliveries": [
+    "delivery_1251"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2624"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1320"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_140",
+   "scope": {
+    "scope_id": "scope_615"
+   },
+   "spend_usd": 386.16,
+   "qualifying_outcomes": 64,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 6.03,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "workflow_verification_failure_rate",
+    "value": 10,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    39,
+    390
+   ],
+   "_deliveries": [
+    "delivery_1252"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2626"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1321"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_139",
+   "scope_id": "scope_615",
+   "funded": 130,
+   "reason": "funded in rank order; scope cap 130",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_140",
+   "scope_id": "scope_615",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_139",
+     "element": "on_screen_text",
+     "proposed_change": "Keep the proven release-notes workflow demonstration and highlight the 'Changelog draft' results clearly.",
+     "reference": "Changelog draft",
+     "reason": "ad_139 achieves a lower cost per outcome of 4.6 USD while meeting the workflow verification failure rate limit of 12 percent.",
+     "source_id": "ad_139"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates 130 USD to ad_139 because it delivers qualifying outcomes at a cost per outcome of 4.6 USD, which is more efficient than ad_140 at 6.03 USD. Both ads meet the secondary limit of a 12 percent workflow verification failure rate, with ad_139 at 12 percent and ad_140 at 10 percent. Ad_140 is unfunded due to scope cap already used. The plan serves the cost_per_outcome objective within the set budget and secondary limit. Evidence showing changes in verified failure rates or cost efficiency would change future allocations.",
+   "evidence": [
+    {
+     "source_id": "ad_139",
+     "detail": "ad_139 has a cost per outcome of 4.6 USD and a workflow verification failure rate of 12 percent, meeting the 12 percent limit."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_139",
+   "scope": {
+    "scope_id": "scope_615"
+   },
+   "allocation_usd": 130
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

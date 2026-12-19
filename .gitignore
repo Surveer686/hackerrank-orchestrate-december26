@@ -1,0 +1,23 @@
+# Development transcript and submission artifacts (kept out of version control per AGENTS.md)
+log.txt
+/output.csv
+code.zip
+chat_transcript.zip
+agent-trace.zip
+submission-stage/
+
+# Secrets and local config
+.env
+*.env
+!config.example.env
+
+# Runtime caches and generated run artifacts
+__pycache__/
+*.pyc
+.venv/
+venv/
+code/.cache/
+code/runs/
+
+# Staged coding-session traces (exported for submission, not versioned)
+agent-trace/

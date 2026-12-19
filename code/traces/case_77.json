@@ -1,0 +1,492 @@
+{
+ "case_id": "case_77",
+ "as_of": "2026-08-22",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned": [
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_77"
+   },
+   "returned": [
+    "scope_167",
+    "scope_168"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_167",
+     "scope_168"
+    ]
+   },
+   "returned": [
+    "delivery_584",
+    "delivery_585",
+    "delivery_586"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_584",
+    "as_of": "2026-08-22"
+   },
+   "returned": [
+    "outcome-report_1223",
+    "outcome-report_1224"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_584",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-08-22"
+   },
+   "returned": [
+    "secondary-report_675"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_584",
+    "as_of": "2026-08-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_585",
+    "as_of": "2026-08-22"
+   },
+   "returned": [
+    "outcome-report_1225",
+    "outcome-report_1226"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_585",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-08-22"
+   },
+   "returned": [
+    "secondary-report_676"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_585",
+    "as_of": "2026-08-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_586",
+    "as_of": "2026-08-22"
+   },
+   "returned": [
+    "outcome-report_1227",
+    "outcome-report_1228"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_586",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-08-22"
+   },
+   "returned": [
+    "secondary-report_677"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_586",
+    "as_of": "2026-08-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_167",
+    "as_of": "2026-08-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_168",
+    "as_of": "2026-08-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_584",
+     "delivery_585",
+     "delivery_586"
+    ],
+    "as_of": "2026-08-22"
+   },
+   "returned": [
+    "ab-test_77"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_158",
+   "scope": {
+    "scope_id": "scope_167"
+   },
+   "spend_usd": 720.12,
+   "qualifying_outcomes": 162,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.45,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "value": 7.14,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    48,
+    672
+   ],
+   "_deliveries": [
+    "delivery_585"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1226"
+   ],
+   "_secondary_reports": [
+    "secondary-report_676"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_46",
+   "scope": {
+    "scope_id": "scope_167"
+   },
+   "spend_usd": 720.12,
+   "qualifying_outcomes": 78,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 9.23,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "value": 7.14,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    36,
+    504
+   ],
+   "_deliveries": [
+    "delivery_584"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1224"
+   ],
+   "_secondary_reports": [
+    "secondary-report_675"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_158",
+   "scope_id": "scope_167",
+   "funded": 120,
+   "reason": "funded in rank order; scope cap 120",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_46",
+   "scope_id": "scope_167",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_77",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "added opening line “Start here if you are planning AI factory infrastructure.”",
+    "The CTA changed from “Learn more” to “See Details”"
+   ],
+   "held_fixed": [
+    "audience eligibility",
+    "platform",
+    "placement",
+    "delivery dates",
+    "media asset",
+    "offer",
+    "original body copy",
+    "total arm spend"
+   ],
+   "finding": "arm_01 (ad_46): $9.23 per outcome (78 outcomes on $720.12); failed_guide_delivery_rate 7.14% (36/504), meets the <= 8% limit. arm_02 (ad_158): $4.45 per outcome (162 outcomes on $720.12); failed_guide_delivery_rate 7.14% (48/672), meets the <= 8% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. More than one element differs (or the change must be verified from the creative), so the result compares the full ads rather than crediting a single element.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_46",
+     "deliveries": [
+      "delivery_584"
+     ],
+     "spend_usd": 720.12,
+     "qualifying_outcomes": 78,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 9.23,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "failed_guide_delivery_rate",
+      "value": 7.14,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 8,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_158",
+     "deliveries": [
+      "delivery_585"
+     ],
+     "spend_usd": 720.12,
+     "qualifying_outcomes": 162,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 4.45,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "failed_guide_delivery_rate",
+      "value": 7.14,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 8,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": false,
+   "_change_text": "Added an opening line to the existing ad copy. The CTA changed from “Learn more” to “See Details”.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_46",
+     "deliveries": [
+      "delivery_584"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 720.12,
+      "qualifying_outcomes": 78,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 9.23,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "failed_guide_delivery_rate",
+       "value": 7.14,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 8,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       36,
+       504
+      ],
+      "_deliveries": [
+       "delivery_584"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1224"
+      ],
+      "_secondary_reports": [
+       "secondary-report_675"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_158",
+     "deliveries": [
+      "delivery_585"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 720.12,
+      "qualifying_outcomes": 162,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 4.45,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "failed_guide_delivery_rate",
+       "value": 7.14,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 8,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       48,
+       672
+      ],
+      "_deliveries": [
+       "delivery_585"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1226"
+      ],
+      "_secondary_reports": [
+       "secondary-report_676"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_158",
+     "element": "opening line and CTA",
+     "proposed_change": "Since multiple elements differ between ad_46 and ad_158, we cannot credit a single creative edit for the improvement, but we can recommend repeating the winning combination of the opening line and CTA found in ad_158.",
+     "reference": "Start here if you are planning AI factory infrastructure.",
+     "reason": "More than one element differs between the arms, so we cannot credit a single edit, but ad_158 achieved a better cost per outcome of $4.45 compared to ad_46 at $9.23 while meeting the failed guide delivery rate limit of 7.14% <= 8%.",
+     "source_id": "ad_158"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_77",
+     "varied": [
+      "added opening line “Start here if you are planning AI factory infrastructure.”",
+      "The CTA changed from “Learn more” to “See Details”"
+     ],
+     "what_changed": "arm_01 (ad_46) uses the original body copy and the CTA “Learn more”. arm_02 (ad_158) includes the opening line “Start here if you are planning AI factory infrastructure.” and changes the CTA to “See Details”."
+    }
+   ],
+   "rationale": "The plan allocates the $120 budget to ad_158 based on its superior cost per outcome of $4.45 compared to ad_46 at $9.23. Both variants successfully met the secondary limit with a failed guide delivery rate of 7.14%, which is under the 8% maximum. Ad_46 was skipped because scope cap was already used and ad_158 ranked better. Because the completed test changed more than one element, we cannot attribute the success to a single creative edit. Evidence showing a shift in primary metric performance with the secondary metric remaining below 8% would alter future allocations.",
+   "evidence": [
+    {
+     "source_id": "ad_158",
+     "detail": "ad_158 achieved $4.45 per unique confirmed AI factory guide download with a failed guide delivery rate of 7.14%."
+    },
+    {
+     "source_id": "ad_46",
+     "detail": "ad_46 achieved $9.23 per unique confirmed AI factory guide download with a failed guide delivery rate of 7.14%."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_158",
+   "scope": {
+    "scope_id": "scope_167"
+   },
+   "allocation_usd": 120
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

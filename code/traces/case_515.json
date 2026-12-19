@@ -1,0 +1,343 @@
+{
+ "case_id": "case_515",
+ "as_of": "2026-05-19",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_16"
+   },
+   "returned": [
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_515"
+   },
+   "returned": [
+    "scope_1437",
+    "scope_1438"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_16"
+   },
+   "returned": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1437",
+     "scope_1438"
+    ]
+   },
+   "returned": [
+    "delivery_2445",
+    "delivery_2446"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2445",
+    "as_of": "2026-05-19"
+   },
+   "returned": [
+    "outcome-report_5125",
+    "outcome-report_5126"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2445",
+    "metric": "invalid_campaign_code_rate",
+    "as_of": "2026-05-19"
+   },
+   "returned": [
+    "secondary-report_2456"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2445",
+    "as_of": "2026-05-19"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2446",
+    "as_of": "2026-05-19"
+   },
+   "returned": [
+    "outcome-report_5127",
+    "outcome-report_5128"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2446",
+    "metric": "invalid_campaign_code_rate",
+    "as_of": "2026-05-19"
+   },
+   "returned": [
+    "secondary-report_2457"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2446",
+    "as_of": "2026-05-19"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1437",
+    "as_of": "2026-05-19"
+   },
+   "returned": [
+    "ad-limit_598"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1438",
+    "as_of": "2026-05-19"
+   },
+   "returned": [
+    "ad-limit_599"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2445",
+     "delivery_2446"
+    ],
+    "as_of": "2026-05-19"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_72",
+   "scope": {
+    "scope_id": "scope_1437"
+   },
+   "spend_usd": 531.88,
+   "qualifying_outcomes": 104,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.11,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_campaign_code_rate",
+    "value": 8,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    24,
+    300
+   ],
+   "_deliveries": [
+    "delivery_2445"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5126"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2456"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_71",
+   "scope": {
+    "scope_id": "scope_1438"
+   },
+   "spend_usd": 531.88,
+   "qualifying_outcomes": 80,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 6.65,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_campaign_code_rate",
+    "value": 9.09,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    12,
+    132
+   ],
+   "_deliveries": [
+    "delivery_2446"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5128"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2457"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_72",
+   "scope_id": "scope_1437",
+   "funded": 85,
+   "reason": "funded in rank order; no scope cap, ad limit ad-limit_598 85",
+   "limit_id": "ad-limit_598"
+  },
+  {
+   "ad_variant_id": "ad_71",
+   "scope_id": "scope_1438",
+   "funded": 65,
+   "reason": "funded in rank order; scope cap 150, ad limit ad-limit_599 65",
+   "limit_id": "ad-limit_599"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_72 creative element",
+    "ad_72 with the edited creative element"
+   ],
+   "varied": [
+    "creative element"
+   ],
+   "held_fixed": [
+    "Parbhani audience",
+    "placement",
+    "copy",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and invalid campaign code rate stays at or below 10% once both arms settle; otherwise keep the current creative element.",
+   "_base": [
+    "ad_72",
+    "scope_1437"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_72",
+     "element": "on_screen_text",
+     "proposed_change": "Show the correct parlour name and location details first in the text hierarchy to reduce location errors.",
+     "reference": "VIDYA NAGAR, NANDKHEDA ROAD, PARBHANI, MAHARASHTRA -431401",
+     "reason": "Addresses the draft creative question to see if showing the correct parlour name first reduces location errors.",
+     "source_id": "ad_72"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_72 creative element",
+     "ad_72 with the edited creative element"
+    ],
+    "varied": [
+     "creative element"
+    ],
+    "held_fixed": [
+     "Parbhani audience",
+     "placement",
+     "copy",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and invalid campaign code rate stays at or below 10% once both arms settle; otherwise keep the current creative element."
+   },
+   "comparison_notes": [],
+   "rationale": "The client has $150 left to allocate for next week, which fully funds ad_72 ($85) and ad_71 ($65) based on their established limits (ad-limit_598 and ad-limit_599) and rank order. The shared cap is $150 as of 2026-05-18. The current rollout allocation is $85 for ad_72 and $65 for ad_71. The proposed test evaluates whether showing the correct parlour name first reduces location errors, addressing the draft question while keeping secondary invalid campaign code rates under the 10% limit. Unfunded options were skipped as allocations strictly follow settled evidence and budget limits.",
+   "evidence": [
+    {
+     "source_id": "ad_72",
+     "detail": "Ad 72 has an allocation of 85 USD, cost per outcome of 5.11 USD, and invalid campaign code rate of 8 percent."
+    },
+    {
+     "source_id": "ad_71",
+     "detail": "Ad 71 has an allocation of 65 USD, cost per outcome of 6.65 USD, and invalid campaign code rate of 9.09 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_72",
+   "scope": {
+    "scope_id": "scope_1437"
+   },
+   "allocation_usd": 85
+  },
+  {
+   "ad_variant_id": "ad_71",
+   "scope": {
+    "scope_id": "scope_1438"
+   },
+   "allocation_usd": 65
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

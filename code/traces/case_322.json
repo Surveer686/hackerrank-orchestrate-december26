@@ -1,0 +1,380 @@
+{
+ "case_id": "case_322",
+ "as_of": "2026-07-26",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_22"
+   },
+   "returned": [
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_322"
+   },
+   "returned": [
+    "scope_488",
+    "scope_489"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_22"
+   },
+   "returned": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "ad_105"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_488",
+     "scope_489"
+    ]
+   },
+   "returned": [
+    "delivery_1058",
+    "delivery_1059",
+    "delivery_1060"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": [
+     "ad_105"
+    ]
+   },
+   "returned": [
+    "delivery_740",
+    "delivery_741"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1058",
+    "as_of": "2026-07-26"
+   },
+   "returned": [
+    "outcome-report_2190",
+    "outcome-report_2191"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1058",
+    "metric": "paid_pickup_cancellation_rate",
+    "as_of": "2026-07-26"
+   },
+   "returned": [
+    "secondary-report_1127"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1058",
+    "as_of": "2026-07-26"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1059",
+    "as_of": "2026-07-26"
+   },
+   "returned": [
+    "outcome-report_2192",
+    "outcome-report_2193"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1059",
+    "metric": "paid_pickup_cancellation_rate",
+    "as_of": "2026-07-26"
+   },
+   "returned": [
+    "secondary-report_1128"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1059",
+    "as_of": "2026-07-26"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1060",
+    "as_of": "2026-07-26"
+   },
+   "returned": [
+    "outcome-report_2194",
+    "outcome-report_2195"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1060",
+    "metric": "paid_pickup_cancellation_rate",
+    "as_of": "2026-07-26"
+   },
+   "returned": [
+    "secondary-report_1129"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1060",
+    "as_of": "2026-07-26"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_740",
+    "as_of": "2026-07-26"
+   },
+   "returned": [
+    "outcome-report_1082",
+    "outcome-report_1081"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_740",
+    "metric": "paid_pickup_cancellation_rate",
+    "as_of": "2026-07-26"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_740",
+    "as_of": "2026-07-26"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_741",
+    "as_of": "2026-07-26"
+   },
+   "returned": [
+    "outcome-report_1084",
+    "outcome-report_1083"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_741",
+    "metric": "paid_pickup_cancellation_rate",
+    "as_of": "2026-07-26"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_741",
+    "as_of": "2026-07-26"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_488",
+    "as_of": "2026-07-26"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_489",
+    "as_of": "2026-07-26"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1058",
+     "delivery_1059",
+     "delivery_1060",
+     "delivery_740",
+     "delivery_741"
+    ],
+    "as_of": "2026-07-26"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_101",
+   "scope": {
+    "scope_id": "scope_488"
+   },
+   "spend_usd": 1002.1,
+   "qualifying_outcomes": 176,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.69,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "paid_pickup_cancellation_rate",
+    "value": 6,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    54,
+    900
+   ],
+   "_deliveries": [
+    "delivery_1059"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2193"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1128"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_102",
+   "scope": {
+    "scope_id": "scope_488"
+   },
+   "spend_usd": 1002.1,
+   "qualifying_outcomes": 231,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.34,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "paid_pickup_cancellation_rate",
+    "value": 8,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    70,
+    875
+   ],
+   "_deliveries": [
+    "delivery_1058"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2191"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1127"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_102",
+   "scope_id": "scope_488",
+   "funded": 135,
+   "reason": "funded in rank order; scope cap 135",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_101",
+   "scope_id": "scope_488",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_102",
+     "element": "visual_details",
+     "proposed_change": "Keep the polaroid-style cutouts highlighting the Da Hong Pao tea and handwritten notes.",
+     "reference": "A polaroid photograph in the center showing a plastic cup of milk tea with a dark cocoa dusting on top",
+     "reason": "Ad 102 earns the next $135 effectively as it achieved 231 qualifying outcomes at a cost of 4.34 USD per outcome while keeping the paid pickup cancellation rate at 8 percent.",
+     "source_id": "ad_102"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates the 135 USD budget to ad_102 because it has a lower cost per outcome of 4.34 USD compared to ad_101 at 5.69 USD. Both ads meet the secondary limit of an 8 percent paid pickup cancellation rate, with ad_102 at exactly 8 percent and ad_101 at 6 percent. Ad_101 was skipped because the scope cap was already used. The plan serves the objective of minimizing cost per outcome within the specified budget and secondary limit.",
+   "evidence": [
+    {
+     "source_id": "ad_102",
+     "detail": "ad_102 achieved 231 qualifying outcomes with a cost per outcome of 4.34 USD and a paid pickup cancellation rate of 8 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_102",
+   "scope": {
+    "scope_id": "scope_488"
+   },
+   "allocation_usd": 135
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

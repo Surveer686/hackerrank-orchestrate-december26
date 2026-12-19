@@ -1,0 +1,544 @@
+{
+ "case_id": "case_612",
+ "as_of": "2026-03-13",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned": [
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_612"
+   },
+   "returned": [
+    "scope_1371",
+    "scope_1372"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1371",
+     "scope_1372"
+    ]
+   },
+   "returned": [
+    "delivery_2360",
+    "delivery_2361",
+    "delivery_2362"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2360",
+    "as_of": "2026-03-13"
+   },
+   "returned": [
+    "outcome-report_5228",
+    "outcome-report_4955"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2360",
+    "metric": "number_transfer_failure_rate",
+    "as_of": "2026-03-13"
+   },
+   "returned": [
+    "secondary-report_2371"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2360",
+    "as_of": "2026-03-13"
+   },
+   "returned": [
+    "video-segment_540",
+    "video-segment_541",
+    "video-segment_542"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2361",
+    "as_of": "2026-03-13"
+   },
+   "returned": [
+    "outcome-report_5229",
+    "outcome-report_4957"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2361",
+    "metric": "number_transfer_failure_rate",
+    "as_of": "2026-03-13"
+   },
+   "returned": [
+    "secondary-report_2372"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2361",
+    "as_of": "2026-03-13"
+   },
+   "returned": [
+    "video-segment_537",
+    "video-segment_538",
+    "video-segment_539"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2362",
+    "as_of": "2026-03-13"
+   },
+   "returned": [
+    "outcome-report_4960",
+    "outcome-report_4959"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2362",
+    "metric": "number_transfer_failure_rate",
+    "as_of": "2026-03-13"
+   },
+   "returned": [
+    "secondary-report_2373"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2362",
+    "as_of": "2026-03-13"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1371",
+    "as_of": "2026-03-13"
+   },
+   "returned": [
+    "ad-limit_801",
+    "ad-limit_802"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1372",
+    "as_of": "2026-03-13"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2360",
+     "delivery_2361",
+     "delivery_2362"
+    ],
+    "as_of": "2026-03-13"
+   },
+   "returned": [
+    "ab-test_612"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_196",
+   "scope": {
+    "scope_id": "scope_1371"
+   },
+   "spend_usd": 599.76,
+   "qualifying_outcomes": 19,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 31.57,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "number_transfer_failure_rate",
+    "value": 7.35,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    25,
+    340
+   ],
+   "_deliveries": [
+    "delivery_2360"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5228"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2371"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_197",
+   "scope": {
+    "scope_id": "scope_1371"
+   },
+   "spend_usd": 599.76,
+   "qualifying_outcomes": 26,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 23.07,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "number_transfer_failure_rate",
+    "value": 6.45,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    24,
+    372
+   ],
+   "_deliveries": [
+    "delivery_2361"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5229"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2372"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_197",
+   "scope_id": "scope_1371",
+   "funded": 145,
+   "reason": "funded in rank order; scope cap 145, ad limit ad-limit_802 145",
+   "limit_id": "ad-limit_802"
+  },
+  {
+   "ad_variant_id": "ad_196",
+   "scope_id": "scope_1371",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_612",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "The planned comparison changed the presentation",
+    "The traffic handoff also reports a CTA difference"
+   ],
+   "held_fixed": [
+    "eligible randomized audience",
+    "placement",
+    "delivery dates",
+    "qualifying cohort",
+    "Offer",
+    "destination"
+   ],
+   "finding": "arm_01 (ad_197): $23.07 per outcome (26 outcomes on $599.76); number_transfer_failure_rate 6.45% (24/372), meets the <= 10% limit. arm_02 (ad_196): $31.57 per outcome (19 outcomes on $599.76); number_transfer_failure_rate 7.35% (25/340), meets the <= 10% limit. arm_01 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. More than one element differs (or the change must be verified from the creative), so the result compares the full ads rather than crediting a single element.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_197",
+     "deliveries": [
+      "delivery_2361"
+     ],
+     "spend_usd": 599.76,
+     "qualifying_outcomes": 26,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 23.07,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "number_transfer_failure_rate",
+      "value": 6.45,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_196",
+     "deliveries": [
+      "delivery_2360"
+     ],
+     "spend_usd": 599.76,
+     "qualifying_outcomes": 19,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 31.57,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "number_transfer_failure_rate",
+      "value": 7.35,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": false,
+   "_change_text": "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_197",
+     "deliveries": [
+      "delivery_2361"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 599.76,
+      "qualifying_outcomes": 26,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 23.07,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "number_transfer_failure_rate",
+       "value": 6.45,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       24,
+       372
+      ],
+      "_deliveries": [
+       "delivery_2361"
+      ],
+      "_outcome_reports": [
+       "outcome-report_5229"
+      ],
+      "_secondary_reports": [
+       "secondary-report_2372"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_196",
+     "deliveries": [
+      "delivery_2360"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 599.76,
+      "qualifying_outcomes": 19,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 31.57,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "number_transfer_failure_rate",
+       "value": 7.35,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       25,
+       340
+      ],
+      "_deliveries": [
+       "delivery_2360"
+      ],
+      "_outcome_reports": [
+       "outcome-report_5228"
+      ],
+      "_secondary_reports": [
+       "secondary-report_2371"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  },
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_197 copy line",
+    "ad_197 with the edited copy line"
+   ],
+   "varied": [
+    "copy line"
+   ],
+   "held_fixed": [
+    "Dallas–Fort Worth audience",
+    "placement",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and number transfer failure rate stays at or below 10% once both arms settle; otherwise keep the current copy line.",
+   "_base": [
+    "ad_197",
+    "scope_1371"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_197",
+     "element": "video window",
+     "proposed_change": "Move or repeat the high-engagement window from 00:10.3 to 00:11.6 to boost conversion further.",
+     "reference": "00:10.3–00:11.6",
+     "reason": "This window achieved the highest retention at 88.7% and strong CTA clicks per 100 starts.",
+     "source_id": "video-segment_539"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_197 copy line",
+     "ad_197 with the edited copy line"
+    ],
+    "varied": [
+     "copy line"
+    ],
+    "held_fixed": [
+     "Dallas–Fort Worth audience",
+     "placement",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and number transfer failure rate stays at or below 10% once both arms settle; otherwise keep the current copy line."
+   },
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_612",
+     "varied": [
+      "The planned comparison changed the presentation",
+      "The traffic handoff also reports a CTA difference"
+     ],
+     "what_changed": "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference."
+    }
+   ],
+   "rationale": "The plan allocates $145 to ad_197 to serve the cost per outcome objective in Dallas–Fort Worth. Ad_197 achieved a lower cost per outcome of $23.07 compared to ad_196 at $31.57, while keeping the number transfer failure rate below the 10% secondary limit at 6.45%. Unfunded options like ad_196 were skipped because the scope cap was already used. Evidence showing higher retention in ad_197 supports focusing budget here. The plan would change if failure rates breach the 10% limit.",
+   "evidence": [
+    {
+     "source_id": "video-segment_539",
+     "detail": "Window 00:10.3–00:11.6 achieved 88.7% retention and 0.68 CTA clicks per 100 starts."
+    },
+    {
+     "source_id": "ab-test_612",
+     "detail": "Arm_01 achieved $23.07 per outcome with a 6.45% transfer failure rate."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_197",
+   "scope": {
+    "scope_id": "scope_1371"
+   },
+   "allocation_usd": 145
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

@@ -1,0 +1,338 @@
+{
+ "case_id": "case_495",
+ "as_of": "2026-08-25",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_28"
+   },
+   "returned": [
+    "campaign_28"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_495"
+   },
+   "returned": [
+    "scope_1433",
+    "scope_1434"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_28"
+   },
+   "returned": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1433",
+     "scope_1434"
+    ]
+   },
+   "returned": [
+    "delivery_2441",
+    "delivery_2442"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2441",
+    "as_of": "2026-08-25"
+   },
+   "returned": [
+    "outcome-report_5117",
+    "outcome-report_5118"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2441",
+    "metric": "first_sandbox_publish_failure_rate",
+    "as_of": "2026-08-25"
+   },
+   "returned": [
+    "secondary-report_2452"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2441",
+    "as_of": "2026-08-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2442",
+    "as_of": "2026-08-25"
+   },
+   "returned": [
+    "outcome-report_5119",
+    "outcome-report_5120"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2442",
+    "metric": "first_sandbox_publish_failure_rate",
+    "as_of": "2026-08-25"
+   },
+   "returned": [
+    "secondary-report_2453"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2442",
+    "as_of": "2026-08-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1433",
+    "as_of": "2026-08-25"
+   },
+   "returned": [
+    "ad-limit_590"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1434",
+    "as_of": "2026-08-25"
+   },
+   "returned": [
+    "ad-limit_591"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2441",
+     "delivery_2442"
+    ],
+    "as_of": "2026-08-25"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_131",
+   "scope": {
+    "scope_id": "scope_1433"
+   },
+   "spend_usd": 546,
+   "qualifying_outcomes": 84,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 6.5,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_sandbox_publish_failure_rate",
+    "value": 8.33,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    20,
+    240
+   ],
+   "_deliveries": [
+    "delivery_2441"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5118"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2452"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_132",
+   "scope": {
+    "scope_id": "scope_1434"
+   },
+   "spend_usd": 546,
+   "qualifying_outcomes": 60,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 9.1,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_sandbox_publish_failure_rate",
+    "value": 6.94,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    20,
+    288
+   ],
+   "_deliveries": [
+    "delivery_2442"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5120"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2453"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_131",
+   "scope_id": "scope_1433",
+   "funded": 70,
+   "reason": "funded in rank order; scope cap 105, ad limit ad-limit_590 70",
+   "limit_id": "ad-limit_590"
+  },
+  {
+   "ad_variant_id": "ad_132",
+   "scope_id": "scope_1434",
+   "funded": 50,
+   "reason": "funded in rank order; scope cap 85, ad limit ad-limit_591 50",
+   "limit_id": "ad-limit_591"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_131 creative element",
+    "ad_131 with the edited creative element"
+   ],
+   "varied": [
+    "creative element"
+   ],
+   "held_fixed": [
+    "Texas audience",
+    "placement",
+    "copy",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and first sandbox publish failure rate stays at or below 10% once both arms settle; otherwise keep the current creative element.",
+   "_base": [
+    "ad_131",
+    "scope_1433"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_131",
+     "element": "headline or copy structure",
+     "proposed_change": "Move the draft-to-publish step before the high-level benefit in the copy.",
+     "reference": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published.",
+     "reason": "Directly addresses the draft creative question by testing if reordering the draft-to-publish step improves performance.",
+     "source_id": "ad_131"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_131 creative element",
+     "ad_131 with the edited creative element"
+    ],
+    "varied": [
+     "creative element"
+    ],
+    "held_fixed": [
+     "Texas audience",
+     "placement",
+     "copy",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and first sandbox publish failure rate stays at or below 10% once both arms settle; otherwise keep the current creative element."
+   },
+   "comparison_notes": [],
+   "rationale": "The plan allocates $120 total across ad_131 ($70) and ad_132 ($50) to support verified first sandbox campaigns published while keeping the first sandbox publish failure rate under the 10 percent limit. Ad_131 achieves a cost per outcome of $6.50 with an 8.33 percent failure rate, while ad_132 achieves $9.10 with a 6.94 percent failure rate. The test addresses whether placing the draft-to-publish step before the high-level benefit improves results. Unfunded options were skipped due to budget limits. Evidence of changes in cost per outcome or failure rate outside the limit would alter the plan.",
+   "evidence": [
+    {
+     "source_id": "ad_131",
+     "detail": "New to LinkedIn Campaign Manager? Use the sandbox exercise to take your first campaign from draft to published."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_131",
+   "scope": {
+    "scope_id": "scope_1433"
+   },
+   "allocation_usd": 70
+  },
+  {
+   "ad_variant_id": "ad_132",
+   "scope": {
+    "scope_id": "scope_1434"
+   },
+   "allocation_usd": 50
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

@@ -1,0 +1,317 @@
+{
+ "case_id": "case_551",
+ "as_of": "2026-10-10",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_29"
+   },
+   "returned": [
+    "campaign_29"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_551"
+   },
+   "returned": [
+    "scope_613",
+    "scope_614"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_29"
+   },
+   "returned": [
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_613",
+     "scope_614"
+    ]
+   },
+   "returned": [
+    "delivery_1248",
+    "delivery_1249",
+    "delivery_1250"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1248",
+    "as_of": "2026-10-10"
+   },
+   "returned": [
+    "outcome-report_2618",
+    "outcome-report_2617"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1248",
+    "metric": "first_exercise_test_failure_rate",
+    "as_of": "2026-10-10"
+   },
+   "returned": [
+    "secondary-report_1317"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1248",
+    "as_of": "2026-10-10"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1249",
+    "as_of": "2026-10-10"
+   },
+   "returned": [
+    "outcome-report_2620",
+    "outcome-report_2619"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1249",
+    "metric": "first_exercise_test_failure_rate",
+    "as_of": "2026-10-10"
+   },
+   "returned": [
+    "secondary-report_1318"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1249",
+    "as_of": "2026-10-10"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1250",
+    "as_of": "2026-10-10"
+   },
+   "returned": [
+    "outcome-report_2622",
+    "outcome-report_2621"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1250",
+    "metric": "first_exercise_test_failure_rate",
+    "as_of": "2026-10-10"
+   },
+   "returned": [
+    "secondary-report_1319"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1250",
+    "as_of": "2026-10-10"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_613",
+    "as_of": "2026-10-10"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_614",
+    "as_of": "2026-10-10"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1248",
+     "delivery_1249",
+     "delivery_1250"
+    ],
+    "as_of": "2026-10-10"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_135",
+   "scope": {
+    "scope_id": "scope_613"
+   },
+   "spend_usd": 307.74,
+   "qualifying_outcomes": 66,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.66,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_exercise_test_failure_rate",
+    "value": 13,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": false
+   },
+   "_secondary_counts": [
+    26,
+    200
+   ],
+   "_deliveries": [
+    "delivery_1248"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2618"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1317"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_136",
+   "scope": {
+    "scope_id": "scope_613"
+   },
+   "spend_usd": 307.74,
+   "qualifying_outcomes": 51,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 6.03,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_exercise_test_failure_rate",
+    "value": 10,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    26,
+    260
+   ],
+   "_deliveries": [
+    "delivery_1249"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2620"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1318"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_135",
+   "scope_id": "scope_613",
+   "funded": 0,
+   "reason": "secondary 13% misses the <= 12% limit"
+  },
+  {
+   "ad_variant_id": "ad_136",
+   "scope_id": "scope_613",
+   "funded": 125,
+   "reason": "funded in rank order; scope cap 125",
+   "limit_id": null
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_136",
+     "element": "video scene",
+     "proposed_change": "Retain the core segment where the speaker describes how agents provide working prototypes and demos to quickly find the best result.",
+     "reference": "00:15-00:23",
+     "reason": "ad_136 meets the secondary metric limit with a 10% failure rate while driving qualifying outcomes efficiently.",
+     "source_id": "ad_136"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates the $125 budget to ad_136 because it successfully satisfies the secondary metric limit with a first exercise test failure rate of 10%, which is below the 12% threshold. Ad_135 was skipped as its secondary failure rate of 13% exceeds the required limit. Ad_136 achieves a confirmed cost per outcome of $6.03 with 51 qualifying outcomes. This allocation ensures full compliance with the campaign objectives and constraints. Additional evidence would be required to alter this funded path.",
+   "evidence": [
+    {
+     "source_id": "ad_136",
+     "detail": "ad_136 achieved 51 qualifying outcomes with a cost per outcome of $6.03 and a first exercise test failure rate of 10%, meeting the 12% limit."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_136",
+   "scope": {
+    "scope_id": "scope_613"
+   },
+   "allocation_usd": 125
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

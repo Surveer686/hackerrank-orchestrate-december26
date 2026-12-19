@@ -1,0 +1,521 @@
+{
+ "case_id": "case_172",
+ "as_of": "2026-04-22",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_17"
+   },
+   "returned": [
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_172"
+   },
+   "returned": [
+    "scope_406",
+    "scope_407"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_17"
+   },
+   "returned": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_79",
+    "ad_80",
+    "ad_77",
+    "ad_78"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_406",
+     "scope_407"
+    ]
+   },
+   "returned": [
+    "delivery_932",
+    "delivery_933",
+    "delivery_934"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": [
+     "ad_77",
+     "ad_78"
+    ]
+   },
+   "returned": [
+    "delivery_2211",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_932",
+    "as_of": "2026-04-22"
+   },
+   "returned": [
+    "outcome-report_1903",
+    "outcome-report_1899"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_932",
+    "metric": "dealer_no_show_rate",
+    "as_of": "2026-04-22"
+   },
+   "returned": [
+    "secondary-report_1001"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_932",
+    "as_of": "2026-04-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_933",
+    "as_of": "2026-04-22"
+   },
+   "returned": [
+    "outcome-report_1901",
+    "outcome-report_1900"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_933",
+    "metric": "dealer_no_show_rate",
+    "as_of": "2026-04-22"
+   },
+   "returned": [
+    "secondary-report_1002"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_933",
+    "as_of": "2026-04-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_934",
+    "as_of": "2026-04-22"
+   },
+   "returned": [
+    "outcome-report_1905",
+    "outcome-report_1904"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_934",
+    "metric": "dealer_no_show_rate",
+    "as_of": "2026-04-22"
+   },
+   "returned": [
+    "secondary-report_1003"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_934",
+    "as_of": "2026-04-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2211",
+    "as_of": "2026-04-22"
+   },
+   "returned": [
+    "outcome-report_4646",
+    "outcome-report_4647"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2211",
+    "metric": "dealer_no_show_rate",
+    "as_of": "2026-04-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2211",
+    "as_of": "2026-04-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_730",
+    "as_of": "2026-04-22"
+   },
+   "returned": [
+    "outcome-report_1062",
+    "outcome-report_1061"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_730",
+    "metric": "dealer_no_show_rate",
+    "as_of": "2026-04-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_730",
+    "as_of": "2026-04-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_731",
+    "as_of": "2026-04-22"
+   },
+   "returned": [
+    "outcome-report_1064",
+    "outcome-report_1063"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_731",
+    "metric": "dealer_no_show_rate",
+    "as_of": "2026-04-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_731",
+    "as_of": "2026-04-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_732",
+    "as_of": "2026-04-22"
+   },
+   "returned": [
+    "outcome-report_1065",
+    "outcome-report_1066"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_732",
+    "metric": "dealer_no_show_rate",
+    "as_of": "2026-04-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_732",
+    "as_of": "2026-04-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_733",
+    "as_of": "2026-04-22"
+   },
+   "returned": [
+    "outcome-report_1067",
+    "outcome-report_1068"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_733",
+    "metric": "dealer_no_show_rate",
+    "as_of": "2026-04-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_733",
+    "as_of": "2026-04-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_406",
+    "as_of": "2026-04-22"
+   },
+   "returned": [
+    "ad-limit_88"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_407",
+    "as_of": "2026-04-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_932",
+     "delivery_933",
+     "delivery_934",
+     "delivery_2211",
+     "delivery_730",
+     "delivery_731",
+     "delivery_732",
+     "delivery_733"
+    ],
+    "as_of": "2026-04-22"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_75",
+   "scope": {
+    "scope_id": "scope_406"
+   },
+   "spend_usd": 448.88,
+   "qualifying_outcomes": 0,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": null,
+    "unit": "USD",
+    "status": "unavailable"
+   },
+   "secondary": {
+    "name": "dealer_no_show_rate",
+    "value": 15.57,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 18,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    38,
+    244
+   ],
+   "_deliveries": [
+    "delivery_932"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1903"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1001"
+   ],
+   "_settles_on": [],
+   "_primary_reason": "zero confirmed outcomes (cost per outcome undefined)",
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_76",
+   "scope": {
+    "scope_id": "scope_406"
+   },
+   "spend_usd": 533.04,
+   "qualifying_outcomes": 44,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 12.11,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "dealer_no_show_rate",
+    "value": 15.93,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 18,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    72,
+    452
+   ],
+   "_deliveries": [
+    "delivery_933"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1901"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1002"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_75",
+   "scope_id": "scope_406",
+   "funded": 0,
+   "reason": "primary unavailable (zero confirmed outcomes (cost per outcome undefined))"
+  },
+  {
+   "ad_variant_id": "ad_76",
+   "scope_id": "scope_406",
+   "funded": 77,
+   "reason": "funded in rank order; scope cap 155, ad limit ad-limit_88 77",
+   "limit_id": "ad-limit_88"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_76 creative element",
+    "ad_76 with the edited creative element"
+   ],
+   "varied": [
+    "creative element"
+   ],
+   "held_fixed": [
+    "Greater London audience",
+    "placement",
+    "copy",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and dealer no show rate stays at or below 18% once both arms settle; otherwise keep the current creative element.",
+   "_base": [
+    "ad_76",
+    "scope_406"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_76",
+     "element": "visual",
+     "proposed_change": "Update the outdoor vehicle backdrop to feature the white Renault Kangoo E-Tech Electric van in a clear commercial depot context alongside the blue and green building.",
+     "reference": "white Renault Kangoo E-Tech Electric van",
+     "reason": "Ad_76 is funded with confirmed outcomes (cost per outcome 12.11 USD), whereas ad_75 has a settled count of zero.",
+     "source_id": "ad_76"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_76 creative element",
+     "ad_76 with the edited creative element"
+    ],
+    "varied": [
+     "creative element"
+    ],
+    "held_fixed": [
+     "Greater London audience",
+     "placement",
+     "copy",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and dealer no show rate stays at or below 18% once both arms settle; otherwise keep the current creative element."
+   },
+   "comparison_notes": [],
+   "rationale": "The plan allocates 77 USD to ad_76, which achieved a cost per outcome of 12.11 USD and a dealer no-show rate of 15.93 percent, meeting the secondary limit of 18 percent. Ad_75 was not funded because its qualifying outcomes count was zero, resulting in an undefined cost per outcome. The account note specifies recommending a follow-up creative test for ad_75 only if its current cohort has a settled count of zero, which applies here. Therefore, we focus our creative recommendations and test proposals on optimizing ad_76 while keeping unfunded options skipped based on settled evidence.",
+   "evidence": [
+    {
+     "source_id": "ad_76",
+     "detail": "Ad_76 achieved 44 qualifying outcomes at 12.11 USD per outcome and a dealer no-show rate of 15.93 percent."
+    },
+    {
+     "source_id": "ad_75",
+     "detail": "Ad_75 had 0 qualifying outcomes and an undefined cost per outcome."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_76",
+   "scope": {
+    "scope_id": "scope_406"
+   },
+   "allocation_usd": 77
+  }
+ ],
+ "unallocated_budget_usd": 78
+}

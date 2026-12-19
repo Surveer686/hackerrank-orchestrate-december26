@@ -1,0 +1,254 @@
+{
+ "case_id": "case_253",
+ "as_of": "2026-12-16",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_15"
+   },
+   "returned": [
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_253"
+   },
+   "returned": [
+    "scope_453"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_15"
+   },
+   "returned": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_453"
+    ]
+   },
+   "returned": [
+    "delivery_1003",
+    "delivery_1004"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1003",
+    "as_of": "2026-12-16"
+   },
+   "returned": [
+    "outcome-report_2066",
+    "outcome-report_2062"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1003",
+    "metric": "stock_related_cancellation_rate",
+    "as_of": "2026-12-16"
+   },
+   "returned": [
+    "secondary-report_1072"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1003",
+    "as_of": "2026-12-16"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1004",
+    "as_of": "2026-12-16"
+   },
+   "returned": [
+    "outcome-report_2064",
+    "outcome-report_2063"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1004",
+    "metric": "stock_related_cancellation_rate",
+    "as_of": "2026-12-16"
+   },
+   "returned": [
+    "secondary-report_1073"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1004",
+    "as_of": "2026-12-16"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_453",
+    "as_of": "2026-12-16"
+   },
+   "returned": [
+    "ad-limit_96"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1003",
+     "delivery_1004"
+    ],
+    "as_of": "2026-12-16"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": 11,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_67",
+   "scope": {
+    "scope_id": "scope_453"
+   },
+   "spend_usd": 104.45,
+   "qualifying_outcomes": 22,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.75,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "stock_related_cancellation_rate",
+    "value": 6.25,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    6,
+    96
+   ],
+   "_deliveries": [
+    "delivery_1003"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2066"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1072"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_68",
+   "scope": {
+    "scope_id": "scope_453"
+   },
+   "spend_usd": 104.45,
+   "qualifying_outcomes": 13,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 8.03,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "stock_related_cancellation_rate",
+    "value": 5.41,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    4,
+    74
+   ],
+   "_deliveries": [
+    "delivery_1004"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2064"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1073"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_67",
+   "scope_id": "scope_453",
+   "funded": 145,
+   "reason": "funded in rank order; scope cap 145",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_68",
+   "scope_id": "scope_453",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": false,
+  "notes": [],
+  "output": {}
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_67",
+   "scope": {
+    "scope_id": "scope_453"
+   },
+   "allocation_usd": 145
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

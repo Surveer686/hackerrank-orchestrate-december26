@@ -1,0 +1,314 @@
+{
+ "case_id": "case_243",
+ "as_of": "2026-06-21",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned": [
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_243"
+   },
+   "returned": [
+    "scope_447",
+    "scope_448"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_447",
+     "scope_448"
+    ]
+   },
+   "returned": [
+    "delivery_994",
+    "delivery_995",
+    "delivery_996"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_994",
+    "as_of": "2026-06-21"
+   },
+   "returned": [
+    "outcome-report_2042",
+    "outcome-report_2043"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_994",
+    "metric": "coastal_collection_return_rate",
+    "as_of": "2026-06-21"
+   },
+   "returned": [
+    "secondary-report_1063"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_994",
+    "as_of": "2026-06-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_995",
+    "as_of": "2026-06-21"
+   },
+   "returned": [
+    "outcome-report_2044",
+    "outcome-report_2045"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_995",
+    "metric": "coastal_collection_return_rate",
+    "as_of": "2026-06-21"
+   },
+   "returned": [
+    "secondary-report_1064"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_995",
+    "as_of": "2026-06-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_996",
+    "as_of": "2026-06-21"
+   },
+   "returned": [
+    "outcome-report_2046",
+    "outcome-report_2047"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_996",
+    "metric": "coastal_collection_return_rate",
+    "as_of": "2026-06-21"
+   },
+   "returned": [
+    "secondary-report_1065"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_996",
+    "as_of": "2026-06-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_447",
+    "as_of": "2026-06-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_448",
+    "as_of": "2026-06-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_994",
+     "delivery_995",
+     "delivery_996"
+    ],
+    "as_of": "2026-06-21"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_123",
+   "scope": {
+    "scope_id": "scope_447"
+   },
+   "spend_usd": 969.72,
+   "qualifying_outcomes": 192,
+   "primary": {
+    "name": "net_value",
+    "value": 7094.28,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "coastal_collection_return_rate",
+    "value": 8,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    46,
+    575
+   ],
+   "_deliveries": [
+    "delivery_994"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2043"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1063"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_124",
+   "scope": {
+    "scope_id": "scope_447"
+   },
+   "spend_usd": 969.72,
+   "qualifying_outcomes": 132,
+   "primary": {
+    "name": "net_value",
+    "value": 4574.28,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "coastal_collection_return_rate",
+    "value": 6,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    27,
+    450
+   ],
+   "_deliveries": [
+    "delivery_995"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2045"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1064"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_123",
+   "scope_id": "scope_447",
+   "funded": 155,
+   "reason": "funded in rank order; scope cap 155",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_124",
+   "scope_id": "scope_447",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_123",
+     "element": "visual detail",
+     "proposed_change": "Keep the split-screen image showing the young man wearing the blue Bose Sport Open Earbuds.",
+     "reference": "Split-screen image showing the full upper body and a close-up of the earbud in the ear",
+     "reason": "ad_123 successfully achieved a net value of 7094.28 USD while keeping the return rate at the 8 percent limit.",
+     "source_id": "ad_123"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates the 155 USD budget entirely to ad_123 because it generates the highest net contribution of 7094.28 USD while maintaining the coastal collection return rate at the secondary limit of 8 percent. Unfunded option ad_124 was skipped as its scope cap was already used and its net value was lower at 4574.28 USD. The current budget split adheres strictly to settled evidence and historical performance without changing allocations. New evidence showing a shift in return rates or net contributions would be required to alter this plan.",
+   "evidence": [
+    {
+     "source_id": "ad_123",
+     "detail": "ad_123 achieved 7094.28 USD in net value with an 8 percent return rate across 192 qualifying outcomes."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_123",
+   "scope": {
+    "scope_id": "scope_447"
+   },
+   "allocation_usd": 155
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

@@ -1,0 +1,293 @@
+{
+ "case_id": "case_209",
+ "as_of": "2026-01-15",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_12"
+   },
+   "returned": [
+    "campaign_12"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_209"
+   },
+   "returned": [
+    "scope_425",
+    "scope_426"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_12"
+   },
+   "returned": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_425",
+     "scope_426"
+    ]
+   },
+   "returned": [
+    "delivery_961",
+    "delivery_962",
+    "delivery_963"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_961",
+    "as_of": "2026-01-15"
+   },
+   "returned": [
+    "outcome-report_1966",
+    "outcome-report_1965"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_961",
+    "metric": "target_company_share_of_booked_demos",
+    "as_of": "2026-01-15"
+   },
+   "returned": [
+    "secondary-report_2506"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_961",
+    "as_of": "2026-01-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_962",
+    "as_of": "2026-01-15"
+   },
+   "returned": [
+    "outcome-report_1968",
+    "outcome-report_1967"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_962",
+    "metric": "target_company_share_of_booked_demos",
+    "as_of": "2026-01-15"
+   },
+   "returned": [
+    "secondary-report_2508"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_962",
+    "as_of": "2026-01-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_963",
+    "as_of": "2026-01-15"
+   },
+   "returned": [
+    "outcome-report_1971",
+    "outcome-report_1970"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_963",
+    "metric": "target_company_share_of_booked_demos",
+    "as_of": "2026-01-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_963",
+    "as_of": "2026-01-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_425",
+    "as_of": "2026-01-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_426",
+    "as_of": "2026-01-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_961",
+     "delivery_962",
+     "delivery_963"
+    ],
+    "as_of": "2026-01-15"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_54",
+   "scope": {
+    "scope_id": "scope_425"
+   },
+   "spend_usd": 425.46,
+   "qualifying_outcomes": 150,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 2.84,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "target_company_share_of_booked_demos",
+    "value": 77.5,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": ">=",
+    "limit": 80,
+    "meets_limit": false
+   },
+   "_secondary_counts": [
+    93,
+    120
+   ],
+   "_deliveries": [
+    "delivery_961"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1966"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2506"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_55",
+   "scope": {
+    "scope_id": "scope_425"
+   },
+   "spend_usd": 425.46,
+   "qualifying_outcomes": 114,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.73,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "target_company_share_of_booked_demos",
+    "value": 82.5,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": ">=",
+    "limit": 80,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    99,
+    120
+   ],
+   "_deliveries": [
+    "delivery_962"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1968"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2508"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_54",
+   "scope_id": "scope_425",
+   "funded": 0,
+   "reason": "secondary 77.5% misses the >= 80% limit"
+  },
+  {
+   "ad_variant_id": "ad_55",
+   "scope_id": "scope_425",
+   "funded": 130,
+   "reason": "funded in rank order; scope cap 130",
+   "limit_id": null
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": false,
+  "notes": [],
+  "output": {}
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_55",
+   "scope": {
+    "scope_id": "scope_425"
+   },
+   "allocation_usd": 130
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

@@ -1,0 +1,488 @@
+{
+ "case_id": "case_486",
+ "as_of": "2026-09-18",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_14"
+   },
+   "returned": [
+    "campaign_14"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_486"
+   },
+   "returned": [
+    "scope_183",
+    "scope_184"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_14"
+   },
+   "returned": [
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_183",
+     "scope_184"
+    ]
+   },
+   "returned": [
+    "delivery_608",
+    "delivery_609",
+    "delivery_610"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_608",
+    "as_of": "2026-09-18"
+   },
+   "returned": [
+    "outcome-report_1271",
+    "outcome-report_1272"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_608",
+    "metric": "install_eligibility_rejection_rate",
+    "as_of": "2026-09-18"
+   },
+   "returned": [
+    "secondary-report_700"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_608",
+    "as_of": "2026-09-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_609",
+    "as_of": "2026-09-18"
+   },
+   "returned": [
+    "outcome-report_1273",
+    "outcome-report_1274"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_609",
+    "metric": "install_eligibility_rejection_rate",
+    "as_of": "2026-09-18"
+   },
+   "returned": [
+    "secondary-report_701"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_609",
+    "as_of": "2026-09-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_610",
+    "as_of": "2026-09-18"
+   },
+   "returned": [
+    "outcome-report_1275",
+    "outcome-report_1276"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_610",
+    "metric": "install_eligibility_rejection_rate",
+    "as_of": "2026-09-18"
+   },
+   "returned": [
+    "secondary-report_702"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_610",
+    "as_of": "2026-09-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_183",
+    "as_of": "2026-09-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_184",
+    "as_of": "2026-09-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_608",
+     "delivery_609",
+     "delivery_610"
+    ],
+    "as_of": "2026-09-18"
+   },
+   "returned": [
+    "ab-test_486"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_165",
+   "scope": {
+    "scope_id": "scope_183"
+   },
+   "spend_usd": 614.18,
+   "qualifying_outcomes": 189,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.25,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "install_eligibility_rejection_rate",
+    "value": 4.35,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 5,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    24,
+    552
+   ],
+   "_deliveries": [
+    "delivery_609"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1274"
+   ],
+   "_secondary_reports": [
+    "secondary-report_701"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_63",
+   "scope": {
+    "scope_id": "scope_183"
+   },
+   "spend_usd": 614.18,
+   "qualifying_outcomes": 91,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 6.75,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "install_eligibility_rejection_rate",
+    "value": 3.66,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 5,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    15,
+    410
+   ],
+   "_deliveries": [
+    "delivery_608"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1272"
+   ],
+   "_secondary_reports": [
+    "secondary-report_700"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_165",
+   "scope_id": "scope_183",
+   "funded": 140,
+   "reason": "funded in rank order; scope cap 140",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_63",
+   "scope_id": "scope_183",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_486",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "added opening line “Eligible adults can open the fantasy app to see the Battle Royale format.”",
+    "The CTA changed from “Install Now” to “Learn More”"
+   ],
+   "held_fixed": [
+    "audience eligibility",
+    "platform",
+    "placement",
+    "delivery dates",
+    "media asset",
+    "offer",
+    "original body copy",
+    "total arm spend"
+   ],
+   "finding": "arm_01 (ad_63): $6.75 per outcome (91 outcomes on $614.18); install_eligibility_rejection_rate 3.66% (15/410), meets the <= 5% limit. arm_02 (ad_165): $3.25 per outcome (189 outcomes on $614.18); install_eligibility_rejection_rate 4.35% (24/552), meets the <= 5% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. More than one element differs (or the change must be verified from the creative), so the result compares the full ads rather than crediting a single element.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_63",
+     "deliveries": [
+      "delivery_608"
+     ],
+     "spend_usd": 614.18,
+     "qualifying_outcomes": 91,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 6.75,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "install_eligibility_rejection_rate",
+      "value": 3.66,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 5,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_165",
+     "deliveries": [
+      "delivery_609"
+     ],
+     "spend_usd": 614.18,
+     "qualifying_outcomes": 189,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 3.25,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "install_eligibility_rejection_rate",
+      "value": 4.35,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 5,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": false,
+   "_change_text": "Added an opening line to the existing ad copy. The CTA changed from “Install Now” to “Learn More”.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_63",
+     "deliveries": [
+      "delivery_608"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 614.18,
+      "qualifying_outcomes": 91,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 6.75,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "install_eligibility_rejection_rate",
+       "value": 3.66,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 5,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       15,
+       410
+      ],
+      "_deliveries": [
+       "delivery_608"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1272"
+      ],
+      "_secondary_reports": [
+       "secondary-report_700"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_165",
+     "deliveries": [
+      "delivery_609"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 614.18,
+      "qualifying_outcomes": 189,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 3.25,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "install_eligibility_rejection_rate",
+       "value": 4.35,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 5,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       24,
+       552
+      ],
+      "_deliveries": [
+       "delivery_609"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1274"
+      ],
+      "_secondary_reports": [
+       "secondary-report_701"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_165",
+     "element": "copy and CTA",
+     "proposed_change": "Keep the combined elements of ad_165 including the opening line and the Learn More CTA, and repeat this full ad structure in eligible placements.",
+     "reference": "Eligible adults can open the fantasy app to see the Battle Royale format.",
+     "reason": "Arm_02 (ad_165) achieved a cost per outcome of $3.25 with an install eligibility rejection rate of 4.35%, outperforming arm_01 at $6.75.",
+     "source_id": "ad_165"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_486",
+     "varied": [
+      "added opening line “Eligible adults can open the fantasy app to see the Battle Royale format.”",
+      "The CTA changed from “Install Now” to “Learn More”"
+     ],
+     "what_changed": "More than one element differs between arm_01 and arm_02, as both an opening line was added and the CTA changed from 'Install Now' to 'Learn More'. Therefore, we cannot claim a single creative edit caused the improvement."
+    }
+   ],
+   "rationale": "The plan allocates the $140 budget entirely to ad_165, which delivered 189 outcomes at a cost per outcome of $3.25 while keeping the install eligibility rejection rate at 4.35%, safely below the 5% limit. Ad_63 was unfunded as it resulted in a higher cost per outcome of $6.75. Because multiple elements changed in the test, we cannot credit a single creative edit. New evidence showing inverted performance or a single-variable test would alter this plan.",
+   "evidence": [
+    {
+     "source_id": "ab-test_486",
+     "detail": "arm_01 (ad_63): $6.75 per outcome (91 outcomes on $614.18); install_eligibility_rejection_rate 3.66%. arm_02 (ad_165): $3.25 per outcome (189 outcomes on $614.18); install_eligibility_rejection_rate 4.35%. More than one element differs."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_165",
+   "scope": {
+    "scope_id": "scope_183"
+   },
+   "allocation_usd": 140
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

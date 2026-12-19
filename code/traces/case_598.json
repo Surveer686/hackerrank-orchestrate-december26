@@ -1,0 +1,420 @@
+{
+ "case_id": "case_598",
+ "as_of": "2026-05-13",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_07"
+   },
+   "returned": [
+    "campaign_07"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_598"
+   },
+   "returned": [
+    "scope_303",
+    "scope_304"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_07"
+   },
+   "returned": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_303",
+     "scope_304"
+    ]
+   },
+   "returned": [
+    "delivery_774",
+    "delivery_775",
+    "delivery_776"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_774",
+    "as_of": "2026-05-13"
+   },
+   "returned": [
+    "outcome-report_1548",
+    "outcome-report_1547"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_774",
+    "metric": "eligible_case_return_rate",
+    "as_of": "2026-05-13"
+   },
+   "returned": [
+    "secondary-report_843"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_774",
+    "as_of": "2026-05-13"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_775",
+    "as_of": "2026-05-13"
+   },
+   "returned": [
+    "outcome-report_1550",
+    "outcome-report_1549"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_775",
+    "metric": "eligible_case_return_rate",
+    "as_of": "2026-05-13"
+   },
+   "returned": [
+    "secondary-report_844"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_775",
+    "as_of": "2026-05-13"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_776",
+    "as_of": "2026-05-13"
+   },
+   "returned": [
+    "outcome-report_1552",
+    "outcome-report_1551"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_776",
+    "metric": "eligible_case_return_rate",
+    "as_of": "2026-05-13"
+   },
+   "returned": [
+    "secondary-report_845"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_776",
+    "as_of": "2026-05-13"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_303",
+    "as_of": "2026-05-13"
+   },
+   "returned": [
+    "ad-limit_34"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_304",
+    "as_of": "2026-05-13"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_774",
+     "delivery_775",
+     "delivery_776"
+    ],
+    "as_of": "2026-05-13"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_33",
+   "scope": {
+    "scope_id": "scope_303"
+   },
+   "spend_usd": 100,
+   "qualifying_outcomes": 20,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_case_return_rate",
+    "value": 6.38,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    3,
+    47
+   ],
+   "_deliveries": [
+    "delivery_774"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1547"
+   ],
+   "_secondary_reports": [
+    "secondary-report_843"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_34",
+   "scope": {
+    "scope_id": "scope_303"
+   },
+   "spend_usd": 100,
+   "qualifying_outcomes": 27,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.7,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_case_return_rate",
+    "value": 12.73,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": false
+   },
+   "_secondary_counts": [
+    7,
+    55
+   ],
+   "_deliveries": [
+    "delivery_776"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1551"
+   ],
+   "_secondary_reports": [
+    "secondary-report_845"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_34",
+   "scope": {
+    "scope_id": "scope_304"
+   },
+   "spend_usd": 100,
+   "qualifying_outcomes": 14,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 7.14,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_case_return_rate",
+    "value": 6.82,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    3,
+    44
+   ],
+   "_deliveries": [
+    "delivery_775"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1549"
+   ],
+   "_secondary_reports": [
+    "secondary-report_844"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_34",
+   "scope_id": "scope_303",
+   "funded": 0,
+   "reason": "secondary 12.73% misses the <= 10% limit"
+  },
+  {
+   "ad_variant_id": "ad_33",
+   "scope_id": "scope_303",
+   "funded": 60,
+   "reason": "funded in rank order; scope cap 106, ad limit ad-limit_34 60",
+   "limit_id": "ad-limit_34"
+  },
+  {
+   "ad_variant_id": "ad_34",
+   "scope_id": "scope_304",
+   "funded": 82,
+   "reason": "funded in rank order; scope cap 82",
+   "limit_id": null
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_34 creative element",
+    "ad_34 with the edited creative element"
+   ],
+   "varied": [
+    "creative element"
+   ],
+   "held_fixed": [
+    "Delhi NCR audience",
+    "placement",
+    "copy",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and eligible case return rate stays at or below 10% once both arms settle; otherwise keep the current creative element.",
+   "_base": [
+    "ad_34",
+    "scope_304"
+   ],
+   "estimated_cost_usd": 56,
+   "available_for_test_usd": 65,
+   "fits_budget": true,
+   "per_arm_minimum_usd": 20,
+   "setup_fee_usd": 16,
+   "affordable_per_arm_usd": 24.5
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_34",
+     "element": "visual",
+     "proposed_change": "Lead with phone model compatibility before showing colours in the image, showing a compatibility check or device model selection cue first.",
+     "reference": "media/dailyobjects/stack-leatherette-fit-and-finish-2566306807184176-03.jpg",
+     "reason": "DailyObjects wants to test whether leading with phone model compatibility helps reduce returns and improve efficiency.",
+     "source_id": "ad_34"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_34 creative element",
+     "ad_34 with the edited creative element"
+    ],
+    "varied": [
+     "creative element"
+    ],
+    "held_fixed": [
+     "Delhi NCR audience",
+     "placement",
+     "copy",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and eligible case return rate stays at or below 10% once both arms settle; otherwise keep the current creative element."
+   },
+   "comparison_notes": [],
+   "rationale": "The plan allocates $207 total budget across approved rollout placements in Mumbai and Delhi NCR up to their caps: $60 to ad_33 and $82 to ad_34, leaving $65 for the test slot in Mumbai. A proposed test for ad_34 with an estimated cost of $56 is funded using the remaining balance, satisfying the $20 minimum per arm plus $16 setup fee. The test measures whether leading with phone model compatibility helps control the return rate below the 10% secondary limit while optimizing cost per retained eligible case order. Unfunded options were skipped based on settled evidence and placement caps. Evidence supporting this includes the ad_34 metrics and placement constraints.",
+   "evidence": [
+    {
+     "source_id": "ad_34",
+     "detail": "Ad 34 has an unallocated test balance of $65 available in Mumbai and runs in Delhi NCR with an allocation of $82."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_33",
+   "scope": {
+    "scope_id": "scope_303"
+   },
+   "allocation_usd": 60
+  },
+  {
+   "ad_variant_id": "ad_34",
+   "scope": {
+    "scope_id": "scope_304"
+   },
+   "allocation_usd": 82
+  }
+ ],
+ "unallocated_budget_usd": 65
+}

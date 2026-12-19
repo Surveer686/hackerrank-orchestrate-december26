@@ -1,0 +1,359 @@
+{
+ "case_id": "case_152",
+ "as_of": "2026-05-17",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_07"
+   },
+   "returned": [
+    "campaign_07"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_152"
+   },
+   "returned": [
+    "scope_1138",
+    "scope_1139",
+    "scope_1140"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_07"
+   },
+   "returned": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1138",
+     "scope_1139",
+     "scope_1140"
+    ]
+   },
+   "returned": [
+    "delivery_2040",
+    "delivery_2041",
+    "delivery_2042",
+    "delivery_2043"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2040",
+    "as_of": "2026-05-17"
+   },
+   "returned": [
+    "outcome-report_4286",
+    "outcome-report_4292",
+    "outcome-report_4287"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2040",
+    "metric": "eligible_case_return_rate",
+    "as_of": "2026-05-17"
+   },
+   "returned": [
+    "secondary-report_2098"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2040",
+    "as_of": "2026-05-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2041",
+    "as_of": "2026-05-17"
+   },
+   "returned": [
+    "outcome-report_4288",
+    "outcome-report_4289"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2041",
+    "metric": "eligible_case_return_rate",
+    "as_of": "2026-05-17"
+   },
+   "returned": [
+    "secondary-report_2099"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2041",
+    "as_of": "2026-05-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2042",
+    "as_of": "2026-05-17"
+   },
+   "returned": [
+    "outcome-report_4290",
+    "outcome-report_4291"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2042",
+    "metric": "eligible_case_return_rate",
+    "as_of": "2026-05-17"
+   },
+   "returned": [
+    "secondary-report_2100"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2042",
+    "as_of": "2026-05-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2043",
+    "as_of": "2026-05-17"
+   },
+   "returned": [
+    "outcome-report_4293"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2043",
+    "metric": "eligible_case_return_rate",
+    "as_of": "2026-05-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2043",
+    "as_of": "2026-05-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1138",
+    "as_of": "2026-05-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1139",
+    "as_of": "2026-05-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1140",
+    "as_of": "2026-05-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2040",
+     "delivery_2041",
+     "delivery_2042",
+     "delivery_2043"
+    ],
+    "as_of": "2026-05-17"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_33",
+   "scope": {
+    "scope_id": "scope_1139"
+   },
+   "spend_usd": 328.55,
+   "qualifying_outcomes": 100,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.29,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_case_return_rate",
+    "value": 6.06,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    10,
+    165
+   ],
+   "_deliveries": [
+    "delivery_2040"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4287"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2098"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_34",
+   "scope": {
+    "scope_id": "scope_1139"
+   },
+   "spend_usd": 328.55,
+   "qualifying_outcomes": 80,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.11,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_case_return_rate",
+    "value": 6.82,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    15,
+    220
+   ],
+   "_deliveries": [
+    "delivery_2041"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4289"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2099"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_33",
+   "scope_id": "scope_1139",
+   "funded": 150,
+   "reason": "funded in rank order; scope cap 150",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_34",
+   "scope_id": "scope_1139",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_33",
+     "element": "ad_copy",
+     "proposed_change": "Keep the existing copy 'Find the Stack Leatherette case for your phone model and pick the colour that suits you.' as it successfully drives conversions.",
+     "reference": "Find the Stack Leatherette case for your phone model and pick the colour that suits you.",
+     "reason": "The ad achieves a cost per outcome of 3.29 USD and a return rate of 6.06 percent, meeting the secondary limit of 10 percent.",
+     "source_id": "ad_33"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates the budget of 150 USD to ad_33 under scope_1139 because it achieved a lower cost per outcome of 3.29 USD compared to ad_34 at 4.11 USD. Both variants met the secondary limit of 10 percent with return rates of 6.06 percent and 6.82 percent respectively. Ad_34 was unfunded due to the scope cap already being used. The evidence supports spending entirely on ad_33 to optimize for cost_per_outcome while maintaining the eligible_case_return_rate below 10 percent.",
+   "evidence": [
+    {
+     "source_id": "ad_33",
+     "detail": "Achieved spend of 328.55 USD, 100 qualifying outcomes, cost_per_outcome of 3.29 USD, and eligible_case_return_rate of 6.06 percent."
+    },
+    {
+     "source_id": "ad_34",
+     "detail": "Achieved spend of 328.55 USD, 80 qualifying outcomes, cost_per_outcome of 4.11 USD, and eligible_case_return_rate of 6.82 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_33",
+   "scope": {
+    "scope_id": "scope_1139"
+   },
+   "allocation_usd": 150
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

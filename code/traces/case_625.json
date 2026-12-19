@@ -1,0 +1,483 @@
+{
+ "case_id": "case_625",
+ "as_of": "2026-04-24",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_17"
+   },
+   "returned": [
+    "campaign_17"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_625"
+   },
+   "returned": [
+    "scope_1375",
+    "scope_1376"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_17"
+   },
+   "returned": [
+    "ad_168",
+    "ad_169",
+    "ad_75",
+    "ad_76",
+    "ad_79",
+    "ad_80",
+    "ad_77",
+    "ad_78"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1375",
+     "scope_1376"
+    ]
+   },
+   "returned": [
+    "delivery_2366",
+    "delivery_2367",
+    "delivery_2368"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": [
+     "ad_77",
+     "ad_78"
+    ]
+   },
+   "returned": [
+    "delivery_2211",
+    "delivery_730",
+    "delivery_731",
+    "delivery_732",
+    "delivery_733"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2366",
+    "as_of": "2026-04-24"
+   },
+   "returned": [
+    "outcome-report_4968",
+    "outcome-report_4967"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2366",
+    "metric": "dealer_no_show_rate",
+    "as_of": "2026-04-24"
+   },
+   "returned": [
+    "secondary-report_2377"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2366",
+    "as_of": "2026-04-24"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2367",
+    "as_of": "2026-04-24"
+   },
+   "returned": [
+    "outcome-report_4970",
+    "outcome-report_4969"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2367",
+    "metric": "dealer_no_show_rate",
+    "as_of": "2026-04-24"
+   },
+   "returned": [
+    "secondary-report_2378"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2367",
+    "as_of": "2026-04-24"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2368",
+    "as_of": "2026-04-24"
+   },
+   "returned": [
+    "outcome-report_4972",
+    "outcome-report_4971"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2368",
+    "metric": "dealer_no_show_rate",
+    "as_of": "2026-04-24"
+   },
+   "returned": [
+    "secondary-report_2379"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2368",
+    "as_of": "2026-04-24"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2211",
+    "as_of": "2026-04-24"
+   },
+   "returned": [
+    "outcome-report_4646",
+    "outcome-report_4647"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2211",
+    "metric": "dealer_no_show_rate",
+    "as_of": "2026-04-24"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2211",
+    "as_of": "2026-04-24"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_730",
+    "as_of": "2026-04-24"
+   },
+   "returned": [
+    "outcome-report_1062",
+    "outcome-report_1061"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_730",
+    "metric": "dealer_no_show_rate",
+    "as_of": "2026-04-24"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_730",
+    "as_of": "2026-04-24"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_731",
+    "as_of": "2026-04-24"
+   },
+   "returned": [
+    "outcome-report_1064",
+    "outcome-report_1063"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_731",
+    "metric": "dealer_no_show_rate",
+    "as_of": "2026-04-24"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_731",
+    "as_of": "2026-04-24"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_732",
+    "as_of": "2026-04-24"
+   },
+   "returned": [
+    "outcome-report_1065",
+    "outcome-report_1066"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_732",
+    "metric": "dealer_no_show_rate",
+    "as_of": "2026-04-24"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_732",
+    "as_of": "2026-04-24"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_733",
+    "as_of": "2026-04-24"
+   },
+   "returned": [
+    "outcome-report_1067",
+    "outcome-report_1068"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_733",
+    "metric": "dealer_no_show_rate",
+    "as_of": "2026-04-24"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_733",
+    "as_of": "2026-04-24"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1375",
+    "as_of": "2026-04-24"
+   },
+   "returned": [
+    "ad-limit_695",
+    "ad-limit_692"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1376",
+    "as_of": "2026-04-24"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2366",
+     "delivery_2367",
+     "delivery_2368",
+     "delivery_2211",
+     "delivery_730",
+     "delivery_731",
+     "delivery_732",
+     "delivery_733"
+    ],
+    "as_of": "2026-04-24"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_75",
+   "scope": {
+    "scope_id": "scope_1375"
+   },
+   "spend_usd": 376.3,
+   "qualifying_outcomes": 60,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 6.27,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "dealer_no_show_rate",
+    "value": 14,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 18,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    35,
+    250
+   ],
+   "_deliveries": [
+    "delivery_2366"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4968"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2377"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_76",
+   "scope": {
+    "scope_id": "scope_1375"
+   },
+   "spend_usd": 376.3,
+   "qualifying_outcomes": 60,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 6.27,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "dealer_no_show_rate",
+    "value": 14.29,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 18,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    29,
+    203
+   ],
+   "_deliveries": [
+    "delivery_2367"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4970"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2378"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_75",
+   "scope_id": "scope_1375",
+   "funded": 155,
+   "reason": "funded in rank order; scope cap 155, ad limit ad-limit_695 155",
+   "limit_id": "ad-limit_695"
+  },
+  {
+   "ad_variant_id": "ad_76",
+   "scope_id": "scope_1375",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_75",
+     "element": "visual_details",
+     "proposed_change": "Include the exact cue of the license plate reading KANGOO VAN in future dealer-calendar artwork.",
+     "reference": "license plate reading KANGOO VAN",
+     "reason": "The unit can be reserved based on its adherence to the signed conditions and matching performance, while the specific license plate cue belongs in future dealer-calendar artwork.",
+     "source_id": "ad_75"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [
+    {
+     "comparison_id": "comp_75_76",
+     "varied": [
+      "ad_copy",
+      "artwork"
+     ],
+     "what_changed": "Ad 75 features the white Renault Kangoo Van with a specific license plate reading KANGOO VAN and copy focusing on whether the Kangoo E-Tech electric works for the route, while matching the required dealer-calendar placement conditions."
+    }
+   ],
+   "rationale": "The plan allocates 155 USD to ad_75 within scope_1375 as funded in rank order up to the scope cap 155 and ad limit ad-limit_695 of 155. Ad 75 meets the secondary limit for dealer_no_show_rate at 14 percent, which is below the limit of 18 percent. Ad 76 is skipped because the scope cap is already used. Peer ads were not used as there are no peer ads supplied. Evidence showing the exact license plate reading KANGOO VAN drives the creative recommendation.",
+   "evidence": [
+    {
+     "source_id": "ad_75",
+     "detail": "license plate reading KANGOO VAN"
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_75",
+   "scope": {
+    "scope_id": "scope_1375"
+   },
+   "allocation_usd": 155
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

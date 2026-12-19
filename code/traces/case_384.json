@@ -1,0 +1,441 @@
+{
+ "case_id": "case_384",
+ "as_of": "2026-09-27",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_20"
+   },
+   "returned": [
+    "campaign_20"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_384"
+   },
+   "returned": [
+    "scope_1271",
+    "scope_1272"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_20"
+   },
+   "returned": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_96",
+    "ad_95"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1271",
+     "scope_1272"
+    ]
+   },
+   "returned": [
+    "delivery_2222",
+    "delivery_2223",
+    "delivery_2224"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": [
+     "ad_95"
+    ]
+   },
+   "returned": [
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2222",
+    "as_of": "2026-09-27"
+   },
+   "returned": [
+    "outcome-report_4669",
+    "outcome-report_4675",
+    "outcome-report_4670"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2222",
+    "metric": "eligible_air_monarch_iv_return_rate",
+    "as_of": "2026-09-27"
+   },
+   "returned": [
+    "secondary-report_2251"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2222",
+    "as_of": "2026-09-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2223",
+    "as_of": "2026-09-27"
+   },
+   "returned": [
+    "outcome-report_4671",
+    "outcome-report_4672"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2223",
+    "metric": "eligible_air_monarch_iv_return_rate",
+    "as_of": "2026-09-27"
+   },
+   "returned": [
+    "secondary-report_2252"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2223",
+    "as_of": "2026-09-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2224",
+    "as_of": "2026-09-27"
+   },
+   "returned": [
+    "outcome-report_4673",
+    "outcome-report_4674"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2224",
+    "metric": "eligible_air_monarch_iv_return_rate",
+    "as_of": "2026-09-27"
+   },
+   "returned": [
+    "secondary-report_2253"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2224",
+    "as_of": "2026-09-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1977",
+    "as_of": "2026-09-27"
+   },
+   "returned": [
+    "outcome-report_4154",
+    "outcome-report_4155"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1977",
+    "metric": "eligible_air_monarch_iv_return_rate",
+    "as_of": "2026-09-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1977",
+    "as_of": "2026-09-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2225",
+    "as_of": "2026-09-27"
+   },
+   "returned": [
+    "outcome-report_4676",
+    "outcome-report_4677"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2225",
+    "metric": "eligible_air_monarch_iv_return_rate",
+    "as_of": "2026-09-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2225",
+    "as_of": "2026-09-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_738",
+    "as_of": "2026-09-27"
+   },
+   "returned": [
+    "outcome-report_1077",
+    "outcome-report_1078"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_738",
+    "metric": "eligible_air_monarch_iv_return_rate",
+    "as_of": "2026-09-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_738",
+    "as_of": "2026-09-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_739",
+    "as_of": "2026-09-27"
+   },
+   "returned": [
+    "outcome-report_1079",
+    "outcome-report_1080"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_739",
+    "metric": "eligible_air_monarch_iv_return_rate",
+    "as_of": "2026-09-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_739",
+    "as_of": "2026-09-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1271",
+    "as_of": "2026-09-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1272",
+    "as_of": "2026-09-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2222",
+     "delivery_2223",
+     "delivery_2224",
+     "delivery_1977",
+     "delivery_2225",
+     "delivery_738",
+     "delivery_739"
+    ],
+    "as_of": "2026-09-27"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_92",
+   "scope": {
+    "scope_id": "scope_1271"
+   },
+   "spend_usd": 1061.7,
+   "qualifying_outcomes": 225,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.72,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_air_monarch_iv_return_rate",
+    "value": 6.25,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    30,
+    480
+   ],
+   "_deliveries": [
+    "delivery_2222"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4670"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2251"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_93",
+   "scope": {
+    "scope_id": "scope_1271"
+   },
+   "spend_usd": 1061.7,
+   "qualifying_outcomes": 165,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 6.43,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_air_monarch_iv_return_rate",
+    "value": 7.35,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    55,
+    748
+   ],
+   "_deliveries": [
+    "delivery_2223"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4672"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2252"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_92",
+   "scope_id": "scope_1271",
+   "funded": 125,
+   "reason": "funded in rank order; scope cap 125",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_93",
+   "scope_id": "scope_1271",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_92",
+     "element": "offer or discount framing",
+     "proposed_change": "Incorporate a clear discount percentage or promotional callout inspired by the peer ad.",
+     "reference": "Up to 40% off select styles",
+     "reason": "Peer ads are ideas and benchmarks only when goal, audience, and measurement window are comparable; here, New Balance (ad_95) has a different goal, audience, and missing performance metrics, so we cannot use it to set an engagement target, but we can borrow the promotional framing idea.",
+     "source_id": "ad_95"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates the full budget of 125 USD to ad_92 based on its strong confirmed cost per outcome of 4.72 USD and a return rate of 6.25% which meets the secondary limit of 10%. Ad_93 is unfunded because the scope cap is already used. We cannot use New Balance to set an engagement target for the next creative test because the peer ad lacks outcome and performance metrics. Retained eligible Air Monarch IV orders receive 125 USD in client spend. Evidence that would change the plan includes updated conversion rates or adjusted scope caps.",
+   "evidence": [
+    {
+     "source_id": "delivery_2225",
+     "detail": "Delivery reference extract confirming ad_92 metrics including 1061.7 USD spend, 225 qualifying outcomes, 4.72 USD cost per outcome, and 6.25% return rate."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_92",
+   "scope": {
+    "scope_id": "scope_1271"
+   },
+   "allocation_usd": 125
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

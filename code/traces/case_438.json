@@ -1,0 +1,489 @@
+{
+ "case_id": "case_438",
+ "as_of": "2026-04-10",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_13"
+   },
+   "returned": [
+    "campaign_13"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_438"
+   },
+   "returned": [
+    "scope_179",
+    "scope_180"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_13"
+   },
+   "returned": [
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_179",
+     "scope_180"
+    ]
+   },
+   "returned": [
+    "delivery_602",
+    "delivery_603",
+    "delivery_604"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_602",
+    "as_of": "2026-04-10"
+   },
+   "returned": [
+    "outcome-report_1259",
+    "outcome-report_1260"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_602",
+    "metric": "two_channel_publication_failure_rate",
+    "as_of": "2026-04-10"
+   },
+   "returned": [
+    "secondary-report_694"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_602",
+    "as_of": "2026-04-10"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_603",
+    "as_of": "2026-04-10"
+   },
+   "returned": [
+    "outcome-report_1261",
+    "outcome-report_1262"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_603",
+    "metric": "two_channel_publication_failure_rate",
+    "as_of": "2026-04-10"
+   },
+   "returned": [
+    "secondary-report_695"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_603",
+    "as_of": "2026-04-10"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_604",
+    "as_of": "2026-04-10"
+   },
+   "returned": [
+    "outcome-report_1263",
+    "outcome-report_1264"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_604",
+    "metric": "two_channel_publication_failure_rate",
+    "as_of": "2026-04-10"
+   },
+   "returned": [
+    "secondary-report_696"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_604",
+    "as_of": "2026-04-10"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_179",
+    "as_of": "2026-04-10"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_180",
+    "as_of": "2026-04-10"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_602",
+     "delivery_603",
+     "delivery_604"
+    ],
+    "as_of": "2026-04-10"
+   },
+   "returned": [
+    "ab-test_438"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_163",
+   "scope": {
+    "scope_id": "scope_179"
+   },
+   "spend_usd": 597.9,
+   "qualifying_outcomes": 156,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.83,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "two_channel_publication_failure_rate",
+    "value": 10.81,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    72,
+    666
+   ],
+   "_deliveries": [
+    "delivery_603"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1262"
+   ],
+   "_secondary_reports": [
+    "secondary-report_695"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_58",
+   "scope": {
+    "scope_id": "scope_179"
+   },
+   "spend_usd": 597.9,
+   "qualifying_outcomes": 72,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 8.3,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "two_channel_publication_failure_rate",
+    "value": 11.24,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    60,
+    534
+   ],
+   "_deliveries": [
+    "delivery_602"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1260"
+   ],
+   "_secondary_reports": [
+    "secondary-report_694"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_163",
+   "scope_id": "scope_179",
+   "funded": 135,
+   "reason": "funded in rank order; scope cap 135",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_58",
+   "scope_id": "scope_179",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_438",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "added opening line “Open the preview and check both publishing destinations.”",
+    "The CTA changed from “Schedule a test post” to “Learn More”"
+   ],
+   "held_fixed": [
+    "audience eligibility",
+    "platform",
+    "placement",
+    "delivery dates",
+    "media asset",
+    "offer",
+    "original body copy",
+    "total arm spend"
+   ],
+   "finding": "arm_01 (ad_58): $8.3 per outcome (72 outcomes on $597.9); two_channel_publication_failure_rate 11.24% (60/534), meets the <= 12% limit. arm_02 (ad_163): $3.83 per outcome (156 outcomes on $597.9); two_channel_publication_failure_rate 10.81% (72/666), meets the <= 12% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. More than one element differs (or the change must be verified from the creative), so the result compares the full ads rather than crediting a single element.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_58",
+     "deliveries": [
+      "delivery_602"
+     ],
+     "spend_usd": 597.9,
+     "qualifying_outcomes": 72,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 8.3,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "two_channel_publication_failure_rate",
+      "value": 11.24,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 12,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_163",
+     "deliveries": [
+      "delivery_603"
+     ],
+     "spend_usd": 597.9,
+     "qualifying_outcomes": 156,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 3.83,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "two_channel_publication_failure_rate",
+      "value": 10.81,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 12,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": false,
+   "_change_text": "Added an opening line to the existing ad copy. The CTA changed from “Schedule a test post” to “Learn More”.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_58",
+     "deliveries": [
+      "delivery_602"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 597.9,
+      "qualifying_outcomes": 72,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 8.3,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "two_channel_publication_failure_rate",
+       "value": 11.24,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 12,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       60,
+       534
+      ],
+      "_deliveries": [
+       "delivery_602"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1260"
+      ],
+      "_secondary_reports": [
+       "secondary-report_694"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_163",
+     "deliveries": [
+      "delivery_603"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 597.9,
+      "qualifying_outcomes": 156,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 3.83,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "two_channel_publication_failure_rate",
+       "value": 10.81,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 12,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       72,
+       666
+      ],
+      "_deliveries": [
+       "delivery_603"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1262"
+      ],
+      "_secondary_reports": [
+       "secondary-report_695"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_163",
+     "element": "ad copy and CTA",
+     "proposed_change": "Retain the combined changes in ad_163 since multiple elements were varied.",
+     "reference": "Open the preview and check both publishing destinations.",
+     "reason": "More than one element differs so a single edit cannot be credited; ad_163 achieved $3.83 per outcome.",
+     "source_id": "ad_163"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_438",
+     "varied": [
+      "added opening line “Open the preview and check both publishing destinations.”",
+      "The CTA changed from “Schedule a test post” to “Learn More”"
+     ],
+     "what_changed": "Added an opening line and changed the CTA from “Schedule a test post” to “Learn More”."
+    }
+   ],
+   "rationale": "The plan allocates the $135 budget to ad_163, which achieved 156 qualifying outcomes at a cost per outcome of $3.83 and a secondary two_channel_publication_failure_rate of 10.81%, meeting the <= 12% limit. Ad_58 was skipped because the scope cap was already used. We cannot claim a single creative edit because more than one element changed between the ads.",
+   "evidence": [
+    {
+     "source_id": "ad_163",
+     "detail": "ad_163 achieved $3.83 per outcome with 156 qualifying outcomes and a two_channel_publication_failure_rate of 10.81%."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_163",
+   "scope": {
+    "scope_id": "scope_179"
+   },
+   "allocation_usd": 135
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

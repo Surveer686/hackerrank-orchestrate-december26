@@ -1,0 +1,325 @@
+{
+ "case_id": "case_452",
+ "as_of": "2026-05-21",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_16"
+   },
+   "returned": [
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_452"
+   },
+   "returned": [
+    "scope_1296",
+    "scope_1297",
+    "scope_1298"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_16"
+   },
+   "returned": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1296",
+     "scope_1297",
+     "scope_1298"
+    ]
+   },
+   "returned": [
+    "delivery_2259",
+    "delivery_2260",
+    "delivery_2261"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2259",
+    "as_of": "2026-05-21"
+   },
+   "returned": [
+    "outcome-report_4746",
+    "outcome-report_4747"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2259",
+    "metric": "invalid_campaign_code_rate",
+    "as_of": "2026-05-21"
+   },
+   "returned": [
+    "secondary-report_2284"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2259",
+    "as_of": "2026-05-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2260",
+    "as_of": "2026-05-21"
+   },
+   "returned": [
+    "outcome-report_4748",
+    "outcome-report_4749"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2260",
+    "metric": "invalid_campaign_code_rate",
+    "as_of": "2026-05-21"
+   },
+   "returned": [
+    "secondary-report_2285"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2260",
+    "as_of": "2026-05-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2261",
+    "as_of": "2026-05-21"
+   },
+   "returned": [
+    "outcome-report_4750",
+    "outcome-report_4751"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2261",
+    "metric": "invalid_campaign_code_rate",
+    "as_of": "2026-05-21"
+   },
+   "returned": [
+    "secondary-report_2286"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2261",
+    "as_of": "2026-05-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1296",
+    "as_of": "2026-05-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1297",
+    "as_of": "2026-05-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1298",
+    "as_of": "2026-05-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2259",
+     "delivery_2260",
+     "delivery_2261"
+    ],
+    "as_of": "2026-05-21"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_71",
+   "scope": {
+    "scope_id": "scope_1296"
+   },
+   "spend_usd": 488.52,
+   "qualifying_outcomes": 96,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.09,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_campaign_code_rate",
+    "value": 7.69,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    24,
+    312
+   ],
+   "_deliveries": [
+    "delivery_2259"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4747"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2284"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_72",
+   "scope": {
+    "scope_id": "scope_1297"
+   },
+   "spend_usd": 488.52,
+   "qualifying_outcomes": 96,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.09,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_campaign_code_rate",
+    "value": 8,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    24,
+    300
+   ],
+   "_deliveries": [
+    "delivery_2260"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4749"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2285"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_71",
+   "scope_id": "scope_1296",
+   "funded": 150,
+   "reason": "funded in rank order; scope cap 150",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_72",
+   "scope_id": "scope_1297",
+   "funded": 0,
+   "reason": "budget exhausted"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_71",
+     "element": "on_screen_text",
+     "proposed_change": "Update the storefront address and copy to reflect the Parbhani participating parlour wording and storefront creative as required by placement approval.",
+     "reference": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+     "reason": "Placement approval requires the shipped creative to use Parbhani participating parlour wording and storefront creative.",
+     "source_id": "ad_71"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "Ad 71 can be funded under the placement review with an allocation of 150 USD, meeting the cost per outcome objective while keeping the invalid campaign code rate at 7.69 percent, which is below the 10 percent limit. Ad 72 was skipped because the budget was exhausted. Showing the correct parlour name first helps align with the placement approval requirement using Parbhani participating parlour wording and storefront creative. Evidence that would change the plan includes updated budget allocations or changes in placement metrics.",
+   "evidence": [
+    {
+     "source_id": "ad_71",
+     "detail": "Ad 71 has a confirmed cost per outcome of 5.09 USD and an invalid campaign code rate of 7.69 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_71",
+   "scope": {
+    "scope_id": "scope_1296"
+   },
+   "allocation_usd": 150
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

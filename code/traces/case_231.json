@@ -1,0 +1,321 @@
+{
+ "case_id": "case_231",
+ "as_of": "2026-02-22",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_05"
+   },
+   "returned": [
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_231"
+   },
+   "returned": [
+    "scope_438",
+    "scope_439"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_05"
+   },
+   "returned": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_438",
+     "scope_439"
+    ]
+   },
+   "returned": [
+    "delivery_980",
+    "delivery_981",
+    "delivery_982"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_980",
+    "as_of": "2026-02-22"
+   },
+   "returned": [
+    "outcome-report_2009",
+    "outcome-report_2010"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_980",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-02-22"
+   },
+   "returned": [
+    "secondary-report_1049"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_980",
+    "as_of": "2026-02-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_981",
+    "as_of": "2026-02-22"
+   },
+   "returned": [
+    "outcome-report_2011",
+    "outcome-report_2012"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_981",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-02-22"
+   },
+   "returned": [
+    "secondary-report_1050"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_981",
+    "as_of": "2026-02-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_982",
+    "as_of": "2026-02-22"
+   },
+   "returned": [
+    "outcome-report_2013",
+    "outcome-report_2014"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_982",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-02-22"
+   },
+   "returned": [
+    "secondary-report_1051"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_982",
+    "as_of": "2026-02-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_438",
+    "as_of": "2026-02-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_439",
+    "as_of": "2026-02-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_980",
+     "delivery_981",
+     "delivery_982"
+    ],
+    "as_of": "2026-02-22"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_24",
+   "scope": {
+    "scope_id": "scope_438"
+   },
+   "spend_usd": 251.19,
+   "qualifying_outcomes": 63,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.99,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "value": 9,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": false
+   },
+   "_secondary_counts": [
+    18,
+    200
+   ],
+   "_deliveries": [
+    "delivery_980"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2010"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1049"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_25",
+   "scope": {
+    "scope_id": "scope_438"
+   },
+   "spend_usd": 251.19,
+   "qualifying_outcomes": 48,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.23,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "value": 6,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    12,
+    200
+   ],
+   "_deliveries": [
+    "delivery_981"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2012"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1050"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_24",
+   "scope_id": "scope_438",
+   "funded": 0,
+   "reason": "secondary 9% misses the <= 8% limit"
+  },
+  {
+   "ad_variant_id": "ad_25",
+   "scope_id": "scope_438",
+   "funded": 140,
+   "reason": "funded in rank order; no scope cap",
+   "limit_id": null
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_25",
+     "element": "headline",
+     "proposed_change": "Keep the headline text reading 'A faster way to tame API sprawl' as it effectively drives downloads while meeting the failed guide delivery rate limit of 8%.",
+     "reference": "A faster way to tame API sprawl.",
+     "reason": "Ad 25 meets the secondary limit of 6% against the 8% cap, whereas ad 24 fails at 9%.",
+     "source_id": "ad_25"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates the $140 budget to ad_25 because it successfully meets the secondary limit of 6% failed guide delivery rate, which is well below the 8% cap. Ad_24 was skipped as its secondary rate of 9% misses the <= 8% limit. Ad_25 earns the next $140 as the compliant option under the objective. The plan would change if ad_24 improved its delivery rate to meet the limit.",
+   "evidence": [
+    {
+     "source_id": "ad_25",
+     "detail": "Ad 25 achieves a 6% failed guide delivery rate, meeting the <= 8% limit."
+    },
+    {
+     "source_id": "ad_24",
+     "detail": "Ad 24 misses the secondary limit with a 9% failed guide delivery rate."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_25",
+   "scope": {
+    "scope_id": "scope_438"
+   },
+   "allocation_usd": 140
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

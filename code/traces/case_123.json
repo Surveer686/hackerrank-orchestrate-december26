@@ -1,0 +1,557 @@
+{
+ "case_id": "case_123",
+ "as_of": "2026-07-25",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_22"
+   },
+   "returned": [
+    "campaign_22"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_123"
+   },
+   "returned": [
+    "scope_217",
+    "scope_218"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_22"
+   },
+   "returned": [
+    "ad_101",
+    "ad_102",
+    "ad_103",
+    "ad_104",
+    "ad_106",
+    "ad_175",
+    "ad_176",
+    "ad_105"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_217",
+     "scope_218"
+    ]
+   },
+   "returned": [
+    "delivery_660",
+    "delivery_661",
+    "delivery_662"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": [
+     "ad_105"
+    ]
+   },
+   "returned": [
+    "delivery_740",
+    "delivery_741"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_660",
+    "as_of": "2026-07-25"
+   },
+   "returned": [
+    "outcome-report_1375",
+    "outcome-report_1376"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_660",
+    "metric": "paid_pickup_cancellation_rate",
+    "as_of": "2026-07-25"
+   },
+   "returned": [
+    "secondary-report_755"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_660",
+    "as_of": "2026-07-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_661",
+    "as_of": "2026-07-25"
+   },
+   "returned": [
+    "outcome-report_1377",
+    "outcome-report_1378"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_661",
+    "metric": "paid_pickup_cancellation_rate",
+    "as_of": "2026-07-25"
+   },
+   "returned": [
+    "secondary-report_756"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_661",
+    "as_of": "2026-07-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_662",
+    "as_of": "2026-07-25"
+   },
+   "returned": [
+    "outcome-report_1379",
+    "outcome-report_1380"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_662",
+    "metric": "paid_pickup_cancellation_rate",
+    "as_of": "2026-07-25"
+   },
+   "returned": [
+    "secondary-report_757"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_662",
+    "as_of": "2026-07-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_740",
+    "as_of": "2026-07-25"
+   },
+   "returned": [
+    "outcome-report_1082",
+    "outcome-report_1081"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_740",
+    "metric": "paid_pickup_cancellation_rate",
+    "as_of": "2026-07-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_740",
+    "as_of": "2026-07-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_741",
+    "as_of": "2026-07-25"
+   },
+   "returned": [
+    "outcome-report_1084",
+    "outcome-report_1083"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_741",
+    "metric": "paid_pickup_cancellation_rate",
+    "as_of": "2026-07-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_741",
+    "as_of": "2026-07-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_217",
+    "as_of": "2026-07-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_218",
+    "as_of": "2026-07-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_660",
+     "delivery_661",
+     "delivery_662",
+     "delivery_740",
+     "delivery_741"
+    ],
+    "as_of": "2026-07-25"
+   },
+   "returned": [
+    "ab-test_123"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_102",
+   "scope": {
+    "scope_id": "scope_217"
+   },
+   "spend_usd": 606.06,
+   "qualifying_outcomes": 78,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 7.77,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "paid_pickup_cancellation_rate",
+    "value": 6.6,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    28,
+    424
+   ],
+   "_deliveries": [
+    "delivery_660"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1376"
+   ],
+   "_secondary_reports": [
+    "secondary-report_755"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_176",
+   "scope": {
+    "scope_id": "scope_217"
+   },
+   "spend_usd": 606.06,
+   "qualifying_outcomes": 162,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.74,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "paid_pickup_cancellation_rate",
+    "value": 7.5,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    36,
+    480
+   ],
+   "_deliveries": [
+    "delivery_661"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1378"
+   ],
+   "_secondary_reports": [
+    "secondary-report_756"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_176",
+   "scope_id": "scope_217",
+   "funded": 135,
+   "reason": "funded in rank order; scope cap 135",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_102",
+   "scope_id": "scope_217",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_123",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "added opening line “Picking up one tiramisu tea? Check which drinks your shop has available.”",
+    "The CTA changed from no label to “Learn More”"
+   ],
+   "held_fixed": [
+    "audience eligibility",
+    "platform",
+    "placement",
+    "delivery dates",
+    "media asset",
+    "offer",
+    "original body copy",
+    "total arm spend"
+   ],
+   "finding": "arm_01 (ad_102): $7.77 per outcome (78 outcomes on $606.06); paid_pickup_cancellation_rate 6.6% (28/424), meets the <= 8% limit. arm_02 (ad_176): $3.74 per outcome (162 outcomes on $606.06); paid_pickup_cancellation_rate 7.5% (36/480), meets the <= 8% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. More than one element differs (or the change must be verified from the creative), so the result compares the full ads rather than crediting a single element.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_102",
+     "deliveries": [
+      "delivery_660"
+     ],
+     "spend_usd": 606.06,
+     "qualifying_outcomes": 78,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 7.77,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "paid_pickup_cancellation_rate",
+      "value": 6.6,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 8,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_176",
+     "deliveries": [
+      "delivery_661"
+     ],
+     "spend_usd": 606.06,
+     "qualifying_outcomes": 162,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 3.74,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "paid_pickup_cancellation_rate",
+      "value": 7.5,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 8,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": false,
+   "_change_text": "Added an opening line to the existing ad copy. The CTA changed from no label to “Learn More”.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_102",
+     "deliveries": [
+      "delivery_660"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 606.06,
+      "qualifying_outcomes": 78,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 7.77,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "paid_pickup_cancellation_rate",
+       "value": 6.6,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 8,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       28,
+       424
+      ],
+      "_deliveries": [
+       "delivery_660"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1376"
+      ],
+      "_secondary_reports": [
+       "secondary-report_755"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_176",
+     "deliveries": [
+      "delivery_661"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 606.06,
+      "qualifying_outcomes": 162,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 3.74,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "paid_pickup_cancellation_rate",
+       "value": 7.5,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 8,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       36,
+       480
+      ],
+      "_deliveries": [
+       "delivery_661"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1378"
+      ],
+      "_secondary_reports": [
+       "secondary-report_756"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_176",
+     "element": "copy and CTA",
+     "proposed_change": "Maintain the combination of the added opening line and the 'Learn More' CTA when running ad_176.",
+     "reference": "Picking up one tiramisu tea? Check which drinks your shop has available.",
+     "reason": "Ad_176 achieved a lower cost per outcome of $3.74 compared to ad_102 at $7.77 while meeting the secondary cancellation limit.",
+     "source_id": "ad_176"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_123",
+     "varied": [
+      "added opening line “Picking up one tiramisu tea? Check which drinks your shop has available.”",
+      "The CTA changed from no label to “Learn More”"
+     ],
+     "what_changed": "The completed test varied more than one element by adding an opening line and changing the CTA simultaneously, meaning we cannot credit a single creative edit for the performance difference."
+    }
+   ],
+   "rationale": "The plan allocates the 135 USD budget to ad_176 within scope_217, securing a cost per outcome of 3.74 USD while maintaining a paid pickup cancellation rate of 7.5%, which successfully respects the secondary limit of <= 8%. Ad_102 was left unfunded because the scope cap was already used. We cannot claim a single creative edit drove the improvement in fulfilled paid featured-drink orders because the completed test modified both the opening line and the CTA at the same time. Consequently, we compare the full ads rather than isolating a single change. New evidence isolating the individual impact of each edit would be required to change this finding.",
+   "evidence": [
+    {
+     "source_id": "ad_176",
+     "detail": "Cost per outcome is 3.74 USD with 162 qualifying outcomes on $606.06 spend and a paid pickup cancellation rate of 7.5%."
+    },
+    {
+     "source_id": "ad_102",
+     "detail": "Cost per outcome is 7.77 USD with 78 qualifying outcomes on $606.06 spend and a paid pickup cancellation rate of 6.6%."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_176",
+   "scope": {
+    "scope_id": "scope_217"
+   },
+   "allocation_usd": 135
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

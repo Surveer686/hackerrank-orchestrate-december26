@@ -1,0 +1,541 @@
+{
+ "case_id": "case_391",
+ "as_of": "2026-07-03",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_18"
+   },
+   "returned": [
+    "campaign_18"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_391"
+   },
+   "returned": [
+    "scope_1275",
+    "scope_1276"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_18"
+   },
+   "returned": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1275",
+     "scope_1276"
+    ]
+   },
+   "returned": [
+    "delivery_2229",
+    "delivery_2230",
+    "delivery_2231"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2229",
+    "as_of": "2026-07-03"
+   },
+   "returned": [
+    "outcome-report_4684",
+    "outcome-report_5274"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2229",
+    "metric": "substitution_rate",
+    "as_of": "2026-07-03"
+   },
+   "returned": [
+    "secondary-report_2257"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2229",
+    "as_of": "2026-07-03"
+   },
+   "returned": [
+    "video-segment_615",
+    "video-segment_616",
+    "video-segment_617"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2230",
+    "as_of": "2026-07-03"
+   },
+   "returned": [
+    "outcome-report_4686",
+    "outcome-report_5275"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2230",
+    "metric": "substitution_rate",
+    "as_of": "2026-07-03"
+   },
+   "returned": [
+    "secondary-report_2258"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2230",
+    "as_of": "2026-07-03"
+   },
+   "returned": [
+    "video-segment_618",
+    "video-segment_619",
+    "video-segment_620"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2231",
+    "as_of": "2026-07-03"
+   },
+   "returned": [
+    "outcome-report_4688",
+    "outcome-report_4689"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2231",
+    "metric": "substitution_rate",
+    "as_of": "2026-07-03"
+   },
+   "returned": [
+    "secondary-report_2259"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2231",
+    "as_of": "2026-07-03"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1275",
+    "as_of": "2026-07-03"
+   },
+   "returned": [
+    "ad-limit_940",
+    "ad-limit_939"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1276",
+    "as_of": "2026-07-03"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2229",
+     "delivery_2230",
+     "delivery_2231"
+    ],
+    "as_of": "2026-07-03"
+   },
+   "returned": [
+    "ab-test_391"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_220",
+   "scope": {
+    "scope_id": "scope_1275"
+   },
+   "spend_usd": 664.08,
+   "qualifying_outcomes": 110,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 6.04,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "substitution_rate",
+    "value": 7.41,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    32,
+    432
+   ],
+   "_deliveries": [
+    "delivery_2230"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5275"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2258"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_221",
+   "scope": {
+    "scope_id": "scope_1275"
+   },
+   "spend_usd": 664.08,
+   "qualifying_outcomes": 82,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 8.1,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "substitution_rate",
+    "value": 6.38,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    24,
+    376
+   ],
+   "_deliveries": [
+    "delivery_2229"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5274"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2257"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_220",
+   "scope_id": "scope_1275",
+   "funded": 160,
+   "reason": "funded in rank order; scope cap 160, ad limit ad-limit_940 160",
+   "limit_id": "ad-limit_940"
+  },
+  {
+   "ad_variant_id": "ad_221",
+   "scope_id": "scope_1275",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_391",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "The planned comparison changed the presentation"
+   ],
+   "held_fixed": [
+    "eligible randomized audience",
+    "placement",
+    "delivery dates",
+    "qualifying cohort",
+    "Offer",
+    "destination"
+   ],
+   "finding": "arm_01 (ad_221): $8.1 per outcome (82 outcomes on $664.08); substitution_rate 6.38% (24/376), meets the <= 10% limit. arm_02 (ad_220): $6.04 per outcome (110 outcomes on $664.08); substitution_rate 7.41% (32/432), meets the <= 10% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. More than one element differs (or the change must be verified from the creative), so the result compares the full ads rather than crediting a single element.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_221",
+     "deliveries": [
+      "delivery_2229"
+     ],
+     "spend_usd": 664.08,
+     "qualifying_outcomes": 82,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 8.1,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "substitution_rate",
+      "value": 6.38,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_220",
+     "deliveries": [
+      "delivery_2230"
+     ],
+     "spend_usd": 664.08,
+     "qualifying_outcomes": 110,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 6.04,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "substitution_rate",
+      "value": 7.41,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": false,
+   "_change_text": "The planned comparison changed the presentation.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_221",
+     "deliveries": [
+      "delivery_2229"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 664.08,
+      "qualifying_outcomes": 82,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 8.1,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "substitution_rate",
+       "value": 6.38,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       24,
+       376
+      ],
+      "_deliveries": [
+       "delivery_2229"
+      ],
+      "_outcome_reports": [
+       "outcome-report_5274"
+      ],
+      "_secondary_reports": [
+       "secondary-report_2257"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_220",
+     "deliveries": [
+      "delivery_2230"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 664.08,
+      "qualifying_outcomes": 110,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 6.04,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "substitution_rate",
+       "value": 7.41,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       32,
+       432
+      ],
+      "_deliveries": [
+       "delivery_2230"
+      ],
+      "_outcome_reports": [
+       "outcome-report_5275"
+      ],
+      "_secondary_reports": [
+       "secondary-report_2258"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  },
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_220 copy line",
+    "ad_220 with the edited copy line"
+   ],
+   "varied": [
+    "copy line"
+   ],
+   "held_fixed": [
+    "Atlanta audience",
+    "placement",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and substitution rate stays at or below 10% once both arms settle; otherwise keep the current copy line.",
+   "_base": [
+    "ad_220",
+    "scope_1275"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_220",
+     "element": "visual segment",
+     "proposed_change": "Incorporate and emphasize the high-retention kitchen counter and green juice segment into the primary visual flow.",
+     "reference": "00:08.9–00:10.5",
+     "reason": "This window achieves the highest retention percentage (88.7%) and strong CTA engagement, making it ideal to build upon for the rollout-ready creative.",
+     "source_id": "video-segment_620"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_220 copy line",
+     "ad_220 with the edited copy line"
+    ],
+    "varied": [
+     "copy line"
+    ],
+    "held_fixed": [
+     "Atlanta audience",
+     "placement",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and substitution rate stays at or below 10% once both arms settle; otherwise keep the current copy line."
+   },
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_391",
+     "varied": [
+      "The planned comparison changed the presentation"
+     ],
+     "what_changed": "The trial compared ad_221 ($8.1 per outcome, 6.38% substitution rate) and ad_220 ($6.04 per outcome, 7.41% substitution rate). Multiple elements differ between the two video ads, so the result compares the full ads rather than crediting a single element."
+    }
+   ],
+   "rationale": "The plan allocates the $160 budget to ad_220 because it achieved a lower cost per outcome ($6.04) than ad_221 ($8.10) while comfortably meeting the secondary limit of substitution rate <= 10% at 7.41%. Unfunded options like ad_221 were skipped because ad_220 is the superior performer on the primary objective and the scope cap is already reached. The proposed A/B test evaluates a copy line edit while keeping the Atlanta audience, placement, CTA, offer, delivery dates, and spend per arm fixed. New evidence showing a reversal in primary metric performance or a breach of the 10% substitution rate limit would change the plan.",
+   "evidence": [
+    {
+     "source_id": "video-segment_620",
+     "detail": "Window 00:08.9–00:10.5 achieved 88.7% retention and 0.98 cta clicks per 100 starts."
+    },
+    {
+     "source_id": "ad_220",
+     "detail": "ad_220 delivered 110 qualifying outcomes on $664.08 spend with a cost per outcome of $6.04 and 7.41% substitution rate."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_220",
+   "scope": {
+    "scope_id": "scope_1275"
+   },
+   "allocation_usd": 160
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

@@ -1,0 +1,490 @@
+{
+ "case_id": "case_503",
+ "as_of": "2026-10-09",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_29"
+   },
+   "returned": [
+    "campaign_29"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_503"
+   },
+   "returned": [
+    "scope_246",
+    "scope_247"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_29"
+   },
+   "returned": [
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_246",
+     "scope_247"
+    ]
+   },
+   "returned": [
+    "delivery_704",
+    "delivery_705",
+    "delivery_706"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_704",
+    "as_of": "2026-10-09"
+   },
+   "returned": [
+    "outcome-report_1464",
+    "outcome-report_1463"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_704",
+    "metric": "first_exercise_test_failure_rate",
+    "as_of": "2026-10-09"
+   },
+   "returned": [
+    "secondary-report_802"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_704",
+    "as_of": "2026-10-09"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_705",
+    "as_of": "2026-10-09"
+   },
+   "returned": [
+    "outcome-report_1466",
+    "outcome-report_1465"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_705",
+    "metric": "first_exercise_test_failure_rate",
+    "as_of": "2026-10-09"
+   },
+   "returned": [
+    "secondary-report_803"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_705",
+    "as_of": "2026-10-09"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_706",
+    "as_of": "2026-10-09"
+   },
+   "returned": [
+    "outcome-report_1468",
+    "outcome-report_1467"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_706",
+    "metric": "first_exercise_test_failure_rate",
+    "as_of": "2026-10-09"
+   },
+   "returned": [
+    "secondary-report_804"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_706",
+    "as_of": "2026-10-09"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_246",
+    "as_of": "2026-10-09"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_247",
+    "as_of": "2026-10-09"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_704",
+     "delivery_705",
+     "delivery_706"
+    ],
+    "as_of": "2026-10-09"
+   },
+   "returned": [
+    "ab-test_503"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_135",
+   "scope": {
+    "scope_id": "scope_246"
+   },
+   "spend_usd": 324.68,
+   "qualifying_outcomes": 48,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 6.76,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_exercise_test_failure_rate",
+    "value": 10.68,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    33,
+    309
+   ],
+   "_deliveries": [
+    "delivery_704"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1464"
+   ],
+   "_secondary_reports": [
+    "secondary-report_802"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_186",
+   "scope": {
+    "scope_id": "scope_246"
+   },
+   "spend_usd": 324.68,
+   "qualifying_outcomes": 104,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.12,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_exercise_test_failure_rate",
+    "value": 11.46,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    44,
+    384
+   ],
+   "_deliveries": [
+    "delivery_705"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1466"
+   ],
+   "_secondary_reports": [
+    "secondary-report_803"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_186",
+   "scope_id": "scope_246",
+   "funded": 125,
+   "reason": "funded in rank order; scope cap 125",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_135",
+   "scope_id": "scope_246",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_503",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "added opening line “Run the starter tests before submitting your first agent-change review.”",
+    "The CTA changed from “Open the starter exercise” to “Learn More”"
+   ],
+   "held_fixed": [
+    "audience eligibility",
+    "platform",
+    "placement",
+    "delivery dates",
+    "media asset",
+    "offer",
+    "original body copy",
+    "total arm spend"
+   ],
+   "finding": "arm_01 (ad_135): $6.76 per outcome (48 outcomes on $324.68); first_exercise_test_failure_rate 10.68% (33/309), meets the <= 12% limit. arm_02 (ad_186): $3.12 per outcome (104 outcomes on $324.68); first_exercise_test_failure_rate 11.46% (44/384), meets the <= 12% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. More than one element differs (or the change must be verified from the creative), so the result compares the full ads rather than crediting a single element.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_135",
+     "deliveries": [
+      "delivery_704"
+     ],
+     "spend_usd": 324.68,
+     "qualifying_outcomes": 48,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 6.76,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "first_exercise_test_failure_rate",
+      "value": 10.68,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 12,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_186",
+     "deliveries": [
+      "delivery_705"
+     ],
+     "spend_usd": 324.68,
+     "qualifying_outcomes": 104,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 3.12,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "first_exercise_test_failure_rate",
+      "value": 11.46,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 12,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": false,
+   "_change_text": "Added an opening line to the existing ad copy. The CTA changed from “Open the starter exercise” to “Learn More”.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_135",
+     "deliveries": [
+      "delivery_704"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 324.68,
+      "qualifying_outcomes": 48,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 6.76,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "first_exercise_test_failure_rate",
+       "value": 10.68,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 12,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       33,
+       309
+      ],
+      "_deliveries": [
+       "delivery_704"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1464"
+      ],
+      "_secondary_reports": [
+       "secondary-report_802"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_186",
+     "deliveries": [
+      "delivery_705"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 324.68,
+      "qualifying_outcomes": 104,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 3.12,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "first_exercise_test_failure_rate",
+       "value": 11.46,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 12,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       44,
+       384
+      ],
+      "_deliveries": [
+       "delivery_705"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1466"
+      ],
+      "_secondary_reports": [
+       "secondary-report_803"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_186",
+     "element": "opening line and CTA",
+     "proposed_change": "Keep the added opening line 'Run the starter tests before submitting your first agent-change review.' and the CTA 'Learn More'.",
+     "reference": "Run the starter tests before submitting your first agent-change review.",
+     "reason": "ad_186 achieved a cost per outcome of 3.12 USD with 104 qualifying outcomes, outperforming ad_135, while maintaining a first exercise test failure rate of 11.46% which meets the <= 12% limit.",
+     "source_id": "ad_186"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_503",
+     "varied": [
+      "added opening line “Run the starter tests before submitting your first agent-change review.”",
+      "The CTA changed from “Open the starter exercise” to “Learn More”"
+     ],
+     "what_changed": "More than one element differs between arm_01 and arm_02, so we cannot claim a single creative edit caused the improvement; the test compares the full ads."
+    }
+   ],
+   "rationale": "The plan allocates 125 USD to ad_186, which delivered 104 outcomes at 3.12 USD per outcome, meeting the secondary limit of 11.46% against the 12% threshold. Unfunded options such as ad_135 were skipped because the scope cap was already used. We cannot claim a single creative edit because the test varied both the opening line and the CTA simultaneously. Evidence that would change the plan includes a higher test failure rate exceeding 12% or a lower cost per outcome from alternative variants.",
+   "evidence": [
+    {
+     "source_id": "ad_186",
+     "detail": "ad_186 achieved 3.12 USD per outcome across 104 qualifying outcomes with a first exercise test failure rate of 11.46%."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_186",
+   "scope": {
+    "scope_id": "scope_246"
+   },
+   "allocation_usd": 125
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

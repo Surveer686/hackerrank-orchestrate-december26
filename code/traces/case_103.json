@@ -1,0 +1,330 @@
+{
+ "case_id": "case_103",
+ "as_of": "2026-01-15",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_12"
+   },
+   "returned": [
+    "campaign_12"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_103"
+   },
+   "returned": [
+    "scope_1115",
+    "scope_1116"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_12"
+   },
+   "returned": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1115",
+     "scope_1116"
+    ]
+   },
+   "returned": [
+    "delivery_2008",
+    "delivery_2009",
+    "delivery_2010"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2008",
+    "as_of": "2026-01-15"
+   },
+   "returned": [
+    "outcome-report_4219",
+    "outcome-report_4218"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2008",
+    "metric": "qualified_demo_no_show_rate",
+    "as_of": "2026-01-15"
+   },
+   "returned": [
+    "secondary-report_2071"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2008",
+    "as_of": "2026-01-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2009",
+    "as_of": "2026-01-15"
+   },
+   "returned": [
+    "outcome-report_4221",
+    "outcome-report_4220"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2009",
+    "metric": "qualified_demo_no_show_rate",
+    "as_of": "2026-01-15"
+   },
+   "returned": [
+    "secondary-report_2072"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2009",
+    "as_of": "2026-01-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2010",
+    "as_of": "2026-01-15"
+   },
+   "returned": [
+    "outcome-report_4223",
+    "outcome-report_4222"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2010",
+    "metric": "qualified_demo_no_show_rate",
+    "as_of": "2026-01-15"
+   },
+   "returned": [
+    "secondary-report_2073"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2010",
+    "as_of": "2026-01-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1115",
+    "as_of": "2026-01-15"
+   },
+   "returned": [
+    "ad-limit_647",
+    "ad-limit_644"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1116",
+    "as_of": "2026-01-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2008",
+     "delivery_2009",
+     "delivery_2010"
+    ],
+    "as_of": "2026-01-15"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_54",
+   "scope": {
+    "scope_id": "scope_1115"
+   },
+   "spend_usd": 315.6,
+   "qualifying_outcomes": 24,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 13.15,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "qualified_demo_no_show_rate",
+    "value": 17.74,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 20,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    11,
+    62
+   ],
+   "_deliveries": [
+    "delivery_2008"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4219"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2071"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_55",
+   "scope": {
+    "scope_id": "scope_1115"
+   },
+   "spend_usd": 315.6,
+   "qualifying_outcomes": 24,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 13.15,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "qualified_demo_no_show_rate",
+    "value": 16.98,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 20,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    18,
+    106
+   ],
+   "_deliveries": [
+    "delivery_2009"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4221"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2072"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_55",
+   "scope_id": "scope_1115",
+   "funded": 108,
+   "reason": "funded in rank order; scope cap 130, ad limit ad-limit_644 108",
+   "limit_id": "ad-limit_644"
+  },
+  {
+   "ad_variant_id": "ad_54",
+   "scope_id": "scope_1115",
+   "funded": 22,
+   "reason": "funded in rank order; scope cap 130, ad limit ad-limit_647 130",
+   "limit_id": "ad-limit_647"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_55",
+     "element": "artwork and CTA",
+     "proposed_change": "Keep the green gradient background, white Ramp logo, UI cards displaying AI token spend insights, and the 'Request a demo' CTA.",
+     "reference": "media/ramp/ai-spend-visibility-29895819873336825.jpg",
+     "reason": "ad_55 is eligible for the Northeast Ramp follow-up slot, and its artwork and CTA correctly match the sign-off requirements for Token Spend Management.",
+     "source_id": "ad_55"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates 108 USD to ad_55 and 22 USD to ad_54, totaling 130 USD in budget, directly supporting the objective of cost_per_outcome while maintaining the secondary no-show rate limit below 20 percent. Ad_55 is the eligible variant for the Northeast Ramp follow-up slot as indicated by its matching Token Spend Management focus and demo CTA. Unfunded options were skipped based on settled rank order and caps. Evidence confirming confirmed metrics of 13.15 USD cost per outcome would change the plan if performance or eligibility shifted.",
+   "evidence": [
+    {
+     "source_id": "ad_55",
+     "detail": "Ad ad_55 has a confirmed cost per outcome of 13.15 USD and a secondary qualified demo no-show rate of 16.98 percent."
+    },
+    {
+     "source_id": "ad_54",
+     "detail": "Ad ad_54 has a confirmed cost per outcome of 13.15 USD and a secondary qualified demo no-show rate of 17.74 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_55",
+   "scope": {
+    "scope_id": "scope_1115"
+   },
+   "allocation_usd": 108
+  },
+  {
+   "ad_variant_id": "ad_54",
+   "scope": {
+    "scope_id": "scope_1115"
+   },
+   "allocation_usd": 22
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

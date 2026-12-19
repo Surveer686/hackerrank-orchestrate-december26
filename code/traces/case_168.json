@@ -1,0 +1,373 @@
+{
+ "case_id": "case_168",
+ "as_of": "2026-03-11",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned": [
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_168"
+   },
+   "returned": [
+    "scope_404",
+    "scope_405"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_404",
+     "scope_405"
+    ]
+   },
+   "returned": [
+    "delivery_929",
+    "delivery_930",
+    "delivery_931"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_929",
+    "as_of": "2026-03-11"
+   },
+   "returned": [
+    "outcome-report_1895",
+    "outcome-report_1891"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_929",
+    "metric": "number_transfer_failure_rate",
+    "as_of": "2026-03-11"
+   },
+   "returned": [
+    "secondary-report_998"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_929",
+    "as_of": "2026-03-11"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_930",
+    "as_of": "2026-03-11"
+   },
+   "returned": [
+    "outcome-report_1893",
+    "outcome-report_1892"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_930",
+    "metric": "number_transfer_failure_rate",
+    "as_of": "2026-03-11"
+   },
+   "returned": [
+    "secondary-report_999"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_930",
+    "as_of": "2026-03-11"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_931",
+    "as_of": "2026-03-11"
+   },
+   "returned": [
+    "outcome-report_1897",
+    "outcome-report_1896"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_931",
+    "metric": "number_transfer_failure_rate",
+    "as_of": "2026-03-11"
+   },
+   "returned": [
+    "secondary-report_1000"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_931",
+    "as_of": "2026-03-11"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_404",
+    "as_of": "2026-03-11"
+   },
+   "returned": [
+    "ad-limit_87"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_405",
+    "as_of": "2026-03-11"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_929",
+     "delivery_930",
+     "delivery_931"
+    ],
+    "as_of": "2026-03-11"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_28",
+   "scope": {
+    "scope_id": "scope_404"
+   },
+   "spend_usd": 470.7,
+   "qualifying_outcomes": 0,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": null,
+    "unit": "USD",
+    "status": "unavailable"
+   },
+   "secondary": {
+    "name": "number_transfer_failure_rate",
+    "value": 7.87,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    20,
+    254
+   ],
+   "_deliveries": [
+    "delivery_929"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1895"
+   ],
+   "_secondary_reports": [
+    "secondary-report_998"
+   ],
+   "_settles_on": [],
+   "_primary_reason": "zero confirmed outcomes (cost per outcome undefined)",
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_29",
+   "scope": {
+    "scope_id": "scope_404"
+   },
+   "spend_usd": 558.95,
+   "qualifying_outcomes": 60,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 9.32,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "number_transfer_failure_rate",
+    "value": 7.55,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    24,
+    318
+   ],
+   "_deliveries": [
+    "delivery_930"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1893"
+   ],
+   "_secondary_reports": [
+    "secondary-report_999"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_28",
+   "scope_id": "scope_404",
+   "funded": 0,
+   "reason": "primary unavailable (zero confirmed outcomes (cost per outcome undefined))"
+  },
+  {
+   "ad_variant_id": "ad_29",
+   "scope_id": "scope_404",
+   "funded": 72,
+   "reason": "funded in rank order; no scope cap, ad limit ad-limit_87 72",
+   "limit_id": "ad-limit_87"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_29 copy line",
+    "ad_29 with the edited copy line"
+   ],
+   "varied": [
+    "copy line"
+   ],
+   "held_fixed": [
+    "Dallas–Fort Worth audience",
+    "placement",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and number transfer failure rate stays at or below 10% once both arms settle; otherwise keep the current copy line.",
+   "_base": [
+    "ad_29",
+    "scope_404"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_29",
+     "element": "copy line",
+     "proposed_change": "Revise copy to highlight checking unlocked phones before switching.",
+     "reference": "Same phones. New plan.",
+     "reason": "Builds on the successful engagement window confirming 60 qualifying outcomes while keeping transfer failure at 7.55%.",
+     "source_id": "ad_29"
+    },
+    {
+     "ad_variant_id": "ad_28",
+     "element": "image and copy",
+     "proposed_change": "Test a new creative since the current cohort has a settled count of zero.",
+     "reference": null,
+     "reason": "Ad 28 yielded zero qualifying outcomes, triggering the account note condition for a follow-up creative test.",
+     "source_id": "ad_28"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_29 copy line",
+     "ad_29 with the edited copy line"
+    ],
+    "varied": [
+     "copy line"
+    ],
+    "held_fixed": [
+     "Dallas–Fort Worth audience",
+     "placement",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and number transfer failure rate stays at or below 10% once both arms settle; otherwise keep the current copy line."
+   },
+   "comparison_notes": [],
+   "rationale": "The plan allocates $72 to ad_29 to drive cost-effective outcomes, leaving $73 unallocated out of the $145 budget. Ad_28 is unfunded because its primary metric is unavailable due to zero confirmed outcomes. Both active variants respect the secondary limit where the number transfer failure rate must be at or below 10%, with ad_29 achieving 7.55% and ad_28 at 7.87%. A follow-up creative test is recommended for ad_28 since its current cohort settled with a count of zero. New evidence showing improved primary metric performance or lower transfer failure rates for ad_28 would change future budget allocations.",
+   "evidence": [
+    {
+     "source_id": "ad_29",
+     "detail": "ad_29 achieved 60 qualifying outcomes at a cost per outcome of $9.32 with a number transfer failure rate of 7.55%."
+    },
+    {
+     "source_id": "ad_28",
+     "detail": "ad_28 recorded 0 qualifying outcomes and an unavailable cost per outcome with a 7.87% number transfer failure rate."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_29",
+   "scope": {
+    "scope_id": "scope_404"
+   },
+   "allocation_usd": 72
+  }
+ ],
+ "unallocated_budget_usd": 73
+}

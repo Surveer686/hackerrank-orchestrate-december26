@@ -1,0 +1,616 @@
+{
+ "case_id": "case_41",
+ "as_of": "2026-12-12",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_04"
+   },
+   "returned": [
+    "campaign_04"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_41"
+   },
+   "returned": [
+    "scope_140",
+    "scope_141"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_04"
+   },
+   "returned": [
+    "ad_147",
+    "ad_148",
+    "ad_18",
+    "ad_19",
+    "ad_21",
+    "ad_22",
+    "ad_23",
+    "ad_20"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_140",
+     "scope_141"
+    ]
+   },
+   "returned": [
+    "delivery_543",
+    "delivery_544",
+    "delivery_545"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": [
+     "ad_20"
+    ]
+   },
+   "returned": [
+    "delivery_2050",
+    "delivery_2096",
+    "delivery_726",
+    "delivery_727"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_543",
+    "as_of": "2026-12-12"
+   },
+   "returned": [
+    "outcome-report_1142",
+    "outcome-report_1141"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_543",
+    "metric": "rejected_eligible_area_claim_rate",
+    "as_of": "2026-12-12"
+   },
+   "returned": [
+    "secondary-report_633"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_543",
+    "as_of": "2026-12-12"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_544",
+    "as_of": "2026-12-12"
+   },
+   "returned": [
+    "outcome-report_1144",
+    "outcome-report_1143"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_544",
+    "metric": "rejected_eligible_area_claim_rate",
+    "as_of": "2026-12-12"
+   },
+   "returned": [
+    "secondary-report_634"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_544",
+    "as_of": "2026-12-12"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_545",
+    "as_of": "2026-12-12"
+   },
+   "returned": [
+    "outcome-report_1146",
+    "outcome-report_1145"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_545",
+    "metric": "rejected_eligible_area_claim_rate",
+    "as_of": "2026-12-12"
+   },
+   "returned": [
+    "secondary-report_635"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_545",
+    "as_of": "2026-12-12"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2050",
+    "as_of": "2026-12-12"
+   },
+   "returned": [
+    "outcome-report_4308",
+    "outcome-report_4307"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2050",
+    "metric": "rejected_eligible_area_claim_rate",
+    "as_of": "2026-12-12"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2050",
+    "as_of": "2026-12-12"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2096",
+    "as_of": "2026-12-12"
+   },
+   "returned": [
+    "outcome-report_4403",
+    "outcome-report_4404"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2096",
+    "metric": "rejected_eligible_area_claim_rate",
+    "as_of": "2026-12-12"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2096",
+    "as_of": "2026-12-12"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_726",
+    "as_of": "2026-12-12"
+   },
+   "returned": [
+    "outcome-report_1054",
+    "outcome-report_1053"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_726",
+    "metric": "rejected_eligible_area_claim_rate",
+    "as_of": "2026-12-12"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_726",
+    "as_of": "2026-12-12"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_727",
+    "as_of": "2026-12-12"
+   },
+   "returned": [
+    "outcome-report_1056",
+    "outcome-report_1055"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_727",
+    "metric": "rejected_eligible_area_claim_rate",
+    "as_of": "2026-12-12"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_727",
+    "as_of": "2026-12-12"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_140",
+    "as_of": "2026-12-12"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_141",
+    "as_of": "2026-12-12"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_543",
+     "delivery_544",
+     "delivery_545",
+     "delivery_2050",
+     "delivery_2096",
+     "delivery_726",
+     "delivery_727"
+    ],
+    "as_of": "2026-12-12"
+   },
+   "returned": [
+    "ab-test_41"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_147",
+   "scope": {
+    "scope_id": "scope_140"
+   },
+   "spend_usd": 665.35,
+   "qualifying_outcomes": 175,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.8,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "rejected_eligible_area_claim_rate",
+    "value": 6.86,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    49,
+    714
+   ],
+   "_deliveries": [
+    "delivery_544"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1144"
+   ],
+   "_secondary_reports": [
+    "secondary-report_634"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_21",
+   "scope": {
+    "scope_id": "scope_140"
+   },
+   "spend_usd": 665.35,
+   "qualifying_outcomes": 77,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 8.64,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "rejected_eligible_area_claim_rate",
+    "value": 7.27,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    56,
+    770
+   ],
+   "_deliveries": [
+    "delivery_543"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1142"
+   ],
+   "_secondary_reports": [
+    "secondary-report_633"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_147",
+   "scope_id": "scope_140",
+   "funded": 135,
+   "reason": "funded in rank order; scope cap 135",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_21",
+   "scope_id": "scope_140",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_41",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "added opening line “Find a participating Secret Santa poster to start your gift claim.”"
+   ],
+   "held_fixed": [
+    "audience eligibility",
+    "platform",
+    "placement",
+    "delivery dates",
+    "media asset",
+    "offer",
+    "original body copy",
+    "CTA label",
+    "total arm spend"
+   ],
+   "finding": "arm_01 (ad_21): $8.64 per outcome (77 outcomes on $665.35); rejected_eligible_area_claim_rate 7.27% (56/770), meets the <= 8% limit. arm_02 (ad_147): $3.8 per outcome (175 outcomes on $665.35); rejected_eligible_area_claim_rate 6.86% (49/714), meets the <= 8% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. The comparison isolates this one change, so it can take the credit.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_21",
+     "deliveries": [
+      "delivery_543"
+     ],
+     "spend_usd": 665.35,
+     "qualifying_outcomes": 77,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 8.64,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "rejected_eligible_area_claim_rate",
+      "value": 7.27,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 8,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_147",
+     "deliveries": [
+      "delivery_544"
+     ],
+     "spend_usd": 665.35,
+     "qualifying_outcomes": 175,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 3.8,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "rejected_eligible_area_claim_rate",
+      "value": 6.86,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 8,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": true,
+   "_change_text": "Added an opening line to the existing ad copy.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_21",
+     "deliveries": [
+      "delivery_543"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 665.35,
+      "qualifying_outcomes": 77,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 8.64,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "rejected_eligible_area_claim_rate",
+       "value": 7.27,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 8,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       56,
+       770
+      ],
+      "_deliveries": [
+       "delivery_543"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1142"
+      ],
+      "_secondary_reports": [
+       "secondary-report_633"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_147",
+     "deliveries": [
+      "delivery_544"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 665.35,
+      "qualifying_outcomes": 175,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 3.8,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "rejected_eligible_area_claim_rate",
+       "value": 6.86,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 8,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       49,
+       714
+      ],
+      "_deliveries": [
+       "delivery_544"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1144"
+      ],
+      "_secondary_reports": [
+       "secondary-report_634"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_147",
+     "element": "ad copy",
+     "proposed_change": "Keep the added opening line 'Find a participating Secret Santa poster to start your gift claim.'",
+     "reference": "Find a participating Secret Santa poster to start your gift claim.",
+     "reason": "Adding this line improved confirmed free-gift claims, reducing cost per outcome from $8.64 to $3.80 while keeping the secondary metric within the limit.",
+     "source_id": "ad_147"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_41",
+     "varied": [
+      "added opening line “Find a participating Secret Santa poster to start your gift claim.”"
+     ],
+     "what_changed": "Arm 02 (ad_147) added an opening line to the existing ad copy compared to Arm 01 (ad_21)."
+    }
+   ],
+   "rationale": "The plan allocates the $135 budget entirely to ad_147 to maximize confirmed free-gift claims based on settled evidence from completed test ab-test_41. Ad_147 achieved a cost per outcome of $3.80 compared to $8.64 for ad_21, while maintaining a rejected eligible area claim rate of 6.86%, which is well below the secondary limit of 8%. Ad_21 was left unfunded because its scope cap was already used and its performance was inferior. Future evidence showing shifts in cost per outcome or secondary metric rates would be required to alter this allocation.",
+   "evidence": [
+    {
+     "source_id": "ad_147",
+     "detail": "ad_147 achieved 175 qualifying outcomes at a cost of $3.80 per outcome and a rejected eligible area claim rate of 6.86%."
+    },
+    {
+     "source_id": "ad_21",
+     "detail": "ad_21 achieved 77 qualifying outcomes at a cost of $8.64 per outcome and a rejected eligible area claim rate of 7.27%."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_147",
+   "scope": {
+    "scope_id": "scope_140"
+   },
+   "allocation_usd": 135
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

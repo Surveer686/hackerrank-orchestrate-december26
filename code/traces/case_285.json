@@ -1,0 +1,354 @@
+{
+ "case_id": "case_285",
+ "as_of": "2026-06-21",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned": [
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_285"
+   },
+   "returned": [
+    "scope_1212",
+    "scope_1213",
+    "scope_1214"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1212",
+     "scope_1213",
+     "scope_1214"
+    ]
+   },
+   "returned": [
+    "delivery_2144",
+    "delivery_2145",
+    "delivery_2146",
+    "delivery_2147"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2144",
+    "as_of": "2026-06-21"
+   },
+   "returned": [
+    "outcome-report_4502",
+    "outcome-report_4508",
+    "outcome-report_4503"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2144",
+    "metric": "coastal_collection_return_rate",
+    "as_of": "2026-06-21"
+   },
+   "returned": [
+    "secondary-report_2188"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2144",
+    "as_of": "2026-06-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2145",
+    "as_of": "2026-06-21"
+   },
+   "returned": [
+    "outcome-report_4504",
+    "outcome-report_4505"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2145",
+    "metric": "coastal_collection_return_rate",
+    "as_of": "2026-06-21"
+   },
+   "returned": [
+    "secondary-report_2189"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2145",
+    "as_of": "2026-06-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2146",
+    "as_of": "2026-06-21"
+   },
+   "returned": [
+    "outcome-report_4506",
+    "outcome-report_4507"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2146",
+    "metric": "coastal_collection_return_rate",
+    "as_of": "2026-06-21"
+   },
+   "returned": [
+    "secondary-report_2190"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2146",
+    "as_of": "2026-06-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2147",
+    "as_of": "2026-06-21"
+   },
+   "returned": [
+    "outcome-report_4509"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2147",
+    "metric": "coastal_collection_return_rate",
+    "as_of": "2026-06-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2147",
+    "as_of": "2026-06-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1212",
+    "as_of": "2026-06-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1213",
+    "as_of": "2026-06-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1214",
+    "as_of": "2026-06-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2144",
+     "delivery_2145",
+     "delivery_2146",
+     "delivery_2147"
+    ],
+    "as_of": "2026-06-21"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_123",
+   "scope": {
+    "scope_id": "scope_1213"
+   },
+   "spend_usd": 817.8,
+   "qualifying_outcomes": 190,
+   "primary": {
+    "name": "net_value",
+    "value": 7162.2,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "coastal_collection_return_rate",
+    "value": 4.55,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    17,
+    374
+   ],
+   "_deliveries": [
+    "delivery_2144"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4503"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2188"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_124",
+   "scope": {
+    "scope_id": "scope_1213"
+   },
+   "spend_usd": 817.8,
+   "qualifying_outcomes": 150,
+   "primary": {
+    "name": "net_value",
+    "value": 5482.2,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "coastal_collection_return_rate",
+    "value": 6.35,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    28,
+    441
+   ],
+   "_deliveries": [
+    "delivery_2145"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4505"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2189"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_123",
+   "scope_id": "scope_1213",
+   "funded": 155,
+   "reason": "funded in rank order; scope cap 155",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_124",
+   "scope_id": "scope_1213",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_123",
+     "element": "visual details",
+     "proposed_change": "Keep the split-screen image showing the full upper body and close-up of the earbud.",
+     "reference": "Young man with brown hair wearing blue Bose Sport Open Earbuds",
+     "reason": "It successfully drives net contribution of 7162.2 USD while maintaining a return rate of 4.55 percent below the limit of 8 percent.",
+     "source_id": "ad_123"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates the entire budget of 155 USD to ad_123 because it achieves a higher net value of 7162.2 USD and a lower return rate of 4.55 percent compared to ad_124. Ad_124 is skipped as scope cap is already used and it generated a lower net value of 5482.2 USD with a 6.35 percent return rate. Both options meet the secondary limit of 8 percent. New evidence showing improved net contribution for ad_124 would change the plan.",
+   "evidence": [
+    {
+     "source_id": "ad_123",
+     "detail": "ad_123 generated 7162.2 USD net value with 4.55 percent return rate."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_123",
+   "scope": {
+    "scope_id": "scope_1213"
+   },
+   "allocation_usd": 155
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

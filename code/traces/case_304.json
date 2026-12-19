@@ -1,0 +1,314 @@
+{
+ "case_id": "case_304",
+ "as_of": "2026-06-19",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned": [
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_304"
+   },
+   "returned": [
+    "scope_1227",
+    "scope_1228"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1227",
+     "scope_1228"
+    ]
+   },
+   "returned": [
+    "delivery_2163",
+    "delivery_2164",
+    "delivery_2165"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2163",
+    "as_of": "2026-06-19"
+   },
+   "returned": [
+    "outcome-report_4543",
+    "outcome-report_4544"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2163",
+    "metric": "coastal_collection_return_rate",
+    "as_of": "2026-06-19"
+   },
+   "returned": [
+    "secondary-report_2203"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2163",
+    "as_of": "2026-06-19"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2164",
+    "as_of": "2026-06-19"
+   },
+   "returned": [
+    "outcome-report_4545",
+    "outcome-report_4546"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2164",
+    "metric": "coastal_collection_return_rate",
+    "as_of": "2026-06-19"
+   },
+   "returned": [
+    "secondary-report_2204"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2164",
+    "as_of": "2026-06-19"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2165",
+    "as_of": "2026-06-19"
+   },
+   "returned": [
+    "outcome-report_4547",
+    "outcome-report_4548"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2165",
+    "metric": "coastal_collection_return_rate",
+    "as_of": "2026-06-19"
+   },
+   "returned": [
+    "secondary-report_2205"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2165",
+    "as_of": "2026-06-19"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1227",
+    "as_of": "2026-06-19"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1228",
+    "as_of": "2026-06-19"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2163",
+     "delivery_2164",
+     "delivery_2165"
+    ],
+    "as_of": "2026-06-19"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_123",
+   "scope": {
+    "scope_id": "scope_1227"
+   },
+   "spend_usd": 395.22,
+   "qualifying_outcomes": 84,
+   "primary": {
+    "name": "net_value",
+    "value": 3132.78,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "coastal_collection_return_rate",
+    "value": 5,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    18,
+    360
+   ],
+   "_deliveries": [
+    "delivery_2163"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4544"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2203"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_124",
+   "scope": {
+    "scope_id": "scope_1227"
+   },
+   "spend_usd": 395.22,
+   "qualifying_outcomes": 84,
+   "primary": {
+    "name": "net_value",
+    "value": 3132.78,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "coastal_collection_return_rate",
+    "value": 4.84,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    15,
+    310
+   ],
+   "_deliveries": [
+    "delivery_2164"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4546"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2204"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_124",
+   "scope_id": "scope_1227",
+   "funded": 155,
+   "reason": "funded in rank order; scope cap 155",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_123",
+   "scope_id": "scope_1227",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_124",
+     "element": "on_screen_text",
+     "proposed_change": "Keep the QuietComfort Coastal Collection headphones creative visible and place the actual SKU availability before the collection message.",
+     "reference": "COASTAL LIMITED-EDITION COLLECTION",
+     "reason": "Placement approval requires the shipped creative to use QuietComfort Coastal Collection headphones creative, and putting SKU availability first helps clarify product options.",
+     "source_id": "ad_124"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates 155 USD to ad_124 to maximize net value while respecting the scope cap of 155 USD. Ad_124 achieved strong performance with 84 qualifying outcomes and a confirmed net value of 3132.78 USD. Its secondary metric, coastal collection return rate, is 4.84 percent, which successfully remains below the 8 percent limit. Unfunded options like ad_123 were skipped because the scope cap was already used. Future evidence showing changes in net value or return rates would modify this plan.",
+   "evidence": [
+    {
+     "source_id": "ad_124",
+     "detail": "ad_124 generated 3132.78 USD net value with 84 qualifying outcomes and a 4.84 percent return rate."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_124",
+   "scope": {
+    "scope_id": "scope_1227"
+   },
+   "allocation_usd": 155
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

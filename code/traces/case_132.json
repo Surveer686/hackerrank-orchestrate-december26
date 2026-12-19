@@ -1,0 +1,439 @@
+{
+ "case_id": "case_132",
+ "as_of": "2026-12-18",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_02"
+   },
+   "returned": [
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_132"
+   },
+   "returned": [
+    "scope_1127",
+    "scope_1128"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_02"
+   },
+   "returned": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_11",
+    "ad_145",
+    "ad_10"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1127",
+     "scope_1128"
+    ]
+   },
+   "returned": [
+    "delivery_2025",
+    "delivery_2026",
+    "delivery_2027"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": [
+     "ad_10"
+    ]
+   },
+   "returned": [
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_722",
+    "delivery_723"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2025",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "outcome-report_4254",
+    "outcome-report_4255"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2025",
+    "metric": "late_gift_fulfillment_rate",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "secondary-report_2086"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2025",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2026",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "outcome-report_4256",
+    "outcome-report_4257"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2026",
+    "metric": "late_gift_fulfillment_rate",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "secondary-report_2087"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2026",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2027",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "outcome-report_4258",
+    "outcome-report_4259"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2027",
+    "metric": "late_gift_fulfillment_rate",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "secondary-report_2088"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2027",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2024",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "outcome-report_4253",
+    "outcome-report_4252"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2024",
+    "metric": "late_gift_fulfillment_rate",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2024",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2290",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "outcome-report_4809",
+    "outcome-report_4810"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2290",
+    "metric": "late_gift_fulfillment_rate",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2290",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_722",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "outcome-report_1046",
+    "outcome-report_1045"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_722",
+    "metric": "late_gift_fulfillment_rate",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_722",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_723",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "outcome-report_1048",
+    "outcome-report_1047"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_723",
+    "metric": "late_gift_fulfillment_rate",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_723",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1127",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1128",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2025",
+     "delivery_2026",
+     "delivery_2027",
+     "delivery_2024",
+     "delivery_2290",
+     "delivery_722",
+     "delivery_723"
+    ],
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_09",
+   "scope": {
+    "scope_id": "scope_1127"
+   },
+   "spend_usd": 790.8,
+   "qualifying_outcomes": 170,
+   "primary": {
+    "name": "max_confirmed_outcomes",
+    "value": 170,
+    "unit": "count",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "late_gift_fulfillment_rate",
+    "value": 4.17,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 6,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    20,
+    480
+   ],
+   "_deliveries": [
+    "delivery_2025"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4255"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2086"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_11",
+   "scope": {
+    "scope_id": "scope_1127"
+   },
+   "spend_usd": 790.8,
+   "qualifying_outcomes": 170,
+   "primary": {
+    "name": "max_confirmed_outcomes",
+    "value": 170,
+    "unit": "count",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "late_gift_fulfillment_rate",
+    "value": 2.94,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 6,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    9,
+    306
+   ],
+   "_deliveries": [
+    "delivery_2026"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4257"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2087"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_11",
+   "scope_id": "scope_1127",
+   "funded": 125,
+   "reason": "funded in rank order; scope cap 125",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_09",
+   "scope_id": "scope_1127",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_11",
+     "element": "visual",
+     "proposed_change": "Update creative to feature an Apple Watch close-up as required by placement approval, while keeping the Apple logo visible.",
+     "reference": null,
+     "reason": "Placement approval requires the shipped creative to use Apple Watch close-up.",
+     "source_id": "ad_11"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates 125 USD to ad_11 to maximize confirmed outcomes while maintaining a late gift fulfillment rate of 2.94 percent, which satisfies the secondary limit of 6 percent. Ad_09 was skipped as the scope cap was already used. Unfunded options were bypassed due to the strict 125 USD budget. Evidence of net fulfilled featured Apple units and compliance with the secondary limit supports this allocation.",
+   "evidence": [
+    {
+     "source_id": "ad_11",
+     "detail": "Ad variant ad_11 achieved 170 confirmed outcomes and a late gift fulfillment rate of 2.94 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_11",
+   "scope": {
+    "scope_id": "scope_1127"
+   },
+   "allocation_usd": 125
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

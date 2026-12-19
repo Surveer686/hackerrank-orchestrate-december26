@@ -1,0 +1,329 @@
+{
+ "case_id": "case_116",
+ "as_of": "2026-05-23",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_16"
+   },
+   "returned": [
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_116"
+   },
+   "returned": [
+    "scope_373",
+    "scope_374",
+    "scope_375"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_16"
+   },
+   "returned": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_373",
+     "scope_374",
+     "scope_375"
+    ]
+   },
+   "returned": [
+    "delivery_882",
+    "delivery_883",
+    "delivery_884"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_882",
+    "as_of": "2026-05-23"
+   },
+   "returned": [
+    "outcome-report_1784",
+    "outcome-report_1785"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_882",
+    "metric": "invalid_campaign_code_rate",
+    "as_of": "2026-05-23"
+   },
+   "returned": [
+    "secondary-report_951"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_882",
+    "as_of": "2026-05-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_883",
+    "as_of": "2026-05-23"
+   },
+   "returned": [
+    "outcome-report_1786",
+    "outcome-report_1787"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_883",
+    "metric": "invalid_campaign_code_rate",
+    "as_of": "2026-05-23"
+   },
+   "returned": [
+    "secondary-report_952"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_883",
+    "as_of": "2026-05-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_884",
+    "as_of": "2026-05-23"
+   },
+   "returned": [
+    "outcome-report_1788",
+    "outcome-report_1789"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_884",
+    "metric": "invalid_campaign_code_rate",
+    "as_of": "2026-05-23"
+   },
+   "returned": [
+    "secondary-report_953"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_884",
+    "as_of": "2026-05-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_373",
+    "as_of": "2026-05-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_374",
+    "as_of": "2026-05-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_375",
+    "as_of": "2026-05-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_882",
+     "delivery_883",
+     "delivery_884"
+    ],
+    "as_of": "2026-05-23"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_72",
+   "scope": {
+    "scope_id": "scope_373"
+   },
+   "spend_usd": 586.98,
+   "qualifying_outcomes": 90,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 6.52,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_campaign_code_rate",
+    "value": 10,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    60,
+    600
+   ],
+   "_deliveries": [
+    "delivery_882"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1785"
+   ],
+   "_secondary_reports": [
+    "secondary-report_951"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_71",
+   "scope": {
+    "scope_id": "scope_374"
+   },
+   "spend_usd": 586.98,
+   "qualifying_outcomes": 60,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 9.78,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_campaign_code_rate",
+    "value": 8,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    48,
+    600
+   ],
+   "_deliveries": [
+    "delivery_883"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1787"
+   ],
+   "_secondary_reports": [
+    "secondary-report_952"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_72",
+   "scope_id": "scope_373",
+   "funded": 150,
+   "reason": "funded in rank order; no scope cap",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_71",
+   "scope_id": "scope_374",
+   "funded": 0,
+   "reason": "budget exhausted"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_72",
+     "element": "visual_details",
+     "proposed_change": "Keep the storefront image with the red and white awnings and two staff members, while emphasizing the clear location address for the Amul Parlour.",
+     "reference": "A bright red Amul Parlour kiosk/storefront with striped red and white awnings.",
+     "reason": "Ad 72 successfully achieved 90 qualifying outcomes at a cost per outcome of 6.52 USD, meeting the secondary limit of 10 percent invalid campaign-code rate.",
+     "source_id": "ad_72"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates the 150 USD budget to ad_72 because it achieves a lower cost per outcome of 6.52 USD compared to ad_71 at 9.78 USD, while exactly meeting the secondary limit of 10 percent invalid campaign-code rate. Ad_71 was skipped as budget was exhausted after funding ad_72 for its 150 USD allocation. Unfunded options were skipped in rank order based on performance. New evidence showing a shift in cost efficiency or secondary metric breaches would change the plan.",
+   "evidence": [
+    {
+     "source_id": "ad_72",
+     "detail": "Ad 72 generated 90 qualifying outcomes with a cost per outcome of 6.52 USD and an invalid campaign-code rate of 10 percent."
+    },
+    {
+     "source_id": "ad_71",
+     "detail": "Ad 71 generated 60 qualifying outcomes with a cost per outcome of 9.78 USD and an invalid campaign-code rate of 8 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_72",
+   "scope": {
+    "scope_id": "scope_373"
+   },
+   "allocation_usd": 150
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

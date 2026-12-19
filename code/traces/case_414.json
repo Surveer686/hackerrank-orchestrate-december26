@@ -1,0 +1,550 @@
+{
+ "case_id": "case_414",
+ "as_of": "2026-09-23",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_20"
+   },
+   "returned": [
+    "campaign_20"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_414"
+   },
+   "returned": [
+    "scope_321",
+    "scope_322"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_20"
+   },
+   "returned": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_96",
+    "ad_95"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_321",
+     "scope_322"
+    ]
+   },
+   "returned": [
+    "delivery_801",
+    "delivery_802",
+    "delivery_803"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": [
+     "ad_95"
+    ]
+   },
+   "returned": [
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_801",
+    "as_of": "2026-09-23"
+   },
+   "returned": [
+    "outcome-report_1602",
+    "outcome-report_1601"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_801",
+    "metric": "eligible_air_monarch_iv_return_rate",
+    "as_of": "2026-09-23"
+   },
+   "returned": [
+    "secondary-report_870"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_801",
+    "as_of": "2026-09-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_802",
+    "as_of": "2026-09-23"
+   },
+   "returned": [
+    "outcome-report_1604",
+    "outcome-report_1603"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_802",
+    "metric": "eligible_air_monarch_iv_return_rate",
+    "as_of": "2026-09-23"
+   },
+   "returned": [
+    "secondary-report_871"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_802",
+    "as_of": "2026-09-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_803",
+    "as_of": "2026-09-23"
+   },
+   "returned": [
+    "outcome-report_1606",
+    "outcome-report_1605"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_803",
+    "metric": "eligible_air_monarch_iv_return_rate",
+    "as_of": "2026-09-23"
+   },
+   "returned": [
+    "secondary-report_872"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_803",
+    "as_of": "2026-09-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1977",
+    "as_of": "2026-09-23"
+   },
+   "returned": [
+    "outcome-report_4154",
+    "outcome-report_4155"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1977",
+    "metric": "eligible_air_monarch_iv_return_rate",
+    "as_of": "2026-09-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1977",
+    "as_of": "2026-09-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2225",
+    "as_of": "2026-09-23"
+   },
+   "returned": [
+    "outcome-report_4676",
+    "outcome-report_4677"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2225",
+    "metric": "eligible_air_monarch_iv_return_rate",
+    "as_of": "2026-09-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2225",
+    "as_of": "2026-09-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_738",
+    "as_of": "2026-09-23"
+   },
+   "returned": [
+    "outcome-report_1077",
+    "outcome-report_1078"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_738",
+    "metric": "eligible_air_monarch_iv_return_rate",
+    "as_of": "2026-09-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_738",
+    "as_of": "2026-09-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_739",
+    "as_of": "2026-09-23"
+   },
+   "returned": [
+    "outcome-report_1079",
+    "outcome-report_1080"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_739",
+    "metric": "eligible_air_monarch_iv_return_rate",
+    "as_of": "2026-09-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_739",
+    "as_of": "2026-09-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_321",
+    "as_of": "2026-09-23"
+   },
+   "returned": [
+    "ad-limit_61"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_322",
+    "as_of": "2026-09-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_801",
+     "delivery_802",
+     "delivery_803",
+     "delivery_1977",
+     "delivery_2225",
+     "delivery_738",
+     "delivery_739"
+    ],
+    "as_of": "2026-09-23"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_92",
+   "scope": {
+    "scope_id": "scope_321"
+   },
+   "spend_usd": 92,
+   "qualifying_outcomes": 26,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.54,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_air_monarch_iv_return_rate",
+    "value": 7.55,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    4,
+    53
+   ],
+   "_deliveries": [
+    "delivery_801"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1601"
+   ],
+   "_secondary_reports": [
+    "secondary-report_870"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_93",
+   "scope": {
+    "scope_id": "scope_321"
+   },
+   "spend_usd": 92,
+   "qualifying_outcomes": 33,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 2.79,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_air_monarch_iv_return_rate",
+    "value": 13.11,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": false
+   },
+   "_secondary_counts": [
+    8,
+    61
+   ],
+   "_deliveries": [
+    "delivery_803"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1605"
+   ],
+   "_secondary_reports": [
+    "secondary-report_872"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_93",
+   "scope": {
+    "scope_id": "scope_322"
+   },
+   "spend_usd": 92,
+   "qualifying_outcomes": 19,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.84,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_air_monarch_iv_return_rate",
+    "value": 8.16,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    4,
+    49
+   ],
+   "_deliveries": [
+    "delivery_802"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1603"
+   ],
+   "_secondary_reports": [
+    "secondary-report_871"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_93",
+   "scope_id": "scope_321",
+   "funded": 0,
+   "reason": "secondary 13.11% misses the <= 10% limit"
+  },
+  {
+   "ad_variant_id": "ad_92",
+   "scope_id": "scope_321",
+   "funded": 73,
+   "reason": "funded in rank order; scope cap 91, ad limit ad-limit_61 73",
+   "limit_id": "ad-limit_61"
+  },
+  {
+   "ad_variant_id": "ad_93",
+   "scope_id": "scope_322",
+   "funded": 70,
+   "reason": "funded in rank order; scope cap 70",
+   "limit_id": null
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_92 creative element",
+    "ad_92 with the edited creative element"
+   ],
+   "varied": [
+    "creative element"
+   ],
+   "held_fixed": [
+    "California audience",
+    "placement",
+    "copy",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and eligible air monarch iv return rate stays at or below 10% once both arms settle; otherwise keep the current creative element.",
+   "_base": [
+    "ad_92",
+    "scope_321"
+   ],
+   "estimated_cost_usd": 60,
+   "available_for_test_usd": 41,
+   "fits_budget": false,
+   "per_arm_minimum_usd": 27,
+   "setup_fee_usd": 6,
+   "affordable_per_arm_usd": 17.5,
+   "shortfall_usd": 19
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_92",
+     "element": "creative element",
+     "proposed_change": "Add an explicit size cue or availability indicator to the image of the white and dark blue Nike Air Monarch IV trainer.",
+     "reference": null,
+     "reason": "Gives buyers a size cue earlier to reduce returns and keep first purchases sold.",
+     "source_id": "ad_92"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_92 creative element",
+     "ad_92 with the edited creative element"
+    ],
+    "varied": [
+     "creative element"
+    ],
+    "held_fixed": [
+     "California audience",
+     "placement",
+     "copy",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and eligible air monarch iv return rate stays at or below 10% once both arms settle; otherwise keep the current creative element."
+   },
+   "comparison_notes": [],
+   "rationale": "The plan allocates $143 to approved rollout placements up to their applicable caps, leaving $41 available. A separate test in California requires $60, creating a $19 shortfall that the budget does not support. The proposal compares the current ad_92 creative element with an edited version featuring an earlier size cue. Switching is justified if cost per qualifying outcome improves and the return rate stays at or below 10% once both arms settle. Unfunded options like ad_93 in scope_321 were skipped because its 13.11% return rate missed the 10% limit.",
+   "evidence": [
+    {
+     "source_id": "ad_92",
+     "detail": "ad_92 has a spend of $92, 26 qualifying outcomes, cost per outcome of $3.54, and a return rate of 7.55% meeting the 10% limit."
+    },
+    {
+     "source_id": "ad_93",
+     "detail": "ad_93 in scope_321 has a secondary return rate of 13.11% which misses the <= 10% limit."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_92",
+   "scope": {
+    "scope_id": "scope_321"
+   },
+   "allocation_usd": 73
+  },
+  {
+   "ad_variant_id": "ad_93",
+   "scope": {
+    "scope_id": "scope_322"
+   },
+   "allocation_usd": 70
+  }
+ ],
+ "unallocated_budget_usd": 41
+}

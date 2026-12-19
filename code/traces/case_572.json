@@ -1,0 +1,314 @@
+{
+ "case_id": "case_572",
+ "as_of": "2026-08-27",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_28"
+   },
+   "returned": [
+    "campaign_28"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_572"
+   },
+   "returned": [
+    "scope_1337",
+    "scope_1338"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_28"
+   },
+   "returned": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1337",
+     "scope_1338"
+    ]
+   },
+   "returned": [
+    "delivery_2315",
+    "delivery_2316",
+    "delivery_2317"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2315",
+    "as_of": "2026-08-27"
+   },
+   "returned": [
+    "outcome-report_4862",
+    "outcome-report_4863"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2315",
+    "metric": "first_sandbox_publish_failure_rate",
+    "as_of": "2026-08-27"
+   },
+   "returned": [
+    "secondary-report_2332"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2315",
+    "as_of": "2026-08-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2316",
+    "as_of": "2026-08-27"
+   },
+   "returned": [
+    "outcome-report_4864",
+    "outcome-report_4865"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2316",
+    "metric": "first_sandbox_publish_failure_rate",
+    "as_of": "2026-08-27"
+   },
+   "returned": [
+    "secondary-report_2333"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2316",
+    "as_of": "2026-08-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2317",
+    "as_of": "2026-08-27"
+   },
+   "returned": [
+    "outcome-report_4866",
+    "outcome-report_4867"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2317",
+    "metric": "first_sandbox_publish_failure_rate",
+    "as_of": "2026-08-27"
+   },
+   "returned": [
+    "secondary-report_2334"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2317",
+    "as_of": "2026-08-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1337",
+    "as_of": "2026-08-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1338",
+    "as_of": "2026-08-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2315",
+     "delivery_2316",
+     "delivery_2317"
+    ],
+    "as_of": "2026-08-27"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_131",
+   "scope": {
+    "scope_id": "scope_1337"
+   },
+   "spend_usd": 457.8,
+   "qualifying_outcomes": 54,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 8.48,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_sandbox_publish_failure_rate",
+    "value": 7.84,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    24,
+    306
+   ],
+   "_deliveries": [
+    "delivery_2315"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4863"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2332"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_132",
+   "scope": {
+    "scope_id": "scope_1337"
+   },
+   "spend_usd": 457.8,
+   "qualifying_outcomes": 54,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 8.48,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_sandbox_publish_failure_rate",
+    "value": 6.35,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    24,
+    378
+   ],
+   "_deliveries": [
+    "delivery_2316"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4865"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2333"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_132",
+   "scope_id": "scope_1337",
+   "funded": 120,
+   "reason": "funded in rank order; scope cap 120",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_131",
+   "scope_id": "scope_1337",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_132",
+     "element": "copy and visual order",
+     "proposed_change": "Ensure the draft-to-publish step appears before the high-level benefit and incorporate the first sandbox publish walkthrough copy.",
+     "reference": "Cut the bull$pend.",
+     "reason": "Placement approval requires the shipped creative to use first sandbox publish walkthrough copy and correctly sequence the draft-to-publish step before the high-level benefit.",
+     "source_id": "ad_132"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "Ad 132 is funded with 120 USD under scope 1337 to serve the cost per outcome objective while maintaining the first sandbox publish failure rate well below the 10 percent limit at 6.35 percent. Ad 131 was skipped because the scope cap of 120 USD was already used by ad 132. The creative recommendation ensures compliance with placement approval requirements by featuring the first sandbox publish walkthrough copy and placing the draft-to-publish step before the high-level benefit. Evidence from the confirmed metrics shows ad 132 successfully generates verified outcomes at 8.48 USD per outcome. New evidence regarding sandbox publish failure rates or scope cap adjustments would change this plan.",
+   "evidence": [
+    {
+     "source_id": "ad_132",
+     "detail": "Ad 132 achieves a cost per outcome of 8.48 USD and a first sandbox publish failure rate of 6.35 percent, meeting the secondary limit of 10 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_132",
+   "scope": {
+    "scope_id": "scope_1337"
+   },
+   "allocation_usd": 120
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

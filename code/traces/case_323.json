@@ -1,0 +1,322 @@
+{
+ "case_id": "case_323",
+ "as_of": "2026-01-29",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_01"
+   },
+   "returned": [
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_323"
+   },
+   "returned": [
+    "scope_490",
+    "scope_491"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_01"
+   },
+   "returned": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_490",
+     "scope_491"
+    ]
+   },
+   "returned": [
+    "delivery_1061",
+    "delivery_1062",
+    "delivery_1063"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1061",
+    "as_of": "2026-01-29"
+   },
+   "returned": [
+    "outcome-report_2200",
+    "outcome-report_2196"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1061",
+    "metric": "kit_eligibility_rejection_rate",
+    "as_of": "2026-01-29"
+   },
+   "returned": [
+    "secondary-report_1130"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1061",
+    "as_of": "2026-01-29"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1062",
+    "as_of": "2026-01-29"
+   },
+   "returned": [
+    "outcome-report_2199",
+    "outcome-report_2198"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1062",
+    "metric": "kit_eligibility_rejection_rate",
+    "as_of": "2026-01-29"
+   },
+   "returned": [
+    "secondary-report_1131"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1062",
+    "as_of": "2026-01-29"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1063",
+    "as_of": "2026-01-29"
+   },
+   "returned": [
+    "outcome-report_2202",
+    "outcome-report_2201"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1063",
+    "metric": "kit_eligibility_rejection_rate",
+    "as_of": "2026-01-29"
+   },
+   "returned": [
+    "secondary-report_1132"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1063",
+    "as_of": "2026-01-29"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_490",
+    "as_of": "2026-01-29"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_491",
+    "as_of": "2026-01-29"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1061",
+     "delivery_1062",
+     "delivery_1063"
+    ],
+    "as_of": "2026-01-29"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_01",
+   "scope": {
+    "scope_id": "scope_490"
+   },
+   "spend_usd": 111.83,
+   "qualifying_outcomes": 13,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 8.6,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "kit_eligibility_rejection_rate",
+    "value": 9.3,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    12,
+    129
+   ],
+   "_deliveries": [
+    "delivery_1061"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2200"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1130"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_05",
+   "scope": {
+    "scope_id": "scope_490"
+   },
+   "spend_usd": 111.83,
+   "qualifying_outcomes": 17,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 6.58,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "kit_eligibility_rejection_rate",
+    "value": 9.62,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    10,
+    104
+   ],
+   "_deliveries": [
+    "delivery_1062"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2199"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1131"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_05",
+   "scope_id": "scope_490",
+   "funded": 120,
+   "reason": "funded in rank order; scope cap 120",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_01",
+   "scope_id": "scope_490",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_05",
+     "element": "ad_copy",
+     "proposed_change": "Keep the copy 'Anchoring furniture keeps homes safer Make your home safer Safer homes start here'",
+     "reference": "Anchoring furniture keeps homes safer Make your home safer Safer homes start here",
+     "reason": "Ad ad_05 achieved the lower cost per outcome of 6.58 USD compared to ad_01, serving the objective efficiently.",
+     "source_id": "ad_05"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates 120 USD to ad_05 because it achieved a cost per outcome of 6.58 USD with 17 qualifying outcomes, outperforming ad_01 which had a cost per outcome of 8.60 USD and 13 qualifying outcomes. The secondary metric, kit eligibility rejection rate, was 9.62 percent for ad_05, safely below the 12 percent limit. Ad_01 was skipped because the scope cap was already used by ad_05. Evidence showing confirmed eligible kit requests and rejection rates from the placement metrics supports this allocation.",
+   "evidence": [
+    {
+     "source_id": "ad_05",
+     "detail": "Ad ad_05 spent 111.83 USD, generated 17 qualifying outcomes, a cost per outcome of 6.58 USD, and a kit eligibility rejection rate of 9.62 percent."
+    },
+    {
+     "source_id": "ad_01",
+     "detail": "Ad ad_01 spent 111.83 USD, generated 13 qualifying outcomes, a cost per outcome of 8.60 USD, and a kit eligibility rejection rate of 9.3 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_05",
+   "scope": {
+    "scope_id": "scope_490"
+   },
+   "allocation_usd": 120
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

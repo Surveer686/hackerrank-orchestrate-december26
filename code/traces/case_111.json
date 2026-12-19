@@ -1,0 +1,316 @@
+{
+ "case_id": "case_111",
+ "as_of": "2026-11-15",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned": [
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_111"
+   },
+   "returned": [
+    "scope_370",
+    "scope_371"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_370",
+     "scope_371"
+    ]
+   },
+   "returned": [
+    "delivery_877",
+    "delivery_878",
+    "delivery_879"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_877",
+    "as_of": "2026-11-15"
+   },
+   "returned": [
+    "outcome-report_1773",
+    "outcome-report_1774"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_877",
+    "metric": "workflow_verification_failure_rate",
+    "as_of": "2026-11-15"
+   },
+   "returned": [
+    "secondary-report_946"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_877",
+    "as_of": "2026-11-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_878",
+    "as_of": "2026-11-15"
+   },
+   "returned": [
+    "outcome-report_1775",
+    "outcome-report_1776"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_878",
+    "metric": "workflow_verification_failure_rate",
+    "as_of": "2026-11-15"
+   },
+   "returned": [
+    "secondary-report_947"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_878",
+    "as_of": "2026-11-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_879",
+    "as_of": "2026-11-15"
+   },
+   "returned": [
+    "outcome-report_1777",
+    "outcome-report_1778"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_879",
+    "metric": "workflow_verification_failure_rate",
+    "as_of": "2026-11-15"
+   },
+   "returned": [
+    "secondary-report_948"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_879",
+    "as_of": "2026-11-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_370",
+    "as_of": "2026-11-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_371",
+    "as_of": "2026-11-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_877",
+     "delivery_878",
+     "delivery_879"
+    ],
+    "as_of": "2026-11-15"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_139",
+   "scope": {
+    "scope_id": "scope_370"
+   },
+   "spend_usd": 440.05,
+   "qualifying_outcomes": 105,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.19,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "workflow_verification_failure_rate",
+    "value": 13,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": false
+   },
+   "_secondary_counts": [
+    39,
+    300
+   ],
+   "_deliveries": [
+    "delivery_877"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1774"
+   ],
+   "_secondary_reports": [
+    "secondary-report_946"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_140",
+   "scope": {
+    "scope_id": "scope_370"
+   },
+   "spend_usd": 440.05,
+   "qualifying_outcomes": 80,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.5,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "workflow_verification_failure_rate",
+    "value": 10,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    42,
+    420
+   ],
+   "_deliveries": [
+    "delivery_878"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1776"
+   ],
+   "_secondary_reports": [
+    "secondary-report_947"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_139",
+   "scope_id": "scope_370",
+   "funded": 0,
+   "reason": "secondary 13% misses the <= 12% limit"
+  },
+  {
+   "ad_variant_id": "ad_140",
+   "scope_id": "scope_370",
+   "funded": 130,
+   "reason": "funded in rank order; scope cap 130",
+   "limit_id": null
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_140",
+     "element": "on_screen_text",
+     "proposed_change": "Keep the existing text and visual flow as it meets the verification failure rate limit.",
+     "reference": "A single change, scaled across the stack.",
+     "reason": "ad_140 meets the secondary limit of <= 12% with a 10% failure rate, whereas ad_139 was unfunded due to a 13% failure rate.",
+     "source_id": "ad_140"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates the $130 budget to ad_140 because it meets the secondary limit of a 10% workflow verification failure rate against the <= 12% cap. Ad_139 was skipped because its 13% failure rate exceeds the limit. The selected ad serves the objective of cost per outcome while respecting the secondary metric limit. New evidence or changes in the verification failure rate would alter this plan.",
+   "evidence": [
+    {
+     "source_id": "ad_140",
+     "detail": "ad_140 workflow_verification_failure_rate is 10 percent, meeting the <= 12 limit."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_140",
+   "scope": {
+    "scope_id": "scope_370"
+   },
+   "allocation_usd": 130
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

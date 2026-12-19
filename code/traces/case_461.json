@@ -1,0 +1,314 @@
+{
+ "case_id": "case_461",
+ "as_of": "2026-10-18",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_21"
+   },
+   "returned": [
+    "campaign_21"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_461"
+   },
+   "returned": [
+    "scope_560",
+    "scope_561"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_21"
+   },
+   "returned": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_560",
+     "scope_561"
+    ]
+   },
+   "returned": [
+    "delivery_1166",
+    "delivery_1167",
+    "delivery_1168"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1166",
+    "as_of": "2026-10-18"
+   },
+   "returned": [
+    "outcome-report_2436",
+    "outcome-report_2437"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1166",
+    "metric": "seven_day_uninstall_rate",
+    "as_of": "2026-10-18"
+   },
+   "returned": [
+    "secondary-report_1235"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1166",
+    "as_of": "2026-10-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1167",
+    "as_of": "2026-10-18"
+   },
+   "returned": [
+    "outcome-report_2438",
+    "outcome-report_2439"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1167",
+    "metric": "seven_day_uninstall_rate",
+    "as_of": "2026-10-18"
+   },
+   "returned": [
+    "secondary-report_1236"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1167",
+    "as_of": "2026-10-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1168",
+    "as_of": "2026-10-18"
+   },
+   "returned": [
+    "outcome-report_2440",
+    "outcome-report_2441"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1168",
+    "metric": "seven_day_uninstall_rate",
+    "as_of": "2026-10-18"
+   },
+   "returned": [
+    "secondary-report_1237"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1168",
+    "as_of": "2026-10-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_560",
+    "as_of": "2026-10-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_561",
+    "as_of": "2026-10-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1166",
+     "delivery_1167",
+     "delivery_1168"
+    ],
+    "as_of": "2026-10-18"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_97",
+   "scope": {
+    "scope_id": "scope_560"
+   },
+   "spend_usd": 775.4,
+   "qualifying_outcomes": 210,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.69,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "seven_day_uninstall_rate",
+    "value": 10,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    67,
+    670
+   ],
+   "_deliveries": [
+    "delivery_1166"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2437"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1235"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_98",
+   "scope": {
+    "scope_id": "scope_560"
+   },
+   "spend_usd": 775.4,
+   "qualifying_outcomes": 160,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.85,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "seven_day_uninstall_rate",
+    "value": 8,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    40,
+    500
+   ],
+   "_deliveries": [
+    "delivery_1167"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2439"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1236"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_97",
+   "scope_id": "scope_560",
+   "funded": 130,
+   "reason": "funded in rank order; no scope cap",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_98",
+   "scope_id": "scope_560",
+   "funded": 0,
+   "reason": "budget exhausted"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_97",
+     "element": "visuals",
+     "proposed_change": "Keep the existing retro-styled room layout with the two models and Puma logo.",
+     "reference": null,
+     "reason": "ad_97 meets the secondary limit of 10% seven-day uninstall rate and achieves a better cost per outcome of 3.69 USD compared to ad_98.",
+     "source_id": "ad_97"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates the entire budget of 130 USD to ad_97 because it yields a lower cost per fulfilled first app order at 3.69 USD compared to ad_98 at 4.85 USD, while strictly meeting the seven-day uninstall rate limit of 10%. Ad_98 is left unfunded due to budget exhaustion after ad_97 receives the full 130 USD allocation. Unfunded options were skipped since no additional budget remains. New evidence on performance metrics or uninstall rates would be required to change this allocation.",
+   "evidence": [
+    {
+     "source_id": "ad_97",
+     "detail": "ad_97 achieved 210 qualifying outcomes with a cost per outcome of 3.69 USD and a seven-day uninstall rate of 10%."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_97",
+   "scope": {
+    "scope_id": "scope_560"
+   },
+   "allocation_usd": 130
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

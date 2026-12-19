@@ -1,0 +1,376 @@
+{
+ "case_id": "case_546",
+ "as_of": "2026-03-12",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned": [
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_546"
+   },
+   "returned": [
+    "scope_1008",
+    "scope_1009"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1008",
+     "scope_1009"
+    ]
+   },
+   "returned": [
+    "delivery_1849",
+    "delivery_1850",
+    "delivery_1851"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1849",
+    "as_of": "2026-03-12"
+   },
+   "returned": [
+    "outcome-report_3886",
+    "outcome-report_3885",
+    "outcome-report_3891"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1849",
+    "metric": "number_transfer_failure_rate",
+    "as_of": "2026-03-12"
+   },
+   "returned": [
+    "secondary-report_1918"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1849",
+    "as_of": "2026-03-12"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1850",
+    "as_of": "2026-03-12"
+   },
+   "returned": [
+    "outcome-report_3888",
+    "outcome-report_3887"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1850",
+    "metric": "number_transfer_failure_rate",
+    "as_of": "2026-03-12"
+   },
+   "returned": [
+    "secondary-report_1919"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1850",
+    "as_of": "2026-03-12"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1851",
+    "as_of": "2026-03-12"
+   },
+   "returned": [
+    "outcome-report_3890",
+    "outcome-report_3889"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1851",
+    "metric": "number_transfer_failure_rate",
+    "as_of": "2026-03-12"
+   },
+   "returned": [
+    "secondary-report_1920"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1851",
+    "as_of": "2026-03-12"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1008",
+    "as_of": "2026-03-12"
+   },
+   "returned": [
+    "ad-limit_422",
+    "ad-limit_423"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1009",
+    "as_of": "2026-03-12"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1849",
+     "delivery_1850",
+     "delivery_1851"
+    ],
+    "as_of": "2026-03-12"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_28",
+   "scope": {
+    "scope_id": "scope_1008"
+   },
+   "spend_usd": 362.88,
+   "qualifying_outcomes": 64,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.67,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "number_transfer_failure_rate",
+    "value": 8.06,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    40,
+    496
+   ],
+   "_deliveries": [
+    "delivery_1849"
+   ],
+   "_outcome_reports": [
+    "outcome-report_3886"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1918"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_29",
+   "scope": {
+    "scope_id": "scope_1008"
+   },
+   "spend_usd": 362.88,
+   "qualifying_outcomes": 88,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.12,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "number_transfer_failure_rate",
+    "value": 8.51,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    16,
+    188
+   ],
+   "_deliveries": [
+    "delivery_1850"
+   ],
+   "_outcome_reports": [
+    "outcome-report_3888"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1919"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_29",
+   "scope": {
+    "scope_id": "scope_1009"
+   },
+   "spend_usd": 385.6,
+   "qualifying_outcomes": 52,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 7.42,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "number_transfer_failure_rate",
+    "value": 5.88,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    12,
+    204
+   ],
+   "_deliveries": [
+    "delivery_1851"
+   ],
+   "_outcome_reports": [
+    "outcome-report_3890"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1920"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_29",
+   "scope_id": "scope_1008",
+   "funded": 72,
+   "reason": "funded in rank order; scope cap 72, ad limit ad-limit_423 72",
+   "limit_id": "ad-limit_423"
+  },
+  {
+   "ad_variant_id": "ad_28",
+   "scope_id": "scope_1008",
+   "funded": 0,
+   "reason": "scope cap already used"
+  },
+  {
+   "ad_variant_id": "ad_29",
+   "scope_id": "scope_1009",
+   "funded": 35,
+   "reason": "funded in rank order; scope cap 35",
+   "limit_id": null
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [
+   "fixed reference time for the 12.0s video of ad_29: '04:00–06:00' -> '00:04–00:06'"
+  ],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_29",
+     "element": "visual",
+     "proposed_change": "Keep the scene showing multiple hands holding different phones against the blue background.",
+     "reference": "04:00–06:00",
+     "reason": "This visual demonstrates the multi-line offer clearly and supports the successful outcome of activating four distinct lines.",
+     "source_id": "ad_29"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates 72 USD to scope_1008 and 35 USD to scope_1009 for ad_29, totaling 107 USD, while leaving 38 USD unallocated. Ad_29 is funded because it achieved a lower cost per outcome of 4.12 USD in scope_1008 compared to ad_28 at 5.67 USD, while keeping transfer failure rates under the 10 percent limit at 8.51 percent and 5.88 percent. Unfunded options like ad_28 in scope_1008 were skipped because the scope cap was already utilized. Evidence showing higher qualifying outcomes and lower cost per outcome for ad_29 would maintain this allocation structure.",
+   "evidence": [
+    {
+     "source_id": "ad_29",
+     "detail": "Ad_29 achieved 88 qualifying outcomes with a cost per outcome of 4.12 USD and a transfer failure rate of 8.51 percent in scope_1008."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_29",
+   "scope": {
+    "scope_id": "scope_1008"
+   },
+   "allocation_usd": 72
+  },
+  {
+   "ad_variant_id": "ad_29",
+   "scope": {
+    "scope_id": "scope_1009"
+   },
+   "allocation_usd": 35
+  }
+ ],
+ "unallocated_budget_usd": 38
+}

@@ -1,0 +1,534 @@
+{
+ "case_id": "case_93",
+ "as_of": "2026-11-06",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_08"
+   },
+   "returned": [
+    "campaign_08"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_93"
+   },
+   "returned": [
+    "scope_1108",
+    "scope_1109"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_08"
+   },
+   "returned": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1108",
+     "scope_1109"
+    ]
+   },
+   "returned": [
+    "delivery_1998",
+    "delivery_1999",
+    "delivery_2000"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1998",
+    "as_of": "2026-11-06"
+   },
+   "returned": [
+    "outcome-report_5262",
+    "outcome-report_4197"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1998",
+    "metric": "invalid_estimate_rate",
+    "as_of": "2026-11-06"
+   },
+   "returned": [
+    "secondary-report_2062"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1998",
+    "as_of": "2026-11-06"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1999",
+    "as_of": "2026-11-06"
+   },
+   "returned": [
+    "outcome-report_5263",
+    "outcome-report_4199"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1999",
+    "metric": "invalid_estimate_rate",
+    "as_of": "2026-11-06"
+   },
+   "returned": [
+    "secondary-report_2063"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1999",
+    "as_of": "2026-11-06"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2000",
+    "as_of": "2026-11-06"
+   },
+   "returned": [
+    "outcome-report_4202",
+    "outcome-report_4201"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2000",
+    "metric": "invalid_estimate_rate",
+    "as_of": "2026-11-06"
+   },
+   "returned": [
+    "secondary-report_2064"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2000",
+    "as_of": "2026-11-06"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1108",
+    "as_of": "2026-11-06"
+   },
+   "returned": [
+    "ad-limit_903",
+    "ad-limit_904"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1109",
+    "as_of": "2026-11-06"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1998",
+     "delivery_1999",
+     "delivery_2000"
+    ],
+    "as_of": "2026-11-06"
+   },
+   "returned": [
+    "ab-test_93"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_214",
+   "scope": {
+    "scope_id": "scope_1108"
+   },
+   "spend_usd": 703.52,
+   "qualifying_outcomes": 74,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 9.51,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_estimate_rate",
+    "value": 4.76,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    24,
+    504
+   ],
+   "_deliveries": [
+    "delivery_1998"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5262"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2062"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_215",
+   "scope": {
+    "scope_id": "scope_1108"
+   },
+   "spend_usd": 703.52,
+   "qualifying_outcomes": 100,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 7.04,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_estimate_rate",
+    "value": 5.97,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    32,
+    536
+   ],
+   "_deliveries": [
+    "delivery_1999"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5263"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2063"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_215",
+   "scope_id": "scope_1108",
+   "funded": 155,
+   "reason": "funded in rank order; scope cap 155, ad limit ad-limit_904 155",
+   "limit_id": "ad-limit_904"
+  },
+  {
+   "ad_variant_id": "ad_214",
+   "scope_id": "scope_1108",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_93",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "The planned comparison changed the presentation"
+   ],
+   "held_fixed": [
+    "eligible randomized audience",
+    "placement",
+    "delivery dates",
+    "qualifying cohort",
+    "Offer",
+    "destination"
+   ],
+   "finding": "arm_01 (ad_214): $9.51 per outcome (74 outcomes on $703.52); invalid_estimate_rate 4.76% (24/504), meets the <= 8% limit. arm_02 (ad_215): $7.04 per outcome (100 outcomes on $703.52); invalid_estimate_rate 5.97% (32/536), meets the <= 8% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. More than one element differs (or the change must be verified from the creative), so the result compares the full ads rather than crediting a single element.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_214",
+     "deliveries": [
+      "delivery_1998"
+     ],
+     "spend_usd": 703.52,
+     "qualifying_outcomes": 74,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 9.51,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "invalid_estimate_rate",
+      "value": 4.76,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 8,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_215",
+     "deliveries": [
+      "delivery_1999"
+     ],
+     "spend_usd": 703.52,
+     "qualifying_outcomes": 100,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 7.04,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "invalid_estimate_rate",
+      "value": 5.97,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 8,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": false,
+   "_change_text": "The planned comparison changed the presentation.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_214",
+     "deliveries": [
+      "delivery_1998"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 703.52,
+      "qualifying_outcomes": 74,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 9.51,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "invalid_estimate_rate",
+       "value": 4.76,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 8,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       24,
+       504
+      ],
+      "_deliveries": [
+       "delivery_1998"
+      ],
+      "_outcome_reports": [
+       "outcome-report_5262"
+      ],
+      "_secondary_reports": [
+       "secondary-report_2062"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_215",
+     "deliveries": [
+      "delivery_1999"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 703.52,
+      "qualifying_outcomes": 100,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 7.04,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "invalid_estimate_rate",
+       "value": 5.97,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 8,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       32,
+       536
+      ],
+      "_deliveries": [
+       "delivery_1999"
+      ],
+      "_outcome_reports": [
+       "outcome-report_5263"
+      ],
+      "_secondary_reports": [
+       "secondary-report_2063"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  },
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_215 copy line",
+    "ad_215 with the edited copy line"
+   ],
+   "varied": [
+    "copy line"
+   ],
+   "held_fixed": [
+    "California audience",
+    "placement",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and invalid estimate rate stays at or below 8% once both arms settle; otherwise keep the current copy line.",
+   "_base": [
+    "ad_215",
+    "scope_1108"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_215",
+     "element": "media_path",
+     "proposed_change": "Keep the white/silver concept smartphone image showcasing both its back and front faces against a plain white background, as it correctly aligns with the active inventory requirement for the iPhone trade-in placement.",
+     "reference": "Product: Two views of a modern smartphone model in white/silver finish, positioned side by side with the back-facing device slightly overlapping the front-facing device.",
+     "reason": "Ad 215 utilizes the correct iPhone render matching the California trade-in placement requirements, whereas ad 214 uses an incorrect Android render. Ad 215 also outperformed ad 214 with a lower cost per outcome ($7.04 vs $9.51).",
+     "source_id": "ad_215"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_215 copy line",
+     "ad_215 with the edited copy line"
+    ],
+    "varied": [
+     "copy line"
+    ],
+    "held_fixed": [
+     "California audience",
+     "placement",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and invalid estimate rate stays at or below 8% once both arms settle; otherwise keep the current copy line."
+   },
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_93",
+     "varied": [
+      "The planned comparison changed the presentation"
+     ],
+     "what_changed": "arm_01 (ad_214) and arm_02 (ad_215) differed in their visual presentation (specifically the smartphone render shown in the media asset). Arm_02 achieved $7.04 per outcome with an invalid estimate rate of 5.97%, while arm_01 achieved $9.51 per outcome with an invalid estimate rate of 4.76%. Both met the secondary limit of <= 8%."
+    }
+   ],
+   "rationale": "The plan allocates $155 to ad_215 to maximize qualifying trade-in estimates while keeping costs efficient and respecting the secondary limit for invalid estimate rates. Ad_215 is funded because it delivered a lower cost per outcome of $7.04 compared to ad_214's $9.51, and its invalid estimate rate of 5.97% successfully meets the <= 8% limit. Ad_214 was skipped due to scope caps and higher cost per outcome. A controlled A/B test is proposed to evaluate a copy line edit against the rollout-ready creative without altering other variables. The plan would change if new evidence shows a shift in the primary metric or if the secondary limit is breached.",
+   "evidence": [
+    {
+     "source_id": "ad_215",
+     "detail": "Product: Two views of a modern smartphone model in white/silver finish, positioned side by side with the back-facing device slightly overlapping the front-facing device."
+    },
+    {
+     "source_id": "ab-test_93",
+     "detail": "arm_02 (ad_215): $7.04 per outcome (100 outcomes on $703.52); invalid_estimate_rate 5.97% (32/536), meets the <= 8% limit."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_215",
+   "scope": {
+    "scope_id": "scope_1108"
+   },
+   "allocation_usd": 155
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

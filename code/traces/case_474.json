@@ -1,0 +1,490 @@
+{
+ "case_id": "case_474",
+ "as_of": "2026-06-20",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned": [
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_474"
+   },
+   "returned": [
+    "scope_231",
+    "scope_232"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_231",
+     "scope_232"
+    ]
+   },
+   "returned": [
+    "delivery_681",
+    "delivery_682",
+    "delivery_683"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_681",
+    "as_of": "2026-06-20"
+   },
+   "returned": [
+    "outcome-report_1417",
+    "outcome-report_1418"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_681",
+    "metric": "coastal_collection_return_rate",
+    "as_of": "2026-06-20"
+   },
+   "returned": [
+    "secondary-report_777"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_681",
+    "as_of": "2026-06-20"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_682",
+    "as_of": "2026-06-20"
+   },
+   "returned": [
+    "outcome-report_1419",
+    "outcome-report_1420"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_682",
+    "metric": "coastal_collection_return_rate",
+    "as_of": "2026-06-20"
+   },
+   "returned": [
+    "secondary-report_778"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_682",
+    "as_of": "2026-06-20"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_683",
+    "as_of": "2026-06-20"
+   },
+   "returned": [
+    "outcome-report_1421",
+    "outcome-report_1422"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_683",
+    "metric": "coastal_collection_return_rate",
+    "as_of": "2026-06-20"
+   },
+   "returned": [
+    "secondary-report_779"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_683",
+    "as_of": "2026-06-20"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_231",
+    "as_of": "2026-06-20"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_232",
+    "as_of": "2026-06-20"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_681",
+     "delivery_682",
+     "delivery_683"
+    ],
+    "as_of": "2026-06-20"
+   },
+   "returned": [
+    "ab-test_474"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_123",
+   "scope": {
+    "scope_id": "scope_231"
+   },
+   "spend_usd": 642.32,
+   "qualifying_outcomes": 104,
+   "primary": {
+    "name": "net_value",
+    "value": 3725.68,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "coastal_collection_return_rate",
+    "value": 6.61,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    40,
+    605
+   ],
+   "_deliveries": [
+    "delivery_681"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1418"
+   ],
+   "_secondary_reports": [
+    "secondary-report_777"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_182",
+   "scope": {
+    "scope_id": "scope_231"
+   },
+   "spend_usd": 642.32,
+   "qualifying_outcomes": 176,
+   "primary": {
+    "name": "net_value",
+    "value": 6749.68,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "coastal_collection_return_rate",
+    "value": 7.53,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    56,
+    744
+   ],
+   "_deliveries": [
+    "delivery_682"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1420"
+   ],
+   "_secondary_reports": [
+    "secondary-report_778"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_182",
+   "scope_id": "scope_231",
+   "funded": 155,
+   "reason": "funded in rank order; scope cap 155",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_123",
+   "scope_id": "scope_231",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_474",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "added opening line “Check availability for the Coastal Collection open earbuds first.”"
+   ],
+   "held_fixed": [
+    "audience eligibility",
+    "platform",
+    "placement",
+    "delivery dates",
+    "media asset",
+    "offer",
+    "original body copy",
+    "CTA label",
+    "total arm spend"
+   ],
+   "finding": "arm_01 (ad_123): net value $3725.68 (104 outcomes on $642.32); coastal_collection_return_rate 6.61% (40/605), meets the <= 8% limit. arm_02 (ad_182): net value $6749.68 (176 outcomes on $642.32); coastal_collection_return_rate 7.53% (56/744), meets the <= 8% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. The comparison isolates this one change, so it can take the credit.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_123",
+     "deliveries": [
+      "delivery_681"
+     ],
+     "spend_usd": 642.32,
+     "qualifying_outcomes": 104,
+     "primary": {
+      "name": "net_value",
+      "value": 3725.68,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "coastal_collection_return_rate",
+      "value": 6.61,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 8,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_182",
+     "deliveries": [
+      "delivery_682"
+     ],
+     "spend_usd": 642.32,
+     "qualifying_outcomes": 176,
+     "primary": {
+      "name": "net_value",
+      "value": 6749.68,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "coastal_collection_return_rate",
+      "value": 7.53,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 8,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": true,
+   "_change_text": "Added an opening line to the existing ad copy.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_123",
+     "deliveries": [
+      "delivery_681"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 642.32,
+      "qualifying_outcomes": 104,
+      "primary": {
+       "name": "net_value",
+       "value": 3725.68,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "coastal_collection_return_rate",
+       "value": 6.61,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 8,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       40,
+       605
+      ],
+      "_deliveries": [
+       "delivery_681"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1418"
+      ],
+      "_secondary_reports": [
+       "secondary-report_777"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_182",
+     "deliveries": [
+      "delivery_682"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 642.32,
+      "qualifying_outcomes": 176,
+      "primary": {
+       "name": "net_value",
+       "value": 6749.68,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "coastal_collection_return_rate",
+       "value": 7.53,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 8,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       56,
+       744
+      ],
+      "_deliveries": [
+       "delivery_682"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1420"
+      ],
+      "_secondary_reports": [
+       "secondary-report_778"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_182",
+     "element": "opening line",
+     "proposed_change": "Keep the added opening line 'Check availability for the Coastal Collection open earbuds first.' as tested in arm_02.",
+     "reference": "Check availability for the Coastal Collection open earbuds first.",
+     "reason": "Ad_182 outperformed ad_123 on net value ($6749.68 vs $3725.68) while maintaining a return rate of 7.53%, which is below the 8% secondary limit.",
+     "source_id": "ad_182"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_474",
+     "varied": [
+      "added opening line ‘Check availability for the Coastal Collection open earbuds first.’"
+     ],
+     "what_changed": "Added an opening line to the existing ad copy."
+    }
+   ],
+   "rationale": "The plan allocates $155 to ad_182 in scope_231 to maximize net contribution from retained Coastal Collection orders. Ad_182 successfully outperformed ad_123 in the completed A/B test by generating $6749.68 in net value compared to $3725.68. The return rate for ad_182 was 7.53%, which safely meets the required secondary limit of under 8%. Unfunded options like ad_123 were skipped because the scope cap was already used. New evidence showing a return rate above 8% or a drop in net value would change the plan.",
+   "evidence": [
+    {
+     "source_id": "ad_182",
+     "detail": "Ad_182 achieved a net value of $6749.68 with 176 qualifying outcomes and a return rate of 7.53%, meeting the <= 8% limit."
+    },
+    {
+     "source_id": "ad_123",
+     "detail": "Ad_123 achieved a net value of $3725.68 with 104 qualifying outcomes and a return rate of 6.61%, meeting the <= 8% limit."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_182",
+   "scope": {
+    "scope_id": "scope_231"
+   },
+   "allocation_usd": 155
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

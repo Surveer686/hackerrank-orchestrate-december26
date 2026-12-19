@@ -1,0 +1,318 @@
+{
+ "case_id": "case_180",
+ "as_of": "2026-12-20",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_11"
+   },
+   "returned": [
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_180"
+   },
+   "returned": [
+    "scope_411",
+    "scope_412"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_11"
+   },
+   "returned": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_411",
+     "scope_412"
+    ]
+   },
+   "returned": [
+    "delivery_940",
+    "delivery_941",
+    "delivery_942"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_940",
+    "as_of": "2026-12-20"
+   },
+   "returned": [
+    "outcome-report_1918",
+    "outcome-report_1919"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_940",
+    "metric": "late_gift_delivery_rate",
+    "as_of": "2026-12-20"
+   },
+   "returned": [
+    "secondary-report_1009"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_940",
+    "as_of": "2026-12-20"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_941",
+    "as_of": "2026-12-20"
+   },
+   "returned": [
+    "outcome-report_1920",
+    "outcome-report_1921"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_941",
+    "metric": "late_gift_delivery_rate",
+    "as_of": "2026-12-20"
+   },
+   "returned": [
+    "secondary-report_1010"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_941",
+    "as_of": "2026-12-20"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_942",
+    "as_of": "2026-12-20"
+   },
+   "returned": [
+    "outcome-report_1922",
+    "outcome-report_1923"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_942",
+    "metric": "late_gift_delivery_rate",
+    "as_of": "2026-12-20"
+   },
+   "returned": [
+    "secondary-report_1011"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_942",
+    "as_of": "2026-12-20"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_411",
+    "as_of": "2026-12-20"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_412",
+    "as_of": "2026-12-20"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_940",
+     "delivery_941",
+     "delivery_942"
+    ],
+    "as_of": "2026-12-20"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_50",
+   "scope": {
+    "scope_id": "scope_411"
+   },
+   "spend_usd": 1048.08,
+   "qualifying_outcomes": 209,
+   "primary": {
+    "name": "net_value",
+    "value": 4385.92,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "late_gift_delivery_rate",
+    "value": 8,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    52,
+    650
+   ],
+   "_deliveries": [
+    "delivery_940"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1919"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1009"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_51",
+   "scope": {
+    "scope_id": "scope_411"
+   },
+   "spend_usd": 1048.08,
+   "qualifying_outcomes": 154,
+   "primary": {
+    "name": "net_value",
+    "value": 2955.92,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "late_gift_delivery_rate",
+    "value": 6,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    66,
+    1100
+   ],
+   "_deliveries": [
+    "delivery_941"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1921"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1010"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_50",
+   "scope_id": "scope_411",
+   "funded": 125,
+   "reason": "funded in rank order; scope cap 125",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_51",
+   "scope_id": "scope_411",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_50",
+     "element": "ad_copy",
+     "proposed_change": "Keep ad_50 copy as it effectively drives net_value of 4385.92 USD while respecting the 8 percent secondary limit for late_gift_delivery_rate.",
+     "reference": "Shopping for a Calico Critters fan? Take a closer look at the Cozy Cottage playset and check delivery before you order.",
+     "reason": "ad_50 achieves higher net value compared to ad_51 and successfully meets the late delivery limit of 8 percent.",
+     "source_id": "ad_50"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates the entire budget of 125 USD to ad_50 because it generates a net value of 4385.92 USD with 209 qualifying outcomes while maintaining a late gift delivery rate of exactly 8 percent, satisfying the secondary limit of less than or equal to 8 percent. Ad_51 was unfunded because scope cap 125 was already used and its net value was lower at 2955.92 USD. No test is proposed as evidence clearly favors ad_50 under the current objective.",
+   "evidence": [
+    {
+     "source_id": "ad_50",
+     "detail": "ad_50 achieved 4385.92 USD net value with an 8 percent late_gift_delivery_rate and 209 qualifying outcomes."
+    },
+    {
+     "source_id": "ad_51",
+     "detail": "ad_51 achieved 2955.92 USD net value with a 6 percent late_gift_delivery_rate and 154 qualifying outcomes."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_50",
+   "scope": {
+    "scope_id": "scope_411"
+   },
+   "allocation_usd": 125
+  }
+ ],
+ "unallocated_budget_usd": 0
+}
