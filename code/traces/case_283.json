@@ -1,0 +1,441 @@
+{
+ "case_id": "case_283",
+ "as_of": "2026-03-28",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_09"
+   },
+   "returned": [
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_283"
+   },
+   "returned": [
+    "scope_1210",
+    "scope_1211"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_09"
+   },
+   "returned": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_45",
+    "ad_44"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1210",
+     "scope_1211"
+    ]
+   },
+   "returned": [
+    "delivery_2140",
+    "delivery_2141",
+    "delivery_2142"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": [
+     "ad_44"
+    ]
+   },
+   "returned": [
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_728",
+    "delivery_729"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2140",
+    "as_of": "2026-03-28"
+   },
+   "returned": [
+    "outcome-report_4493",
+    "outcome-report_4499",
+    "outcome-report_4494"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2140",
+    "metric": "eligible_fold8_return_rate",
+    "as_of": "2026-03-28"
+   },
+   "returned": [
+    "secondary-report_2185"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2140",
+    "as_of": "2026-03-28"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2141",
+    "as_of": "2026-03-28"
+   },
+   "returned": [
+    "outcome-report_4495",
+    "outcome-report_4496"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2141",
+    "metric": "eligible_fold8_return_rate",
+    "as_of": "2026-03-28"
+   },
+   "returned": [
+    "secondary-report_2186"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2141",
+    "as_of": "2026-03-28"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2142",
+    "as_of": "2026-03-28"
+   },
+   "returned": [
+    "outcome-report_4497",
+    "outcome-report_4498"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2142",
+    "metric": "eligible_fold8_return_rate",
+    "as_of": "2026-03-28"
+   },
+   "returned": [
+    "secondary-report_2187"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2142",
+    "as_of": "2026-03-28"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2064",
+    "as_of": "2026-03-28"
+   },
+   "returned": [
+    "outcome-report_4338",
+    "outcome-report_4337"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2064",
+    "metric": "eligible_fold8_return_rate",
+    "as_of": "2026-03-28"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2064",
+    "as_of": "2026-03-28"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2143",
+    "as_of": "2026-03-28"
+   },
+   "returned": [
+    "outcome-report_4501",
+    "outcome-report_4500"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2143",
+    "metric": "eligible_fold8_return_rate",
+    "as_of": "2026-03-28"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2143",
+    "as_of": "2026-03-28"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_728",
+    "as_of": "2026-03-28"
+   },
+   "returned": [
+    "outcome-report_1058",
+    "outcome-report_1057"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_728",
+    "metric": "eligible_fold8_return_rate",
+    "as_of": "2026-03-28"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_728",
+    "as_of": "2026-03-28"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_729",
+    "as_of": "2026-03-28"
+   },
+   "returned": [
+    "outcome-report_1060",
+    "outcome-report_1059"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_729",
+    "metric": "eligible_fold8_return_rate",
+    "as_of": "2026-03-28"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_729",
+    "as_of": "2026-03-28"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1210",
+    "as_of": "2026-03-28"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1211",
+    "as_of": "2026-03-28"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2140",
+     "delivery_2141",
+     "delivery_2142",
+     "delivery_2064",
+     "delivery_2143",
+     "delivery_728",
+     "delivery_729"
+    ],
+    "as_of": "2026-03-28"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_41",
+   "scope": {
+    "scope_id": "scope_1210"
+   },
+   "spend_usd": 1349.4,
+   "qualifying_outcomes": 195,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 6.92,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_fold8_return_rate",
+    "value": 7.69,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    39,
+    507
+   ],
+   "_deliveries": [
+    "delivery_2140"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4494"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2185"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_42",
+   "scope": {
+    "scope_id": "scope_1210"
+   },
+   "spend_usd": 1349.4,
+   "qualifying_outcomes": 143,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 9.44,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_fold8_return_rate",
+    "value": 7.94,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    45,
+    567
+   ],
+   "_deliveries": [
+    "delivery_2141"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4496"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2186"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_41",
+   "scope_id": "scope_1210",
+   "funded": 160,
+   "reason": "funded in rank order; scope cap 160",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_42",
+   "scope_id": "scope_1210",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_41",
+     "element": "visual detail",
+     "proposed_change": "Incorporate a glowing messaging or chat highlight element inspired by the Google Pixel peer ad to emphasize messaging compatibility.",
+     "reference": "A single glowing cyan light on the watch screen",
+     "reason": "Peer ad ad_44 uses a glowing highlight feature for messaging apps like WhatsApp to draw attention to communication capabilities, though goal, audience and measurement window are not directly comparable.",
+     "source_id": "ad_44"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates 160 USD to ad_41, which achieved a cost per outcome of 6.92 USD and an eligible fold8 return rate of 7.69 percent, successfully meeting the secondary limit of 10 percent. Ad_42 was skipped due to the scope cap already being used. We cannot use Google Pixel to set a precise engagement target because peer metrics are unavailable and not comparable in goal, audience, and measurement window. Client spend of 160 USD continues to make sense for retained Fold8 switcher orders based on confirmed performance. Evidence showing return rates exceeding 10 percent or higher cost per outcome would change the plan.",
+   "evidence": [
+    {
+     "source_id": "delivery_2143",
+     "detail": "delivery_2143 is used as the reference extract for this review."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_41",
+   "scope": {
+    "scope_id": "scope_1210"
+   },
+   "allocation_usd": 160
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

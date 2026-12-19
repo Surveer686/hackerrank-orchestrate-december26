@@ -1,0 +1,535 @@
+{
+ "case_id": "case_305",
+ "as_of": "2026-01-29",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_01"
+   },
+   "returned": [
+    "campaign_01"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_305"
+   },
+   "returned": [
+    "scope_1229",
+    "scope_1230"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_01"
+   },
+   "returned": [
+    "ad_01",
+    "ad_02",
+    "ad_03",
+    "ad_04",
+    "ad_05",
+    "ad_143",
+    "ad_144",
+    "ad_212",
+    "ad_213"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1229",
+     "scope_1230"
+    ]
+   },
+   "returned": [
+    "delivery_2166",
+    "delivery_2167",
+    "delivery_2168"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2166",
+    "as_of": "2026-01-29"
+   },
+   "returned": [
+    "outcome-report_5258",
+    "outcome-report_4549"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2166",
+    "metric": "kit_eligibility_rejection_rate",
+    "as_of": "2026-01-29"
+   },
+   "returned": [
+    "secondary-report_2206"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2166",
+    "as_of": "2026-01-29"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2167",
+    "as_of": "2026-01-29"
+   },
+   "returned": [
+    "outcome-report_5259",
+    "outcome-report_4551"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2167",
+    "metric": "kit_eligibility_rejection_rate",
+    "as_of": "2026-01-29"
+   },
+   "returned": [
+    "secondary-report_2207"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2167",
+    "as_of": "2026-01-29"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2168",
+    "as_of": "2026-01-29"
+   },
+   "returned": [
+    "outcome-report_4554",
+    "outcome-report_4553"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2168",
+    "metric": "kit_eligibility_rejection_rate",
+    "as_of": "2026-01-29"
+   },
+   "returned": [
+    "secondary-report_2208"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2168",
+    "as_of": "2026-01-29"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1229",
+    "as_of": "2026-01-29"
+   },
+   "returned": [
+    "ad-limit_892",
+    "ad-limit_891"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1230",
+    "as_of": "2026-01-29"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2166",
+     "delivery_2167",
+     "delivery_2168"
+    ],
+    "as_of": "2026-01-29"
+   },
+   "returned": [
+    "ab-test_305"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_212",
+   "scope": {
+    "scope_id": "scope_1229"
+   },
+   "spend_usd": 689.43,
+   "qualifying_outcomes": 36,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 19.15,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "kit_eligibility_rejection_rate",
+    "value": 9.8,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    35,
+    357
+   ],
+   "_deliveries": [
+    "delivery_2167"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5259"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2207"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_213",
+   "scope": {
+    "scope_id": "scope_1229"
+   },
+   "spend_usd": 689.43,
+   "qualifying_outcomes": 49,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 14.07,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "kit_eligibility_rejection_rate",
+    "value": 8.82,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    42,
+    476
+   ],
+   "_deliveries": [
+    "delivery_2166"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5258"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2206"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_213",
+   "scope_id": "scope_1229",
+   "funded": 120,
+   "reason": "funded in rank order; scope cap 120, ad limit ad-limit_891 120",
+   "limit_id": "ad-limit_891"
+  },
+  {
+   "ad_variant_id": "ad_212",
+   "scope_id": "scope_1229",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_305",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "The planned comparison changed the presentation"
+   ],
+   "held_fixed": [
+    "eligible randomized audience",
+    "placement",
+    "delivery dates",
+    "qualifying cohort",
+    "Offer",
+    "destination"
+   ],
+   "finding": "arm_01 (ad_213): $14.07 per outcome (49 outcomes on $689.43); kit_eligibility_rejection_rate 8.82% (42/476), meets the <= 12% limit. arm_02 (ad_212): $19.15 per outcome (36 outcomes on $689.43); kit_eligibility_rejection_rate 9.8% (35/357), meets the <= 12% limit. arm_01 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. More than one element differs (or the change must be verified from the creative), so the result compares the full ads rather than crediting a single element.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_213",
+     "deliveries": [
+      "delivery_2166"
+     ],
+     "spend_usd": 689.43,
+     "qualifying_outcomes": 49,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 14.07,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "kit_eligibility_rejection_rate",
+      "value": 8.82,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 12,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_212",
+     "deliveries": [
+      "delivery_2167"
+     ],
+     "spend_usd": 689.43,
+     "qualifying_outcomes": 36,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 19.15,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "kit_eligibility_rejection_rate",
+      "value": 9.8,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 12,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": false,
+   "_change_text": "The planned comparison changed the presentation.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_213",
+     "deliveries": [
+      "delivery_2166"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 689.43,
+      "qualifying_outcomes": 49,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 14.07,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "kit_eligibility_rejection_rate",
+       "value": 8.82,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 12,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       42,
+       476
+      ],
+      "_deliveries": [
+       "delivery_2166"
+      ],
+      "_outcome_reports": [
+       "outcome-report_5258"
+      ],
+      "_secondary_reports": [
+       "secondary-report_2206"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_212",
+     "deliveries": [
+      "delivery_2167"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 689.43,
+      "qualifying_outcomes": 36,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 19.15,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "kit_eligibility_rejection_rate",
+       "value": 9.8,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 12,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       35,
+       357
+      ],
+      "_deliveries": [
+       "delivery_2167"
+      ],
+      "_outcome_reports": [
+       "outcome-report_5259"
+      ],
+      "_secondary_reports": [
+       "secondary-report_2207"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  },
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_213 copy line",
+    "ad_213 with the edited copy line"
+   ],
+   "varied": [
+    "copy line"
+   ],
+   "held_fixed": [
+    "New York City audience",
+    "placement",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and kit eligibility rejection rate stays at or below 12% once both arms settle; otherwise keep the current copy line.",
+   "_base": [
+    "ad_213",
+    "scope_1229"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_213",
+     "element": "copy line",
+     "proposed_change": "Test an edited version of the copy line to see if it further reduces cost per outcome while keeping the kit eligibility rejection rate below 12%.",
+     "reference": "Check your dresser model before you request IKEA’s free wall-anchoring kit.",
+     "reason": "ad_213 currently achieves $14.07 per outcome with an 8.82% kit eligibility rejection rate, outperforming ad_212, and can be refined further within clearance.",
+     "source_id": "ad_213"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_213 copy line",
+     "ad_213 with the edited copy line"
+    ],
+    "varied": [
+     "copy line"
+    ],
+    "held_fixed": [
+     "New York City audience",
+     "placement",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and kit eligibility rejection rate stays at or below 12% once both arms settle; otherwise keep the current copy line."
+   },
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_305",
+     "varied": [
+      "The planned comparison changed the presentation"
+     ],
+     "what_changed": "More than one element differs between ad_213 and ad_212, so the result compares the full ads rather than crediting a single element."
+    }
+   ],
+   "rationale": "The plan allocates the $120 budget to ad_213 in rank order, as ad_213 delivers a superior cost per outcome of $14.07 compared to ad_212's $19.15, while both meet the secondary limit of a kit eligibility rejection rate <= 12%. Unfunded options like ad_212 were skipped because the scope cap was already used by ad_213. The proposed test evaluates a single copy line change while holding all other parameters fixed. Evidence showing a higher primary metric cost or a secondary metric exceeding 12% would change the plan.",
+   "evidence": [
+    {
+     "source_id": "ad_213",
+     "detail": "$14.07 per outcome with an 8.82% kit eligibility rejection rate."
+    },
+    {
+     "source_id": "ad_212",
+     "detail": "$19.15 per outcome with a 9.8% kit eligibility rejection rate."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_213",
+   "scope": {
+    "scope_id": "scope_1229"
+   },
+   "allocation_usd": 120
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

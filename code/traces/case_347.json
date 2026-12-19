@@ -1,0 +1,494 @@
+{
+ "case_id": "case_347",
+ "as_of": "2026-11-07",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_08"
+   },
+   "returned": [
+    "campaign_08"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_347"
+   },
+   "returned": [
+    "scope_158",
+    "scope_159"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_08"
+   },
+   "returned": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_158",
+     "scope_159"
+    ]
+   },
+   "returned": [
+    "delivery_570",
+    "delivery_571",
+    "delivery_572"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_570",
+    "as_of": "2026-11-07"
+   },
+   "returned": [
+    "outcome-report_1196",
+    "outcome-report_1195"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_570",
+    "metric": "invalid_estimate_rate",
+    "as_of": "2026-11-07"
+   },
+   "returned": [
+    "secondary-report_661"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_570",
+    "as_of": "2026-11-07"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_571",
+    "as_of": "2026-11-07"
+   },
+   "returned": [
+    "outcome-report_1198",
+    "outcome-report_1197"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_571",
+    "metric": "invalid_estimate_rate",
+    "as_of": "2026-11-07"
+   },
+   "returned": [
+    "secondary-report_662"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_571",
+    "as_of": "2026-11-07"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_572",
+    "as_of": "2026-11-07"
+   },
+   "returned": [
+    "outcome-report_1200",
+    "outcome-report_1199"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_572",
+    "metric": "invalid_estimate_rate",
+    "as_of": "2026-11-07"
+   },
+   "returned": [
+    "secondary-report_663"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_572",
+    "as_of": "2026-11-07"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_158",
+    "as_of": "2026-11-07"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_159",
+    "as_of": "2026-11-07"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_570",
+     "delivery_571",
+     "delivery_572"
+    ],
+    "as_of": "2026-11-07"
+   },
+   "returned": [
+    "ab-test_347"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_155",
+   "scope": {
+    "scope_id": "scope_158"
+   },
+   "spend_usd": 475.92,
+   "qualifying_outcomes": 150,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.17,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_estimate_rate",
+    "value": 6.8,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    35,
+    515
+   ],
+   "_deliveries": [
+    "delivery_571"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1198"
+   ],
+   "_secondary_reports": [
+    "secondary-report_662"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_37",
+   "scope": {
+    "scope_id": "scope_158"
+   },
+   "spend_usd": 475.92,
+   "qualifying_outcomes": 66,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 7.21,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_estimate_rate",
+    "value": 7.02,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    28,
+    399
+   ],
+   "_deliveries": [
+    "delivery_570"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1196"
+   ],
+   "_secondary_reports": [
+    "secondary-report_661"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_155",
+   "scope_id": "scope_158",
+   "funded": 155,
+   "reason": "funded in rank order; scope cap 155",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_37",
+   "scope_id": "scope_158",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_347",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "added opening line “Check whether your Android model qualifies before starting an estimate.”",
+    "The CTA changed from “Check trade-in value” to “Learn More”"
+   ],
+   "held_fixed": [
+    "audience eligibility",
+    "platform",
+    "placement",
+    "delivery dates",
+    "media asset",
+    "offer",
+    "original body copy",
+    "total arm spend"
+   ],
+   "finding": "arm_01 (ad_37): $7.21 per outcome (66 outcomes on $475.92); invalid_estimate_rate 7.02% (28/399), meets the <= 8% limit. arm_02 (ad_155): $3.17 per outcome (150 outcomes on $475.92); invalid_estimate_rate 6.8% (35/515), meets the <= 8% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. More than one element differs (or the change must be verified from the creative), so the result compares the full ads rather than crediting a single element.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_37",
+     "deliveries": [
+      "delivery_570"
+     ],
+     "spend_usd": 475.92,
+     "qualifying_outcomes": 66,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 7.21,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "invalid_estimate_rate",
+      "value": 7.02,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 8,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_155",
+     "deliveries": [
+      "delivery_571"
+     ],
+     "spend_usd": 475.92,
+     "qualifying_outcomes": 150,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 3.17,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "invalid_estimate_rate",
+      "value": 6.8,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 8,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": false,
+   "_change_text": "Added an opening line to the existing ad copy. The CTA changed from “Check trade-in value” to “Learn More”.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_37",
+     "deliveries": [
+      "delivery_570"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 475.92,
+      "qualifying_outcomes": 66,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 7.21,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "invalid_estimate_rate",
+       "value": 7.02,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 8,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       28,
+       399
+      ],
+      "_deliveries": [
+       "delivery_570"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1196"
+      ],
+      "_secondary_reports": [
+       "secondary-report_661"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_155",
+     "deliveries": [
+      "delivery_571"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 475.92,
+      "qualifying_outcomes": 150,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 3.17,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "invalid_estimate_rate",
+       "value": 6.8,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 8,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       35,
+       515
+      ],
+      "_deliveries": [
+       "delivery_571"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1198"
+      ],
+      "_secondary_reports": [
+       "secondary-report_662"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_155",
+     "element": "opening line and CTA",
+     "proposed_change": "Keep the opening line 'Check whether your Android model qualifies before starting an estimate.' and the CTA 'Learn More'.",
+     "reference": "Check whether your Android model qualifies before starting an estimate.",
+     "reason": "Ad_155 achieved a lower cost per outcome of $3.17 compared to ad_37 at $7.21, while maintaining an invalid estimate rate of 6.8% which meets the <= 8% limit.",
+     "source_id": "ad_155"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_347",
+     "varied": [
+      "added opening line “Check whether your Android model qualifies before starting an estimate.”",
+      "The CTA changed from “Check trade-in value” to “Learn More”"
+     ],
+     "what_changed": "More than one element changed, so we cannot claim a single creative edit. The test compares full ads where ad_155 added an opening line and changed the CTA compared to ad_37."
+    }
+   ],
+   "rationale": "The plan allocates $155 to ad_155 to serve the objective of minimizing cost per outcome while keeping the invalid estimate rate below the 8% limit. Ad_155 achieved $3.17 per outcome and a 6.8% invalid estimate rate, outperforming ad_37 which cost $7.21 per outcome. Unfunded options were skipped due to scope caps and higher costs. We cannot credit a single creative edit because multiple elements changed between the variants. Evidence of sustained lower cost per outcome would change the plan.",
+   "evidence": [
+    {
+     "source_id": "ad_155",
+     "detail": "Achieved 150 qualifying outcomes at $3.17 per outcome with a 6.8% invalid estimate rate."
+    },
+    {
+     "source_id": "ad_37",
+     "detail": "Achieved 66 qualifying outcomes at $7.21 per outcome with a 7.02% invalid estimate rate."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_155",
+   "scope": {
+    "scope_id": "scope_158"
+   },
+   "allocation_usd": 155
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

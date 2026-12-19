@@ -1,0 +1,376 @@
+{
+ "case_id": "case_620",
+ "as_of": "2026-09-16",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_14"
+   },
+   "returned": [
+    "campaign_14"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_620"
+   },
+   "returned": [
+    "scope_1068",
+    "scope_1069"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_14"
+   },
+   "returned": [
+    "ad_164",
+    "ad_165",
+    "ad_63",
+    "ad_64",
+    "ad_65",
+    "ad_66"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1068",
+     "scope_1069"
+    ]
+   },
+   "returned": [
+    "delivery_1942",
+    "delivery_1943",
+    "delivery_1944"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1942",
+    "as_of": "2026-09-16"
+   },
+   "returned": [
+    "outcome-report_4081",
+    "outcome-report_4082",
+    "outcome-report_4087"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1942",
+    "metric": "install_eligibility_rejection_rate",
+    "as_of": "2026-09-16"
+   },
+   "returned": [
+    "secondary-report_2011"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1942",
+    "as_of": "2026-09-16"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1943",
+    "as_of": "2026-09-16"
+   },
+   "returned": [
+    "outcome-report_4083",
+    "outcome-report_4084"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1943",
+    "metric": "install_eligibility_rejection_rate",
+    "as_of": "2026-09-16"
+   },
+   "returned": [
+    "secondary-report_2012"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1943",
+    "as_of": "2026-09-16"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1944",
+    "as_of": "2026-09-16"
+   },
+   "returned": [
+    "outcome-report_4085",
+    "outcome-report_4086"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1944",
+    "metric": "install_eligibility_rejection_rate",
+    "as_of": "2026-09-16"
+   },
+   "returned": [
+    "secondary-report_2013"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1944",
+    "as_of": "2026-09-16"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1068",
+    "as_of": "2026-09-16"
+   },
+   "returned": [
+    "ad-limit_473",
+    "ad-limit_474"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1069",
+    "as_of": "2026-09-16"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1942",
+     "delivery_1943",
+     "delivery_1944"
+    ],
+    "as_of": "2026-09-16"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_63",
+   "scope": {
+    "scope_id": "scope_1068"
+   },
+   "spend_usd": 700.8,
+   "qualifying_outcomes": 72,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 9.73,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "install_eligibility_rejection_rate",
+    "value": 2.56,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 5,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    8,
+    312
+   ],
+   "_deliveries": [
+    "delivery_1942"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4082"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2011"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_64",
+   "scope": {
+    "scope_id": "scope_1068"
+   },
+   "spend_usd": 700.8,
+   "qualifying_outcomes": 120,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.84,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "install_eligibility_rejection_rate",
+    "value": 2.61,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 5,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    24,
+    920
+   ],
+   "_deliveries": [
+    "delivery_1943"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4084"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2012"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_64",
+   "scope": {
+    "scope_id": "scope_1069"
+   },
+   "spend_usd": 744.56,
+   "qualifying_outcomes": 48,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 15.51,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "install_eligibility_rejection_rate",
+    "value": 1.89,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 5,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    8,
+    424
+   ],
+   "_deliveries": [
+    "delivery_1944"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4086"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2013"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_64",
+   "scope_id": "scope_1068",
+   "funded": 70,
+   "reason": "funded in rank order; scope cap 70, ad limit ad-limit_474 70",
+   "limit_id": "ad-limit_474"
+  },
+  {
+   "ad_variant_id": "ad_63",
+   "scope_id": "scope_1068",
+   "funded": 0,
+   "reason": "scope cap already used"
+  },
+  {
+   "ad_variant_id": "ad_64",
+   "scope_id": "scope_1069",
+   "funded": 35,
+   "reason": "funded in rank order; scope cap 35",
+   "limit_id": null
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_64",
+     "element": "visual_details",
+     "proposed_change": "Keep the winning lineup smartphone display and the $50,000 win text as they drive the high-performing conversion rate.",
+     "reference": "A smartphone showing a winning fantasy lineup on the right",
+     "reason": "Ad_64 achieved superior outcomes with a cost per outcome of 5.84 USD in scope_1068, outperforming ad_63.",
+     "source_id": "ad_64"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates a total of 105 USD, with 70 USD funded for ad_64 in scope_1068 and 35 USD for ad_64 in scope_1069, leaving 35 USD unallocated. Ad_64 is selected because its cost per outcome of 5.84 USD in scope_1068 is more efficient than ad_63 at 9.73 USD. Both placements maintain an install eligibility rejection rate well below the secondary limit of 5 percent, with 2.61 percent and 1.89 percent respectively. Unfunded options like ad_63 in scope_1068 were skipped due to scope caps and higher costs. New evidence showing lower costs or improved secondary metrics would be required to alter these allocations.",
+   "evidence": [
+    {
+     "source_id": "ad_64",
+     "detail": "Ad_64 achieved 120 qualifying outcomes at a cost per outcome of 5.84 USD in scope_1068 with a rejection rate of 2.61 percent."
+    },
+    {
+     "source_id": "ad_63",
+     "detail": "Ad_63 achieved 72 qualifying outcomes at a cost per outcome of 9.73 USD in scope_1068."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_64",
+   "scope": {
+    "scope_id": "scope_1068"
+   },
+   "allocation_usd": 70
+  },
+  {
+   "ad_variant_id": "ad_64",
+   "scope": {
+    "scope_id": "scope_1069"
+   },
+   "allocation_usd": 35
+  }
+ ],
+ "unallocated_budget_usd": 35
+}

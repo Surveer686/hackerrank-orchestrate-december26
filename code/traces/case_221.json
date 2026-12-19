@@ -1,0 +1,344 @@
+{
+ "case_id": "case_221",
+ "as_of": "2026-11-11",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned": [
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_221"
+   },
+   "returned": [
+    "scope_1396",
+    "scope_1397"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1396",
+     "scope_1397"
+    ]
+   },
+   "returned": [
+    "delivery_2395",
+    "delivery_2396"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2395",
+    "as_of": "2026-11-11"
+   },
+   "returned": [
+    "outcome-report_5025",
+    "outcome-report_5026"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2395",
+    "metric": "workflow_verification_failure_rate",
+    "as_of": "2026-11-11"
+   },
+   "returned": [
+    "secondary-report_2406"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2395",
+    "as_of": "2026-11-11"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2396",
+    "as_of": "2026-11-11"
+   },
+   "returned": [
+    "outcome-report_5027",
+    "outcome-report_5028"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2396",
+    "metric": "workflow_verification_failure_rate",
+    "as_of": "2026-11-11"
+   },
+   "returned": [
+    "secondary-report_2407"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2396",
+    "as_of": "2026-11-11"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1396",
+    "as_of": "2026-11-11"
+   },
+   "returned": [
+    "ad-limit_518"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1397",
+    "as_of": "2026-11-11"
+   },
+   "returned": [
+    "ad-limit_519"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2395",
+     "delivery_2396"
+    ],
+    "as_of": "2026-11-11"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_139",
+   "scope": {
+    "scope_id": "scope_1396"
+   },
+   "spend_usd": 717,
+   "qualifying_outcomes": 120,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.97,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "workflow_verification_failure_rate",
+    "value": 9.15,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    70,
+    765
+   ],
+   "_deliveries": [
+    "delivery_2395"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5026"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2406"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_140",
+   "scope": {
+    "scope_id": "scope_1397"
+   },
+   "spend_usd": 717,
+   "qualifying_outcomes": 90,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 7.97,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "workflow_verification_failure_rate",
+    "value": 8.93,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    25,
+    280
+   ],
+   "_deliveries": [
+    "delivery_2396"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5028"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2407"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_139",
+   "scope_id": "scope_1396",
+   "funded": 75,
+   "reason": "funded in rank order; scope cap 90, ad limit ad-limit_518 75",
+   "limit_id": "ad-limit_518"
+  },
+  {
+   "ad_variant_id": "ad_140",
+   "scope_id": "scope_1397",
+   "funded": 55,
+   "reason": "funded in rank order; scope cap 75, ad limit ad-limit_519 55",
+   "limit_id": "ad-limit_519"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_139 creative element",
+    "ad_139 with the edited creative element"
+   ],
+   "varied": [
+    "creative element"
+   ],
+   "held_fixed": [
+    "Northeast audience",
+    "placement",
+    "copy",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and workflow verification failure rate stays at or below 12% once both arms settle; otherwise keep the current creative element.",
+   "_base": [
+    "ad_139",
+    "scope_1396"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_139",
+     "element": "creative element",
+     "proposed_change": "Add a result verification cue showing the expected output successfully verified.",
+     "reference": "Changelog draft",
+     "reason": "To test if a result verification cue improves completed practice runs while keeping workflow verification failure rate at or below 12%.",
+     "source_id": "ad_139"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_139 creative element",
+     "ad_139 with the edited creative element"
+    ],
+    "varied": [
+     "creative element"
+    ],
+    "held_fixed": [
+     "Northeast audience",
+     "placement",
+     "copy",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and workflow verification failure rate stays at or below 12% once both arms settle; otherwise keep the current creative element."
+   },
+   "comparison_notes": [],
+   "rationale": "The client has $130 left to support first verified assigned workflows after install. The budget split allocates $75 to ad_139 and $55 to ad_140. Ad_139 is funded in rank order up to its ad limit of 75 USD within scope_1396, and ad_140 is funded with the remaining 55 USD up to its ad limit of 55 USD within scope_1397, totaling 130 USD. The proposed test investigates whether a result verification cue can improve completed practice runs for ad_139 while maintaining the secondary limit where workflow verification failure rate is <= 12%. Unfunded options were skipped because they exceeded the available budget and spending caps. Evidence of performance metrics from past spend, such as cost per outcome of 5.97 USD for ad_139 and 7.97 USD for ad_140, guided these allocations.",
+   "evidence": [
+    {
+     "source_id": "ad_139",
+     "detail": "Ad 139 has a spend of 717 USD, 120 qualifying outcomes, cost per outcome of 5.97 USD, and workflow verification failure rate of 9.15 percent."
+    },
+    {
+     "source_id": "ad_140",
+     "detail": "Ad 140 has a spend of 717 USD, 90 qualifying outcomes, cost per outcome of 7.97 USD, and workflow verification failure rate of 8.93 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_139",
+   "scope": {
+    "scope_id": "scope_1396"
+   },
+   "allocation_usd": 75
+  },
+  {
+   "ad_variant_id": "ad_140",
+   "scope": {
+    "scope_id": "scope_1397"
+   },
+   "allocation_usd": 55
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

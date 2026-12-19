@@ -1,0 +1,322 @@
+{
+ "case_id": "case_407",
+ "as_of": "2026-12-18",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_11"
+   },
+   "returned": [
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_407"
+   },
+   "returned": [
+    "scope_1279",
+    "scope_1280"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_11"
+   },
+   "returned": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1279",
+     "scope_1280"
+    ]
+   },
+   "returned": [
+    "delivery_2235",
+    "delivery_2236",
+    "delivery_2237"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2235",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "outcome-report_4696",
+    "outcome-report_4697"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2235",
+    "metric": "late_gift_delivery_rate",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "secondary-report_2263"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2235",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2236",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "outcome-report_4698",
+    "outcome-report_4699"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2236",
+    "metric": "late_gift_delivery_rate",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "secondary-report_2264"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2236",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2237",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "outcome-report_4700",
+    "outcome-report_4701"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2237",
+    "metric": "late_gift_delivery_rate",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "secondary-report_2265"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2237",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1279",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1280",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2235",
+     "delivery_2236",
+     "delivery_2237"
+    ],
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_50",
+   "scope": {
+    "scope_id": "scope_1279"
+   },
+   "spend_usd": 686.49,
+   "qualifying_outcomes": 77,
+   "primary": {
+    "name": "net_value",
+    "value": 1315.51,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "late_gift_delivery_rate",
+    "value": 5.77,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    21,
+    364
+   ],
+   "_deliveries": [
+    "delivery_2235"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4697"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2263"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_51",
+   "scope": {
+    "scope_id": "scope_1279"
+   },
+   "spend_usd": 686.49,
+   "qualifying_outcomes": 77,
+   "primary": {
+    "name": "net_value",
+    "value": 1315.51,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "late_gift_delivery_rate",
+    "value": 4.92,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    21,
+    427
+   ],
+   "_deliveries": [
+    "delivery_2236"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4699"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2264"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_51",
+   "scope_id": "scope_1279",
+   "funded": 125,
+   "reason": "funded in rank order; scope cap 125",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_50",
+   "scope_id": "scope_1279",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_51",
+     "element": "Play-focused visual scenes",
+     "proposed_change": "Keep the scenes showing the young girl playing with the figurines and dollhouse visible.",
+     "reference": "00:05-00:08",
+     "reason": "Placement approval requires the shipped creative to use Country Home play-focused creative.",
+     "source_id": "ad_51"
+    },
+    {
+     "ad_variant_id": "ad_51",
+     "element": "Delivery promise callout",
+     "proposed_change": "Do not add a delivery promise callout.",
+     "reference": null,
+     "reason": "Late gift delivery rate is already 4.92 percent, which is safely below the 8 percent limit.",
+     "source_id": null
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "We fund ad_51 with 125 USD under scope_1279 because it meets placement approval requirements using the Country Home play-focused creative, achieving a confirmed net value of 1315.51 USD. Ad_50 was skipped as the scope cap was already used. A delivery promise callout is not needed since the late gift delivery rate of 4.92 percent is well below the 8 percent limit. This plan serves the net value objective while keeping performance within required limits.",
+   "evidence": [
+    {
+     "source_id": "ad_51",
+     "detail": "Ad_51 achieved 77 qualifying outcomes, 1315.51 USD net value, and a 4.92 percent late gift delivery rate."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_51",
+   "scope": {
+    "scope_id": "scope_1279"
+   },
+   "allocation_usd": 125
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

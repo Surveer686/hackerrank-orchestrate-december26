@@ -1,0 +1,579 @@
+{
+ "case_id": "case_52",
+ "as_of": "2026-05-22",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_16"
+   },
+   "returned": [
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_52"
+   },
+   "returned": [
+    "scope_191",
+    "scope_192",
+    "scope_193"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_16"
+   },
+   "returned": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_191",
+     "scope_192",
+     "scope_193"
+    ]
+   },
+   "returned": [
+    "delivery_621",
+    "delivery_622",
+    "delivery_623",
+    "delivery_624"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_621",
+    "as_of": "2026-05-22"
+   },
+   "returned": [
+    "outcome-report_1297",
+    "outcome-report_1298"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_621",
+    "metric": "invalid_campaign_code_rate",
+    "as_of": "2026-05-22"
+   },
+   "returned": [
+    "secondary-report_714"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_621",
+    "as_of": "2026-05-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_622",
+    "as_of": "2026-05-22"
+   },
+   "returned": [
+    "outcome-report_1299",
+    "outcome-report_1300"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_622",
+    "metric": "invalid_campaign_code_rate",
+    "as_of": "2026-05-22"
+   },
+   "returned": [
+    "secondary-report_715"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_622",
+    "as_of": "2026-05-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_623",
+    "as_of": "2026-05-22"
+   },
+   "returned": [
+    "outcome-report_1301",
+    "outcome-report_1302"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_623",
+    "metric": "invalid_campaign_code_rate",
+    "as_of": "2026-05-22"
+   },
+   "returned": [
+    "secondary-report_716"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_623",
+    "as_of": "2026-05-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_624",
+    "as_of": "2026-05-22"
+   },
+   "returned": [
+    "outcome-report_1303",
+    "outcome-report_1304"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_624",
+    "metric": "invalid_campaign_code_rate",
+    "as_of": "2026-05-22"
+   },
+   "returned": [
+    "secondary-report_717"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_624",
+    "as_of": "2026-05-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_191",
+    "as_of": "2026-05-22"
+   },
+   "returned": [
+    "ad-limit_704",
+    "ad-limit_703"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_192",
+    "as_of": "2026-05-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_193",
+    "as_of": "2026-05-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_621",
+     "delivery_622",
+     "delivery_623",
+     "delivery_624"
+    ],
+    "as_of": "2026-05-22"
+   },
+   "returned": [
+    "ab-test_52"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_167",
+   "scope": {
+    "scope_id": "scope_191"
+   },
+   "spend_usd": 211.32,
+   "qualifying_outcomes": 24,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 8.8,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_campaign_code_rate",
+    "value": 8.33,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    15,
+    180
+   ],
+   "_deliveries": [
+    "delivery_622"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1300"
+   ],
+   "_secondary_reports": [
+    "secondary-report_715"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_71",
+   "scope": {
+    "scope_id": "scope_191"
+   },
+   "spend_usd": 352.23,
+   "qualifying_outcomes": 48,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 7.34,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_campaign_code_rate",
+    "value": 9.17,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    30,
+    327
+   ],
+   "_deliveries": [
+    "delivery_621"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1298"
+   ],
+   "_secondary_reports": [
+    "secondary-report_714"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_71",
+   "scope_id": "scope_191",
+   "funded": 150,
+   "reason": "funded in rank order; scope cap 150, ad limit ad-limit_703 150",
+   "limit_id": "ad-limit_703"
+  },
+  {
+   "ad_variant_id": "ad_167",
+   "scope_id": "scope_191",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_52",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "The caption adds “Visit the Panchvati parlour in Nashik for this campaign.” before the original first sentence"
+   ],
+   "held_fixed": [
+    "offer",
+    "CTA",
+    "same media",
+    "original body copy",
+    "same market",
+    "channel",
+    "delivery dates"
+   ],
+   "finding": "arm_01 (ad_71): $7.34 per outcome (48 outcomes on $352.23); invalid_campaign_code_rate 9.17% (30/327), meets the <= 10% limit. arm_02 (ad_167): $8.8 per outcome (24 outcomes on $211.32); invalid_campaign_code_rate 8.33% (15/180), meets the <= 10% limit. delivery_623 in arm_02 is a refill recorded separately from the assigned panel, so it is not pooled. arm_01 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. The comparison isolates this one change, so it can take the credit.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_71",
+     "deliveries": [
+      "delivery_621"
+     ],
+     "spend_usd": 352.23,
+     "qualifying_outcomes": 48,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 7.34,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "invalid_campaign_code_rate",
+      "value": 9.17,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_167",
+     "deliveries": [
+      "delivery_622"
+     ],
+     "spend_usd": 211.32,
+     "qualifying_outcomes": 24,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 8.8,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "invalid_campaign_code_rate",
+      "value": 8.33,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": true,
+   "_change_text": "The caption adds “Visit the Panchvati parlour in Nashik for this campaign.” before the original first sentence.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_71",
+     "deliveries": [
+      "delivery_621"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 352.23,
+      "qualifying_outcomes": 48,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 7.34,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "invalid_campaign_code_rate",
+       "value": 9.17,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       30,
+       327
+      ],
+      "_deliveries": [
+       "delivery_621"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1298"
+      ],
+      "_secondary_reports": [
+       "secondary-report_714"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_167",
+     "deliveries": [
+      "delivery_622"
+     ],
+     "excluded_deliveries": [
+      "delivery_623"
+     ],
+     "metrics": {
+      "spend_usd": 211.32,
+      "qualifying_outcomes": 24,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 8.8,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "invalid_campaign_code_rate",
+       "value": 8.33,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       15,
+       180
+      ],
+      "_deliveries": [
+       "delivery_622"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1300"
+      ],
+      "_secondary_reports": [
+       "secondary-report_715"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  },
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_71 video opening",
+    "ad_71 with the edited video opening"
+   ],
+   "varied": [
+    "video opening"
+   ],
+   "held_fixed": [
+    "Nashik audience",
+    "placement",
+    "copy",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and invalid campaign code rate stays at or below 10% once both arms settle; otherwise keep the current video opening.",
+   "_base": [
+    "ad_71",
+    "scope_191"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_71",
+     "element": "caption",
+     "proposed_change": "Keep the original copy without the new opening line to maintain superior primary metric efficiency.",
+     "reference": "In Panchvati, Nashik? Visit the Amul Scooping Parlour and pick a flavour at the counter.",
+     "reason": "Arm_01 using ad_71 achieved a lower cost per outcome ($7.34) than arm_02 ($8.80) while meeting the secondary limit.",
+     "source_id": "ad_71"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_71 video opening",
+     "ad_71 with the edited video opening"
+    ],
+    "varied": [
+     "video opening"
+    ],
+    "held_fixed": [
+     "Nashik audience",
+     "placement",
+     "copy",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and invalid campaign code rate stays at or below 10% once both arms settle; otherwise keep the current video opening."
+   },
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_52",
+     "varied": [
+      "The caption adds “Visit the Panchvati parlour in Nashik for this campaign.” before the original first sentence"
+     ],
+     "what_changed": "The caption adds “Visit the Panchvati parlour in Nashik for this campaign.” before the original first sentence."
+    }
+   ],
+   "rationale": "The plan allocates the $150 budget entirely to ad_71 because it achieved a lower cost per qualifying outcome of $7.34 compared to ad_167's $8.80. Both ad variants successfully met the secondary metric limit of an invalid campaign code rate at or below 10%, with ad_71 at 9.17% and ad_167 at 8.33%. Ad_167 was skipped for funding under the scope cap and rank order since ad_71 leads on the primary metric. The comparison isolates the single change in the caption, attributing the performance difference directly to it. Evidence of lower cost per outcome under arm_01 drives this allocation, and new empirical data showing a reversal in primary performance while maintaining the secondary limit would be required to change the plan.",
+   "evidence": [
+    {
+     "source_id": "ad_71",
+     "detail": "Cost per outcome is $7.34 with 48 outcomes on $352.23 spend and 9.17% invalid campaign code rate."
+    },
+    {
+     "source_id": "ad_167",
+     "detail": "Cost per outcome is $8.80 with 24 outcomes on $211.32 spend and 8.33% invalid campaign code rate."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_71",
+   "scope": {
+    "scope_id": "scope_191"
+   },
+   "allocation_usd": 150
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

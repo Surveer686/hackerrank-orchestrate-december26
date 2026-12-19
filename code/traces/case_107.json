@@ -1,0 +1,656 @@
+{
+ "case_id": "case_107",
+ "as_of": "2026-03-27",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_09"
+   },
+   "returned": [
+    "campaign_09"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_107"
+   },
+   "returned": [
+    "scope_160",
+    "scope_161"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_09"
+   },
+   "returned": [
+    "ad_156",
+    "ad_194",
+    "ad_195",
+    "ad_41",
+    "ad_42",
+    "ad_43",
+    "ad_45",
+    "ad_44"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_160",
+     "scope_161"
+    ]
+   },
+   "returned": [
+    "delivery_573",
+    "delivery_574",
+    "delivery_575",
+    "delivery_576"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": [
+     "ad_44"
+    ]
+   },
+   "returned": [
+    "delivery_2064",
+    "delivery_2143",
+    "delivery_728",
+    "delivery_729"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_573",
+    "as_of": "2026-03-27"
+   },
+   "returned": [
+    "outcome-report_1201",
+    "outcome-report_1202"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_573",
+    "metric": "eligible_fold8_return_rate",
+    "as_of": "2026-03-27"
+   },
+   "returned": [
+    "secondary-report_664"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_573",
+    "as_of": "2026-03-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_574",
+    "as_of": "2026-03-27"
+   },
+   "returned": [
+    "outcome-report_1203",
+    "outcome-report_1204"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_574",
+    "metric": "eligible_fold8_return_rate",
+    "as_of": "2026-03-27"
+   },
+   "returned": [
+    "secondary-report_665"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_574",
+    "as_of": "2026-03-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_575",
+    "as_of": "2026-03-27"
+   },
+   "returned": [
+    "outcome-report_1205",
+    "outcome-report_1206"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_575",
+    "metric": "eligible_fold8_return_rate",
+    "as_of": "2026-03-27"
+   },
+   "returned": [
+    "secondary-report_666"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_575",
+    "as_of": "2026-03-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_576",
+    "as_of": "2026-03-27"
+   },
+   "returned": [
+    "outcome-report_1207",
+    "outcome-report_1208"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_576",
+    "metric": "eligible_fold8_return_rate",
+    "as_of": "2026-03-27"
+   },
+   "returned": [
+    "secondary-report_667"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_576",
+    "as_of": "2026-03-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2064",
+    "as_of": "2026-03-27"
+   },
+   "returned": [
+    "outcome-report_4338",
+    "outcome-report_4337"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2064",
+    "metric": "eligible_fold8_return_rate",
+    "as_of": "2026-03-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2064",
+    "as_of": "2026-03-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2143",
+    "as_of": "2026-03-27"
+   },
+   "returned": [
+    "outcome-report_4501",
+    "outcome-report_4500"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2143",
+    "metric": "eligible_fold8_return_rate",
+    "as_of": "2026-03-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2143",
+    "as_of": "2026-03-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_728",
+    "as_of": "2026-03-27"
+   },
+   "returned": [
+    "outcome-report_1058",
+    "outcome-report_1057"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_728",
+    "metric": "eligible_fold8_return_rate",
+    "as_of": "2026-03-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_728",
+    "as_of": "2026-03-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_729",
+    "as_of": "2026-03-27"
+   },
+   "returned": [
+    "outcome-report_1060",
+    "outcome-report_1059"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_729",
+    "metric": "eligible_fold8_return_rate",
+    "as_of": "2026-03-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_729",
+    "as_of": "2026-03-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_160",
+    "as_of": "2026-03-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_161",
+    "as_of": "2026-03-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_573",
+     "delivery_574",
+     "delivery_575",
+     "delivery_576",
+     "delivery_2064",
+     "delivery_2143",
+     "delivery_728",
+     "delivery_729"
+    ],
+    "as_of": "2026-03-27"
+   },
+   "returned": [
+    "ab-test_107"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_156",
+   "scope": {
+    "scope_id": "scope_160"
+   },
+   "spend_usd": 582.48,
+   "qualifying_outcomes": 168,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.47,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_fold8_return_rate",
+    "value": 8.55,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    80,
+    936
+   ],
+   "_deliveries": [
+    "delivery_574",
+    "delivery_575"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1204",
+    "outcome-report_1206"
+   ],
+   "_secondary_reports": [
+    "secondary-report_665",
+    "secondary-report_666"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_41",
+   "scope": {
+    "scope_id": "scope_160"
+   },
+   "spend_usd": 582.48,
+   "qualifying_outcomes": 80,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 7.28,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_fold8_return_rate",
+    "value": 8.7,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    48,
+    552
+   ],
+   "_deliveries": [
+    "delivery_573"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1202"
+   ],
+   "_secondary_reports": [
+    "secondary-report_664"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_156",
+   "scope_id": "scope_160",
+   "funded": 160,
+   "reason": "funded in rank order; scope cap 160",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_41",
+   "scope_id": "scope_160",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_107",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "The caption adds “See what happens to your group chats when you switch to the Fold8.” before the original first sentence"
+   ],
+   "held_fixed": [
+    "offer",
+    "CTA",
+    "same media",
+    "original body copy",
+    "same market",
+    "channel",
+    "delivery dates",
+    "mutually exclusive assignment roster",
+    "matched audit window"
+   ],
+   "finding": "arm_01 (ad_41): $7.28 per outcome (80 outcomes on $582.48); eligible_fold8_return_rate 8.7% (48/552), meets the <= 10% limit. arm_02 (ad_156 pooled over delivery_574, delivery_575): $3.47 per outcome (168 outcomes on $582.48); eligible_fold8_return_rate 8.55% (80/936), meets the <= 10% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. The comparison isolates this one change, so it can take the credit.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_41",
+     "deliveries": [
+      "delivery_573"
+     ],
+     "spend_usd": 582.48,
+     "qualifying_outcomes": 80,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 7.28,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "eligible_fold8_return_rate",
+      "value": 8.7,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_156",
+     "deliveries": [
+      "delivery_574",
+      "delivery_575"
+     ],
+     "spend_usd": 582.48,
+     "qualifying_outcomes": 168,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 3.47,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "eligible_fold8_return_rate",
+      "value": 8.55,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": true,
+   "_change_text": "The caption adds “See what happens to your group chats when you switch to the Fold8.” before the original first sentence.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_41",
+     "deliveries": [
+      "delivery_573"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 582.48,
+      "qualifying_outcomes": 80,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 7.28,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "eligible_fold8_return_rate",
+       "value": 8.7,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       48,
+       552
+      ],
+      "_deliveries": [
+       "delivery_573"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1202"
+      ],
+      "_secondary_reports": [
+       "secondary-report_664"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_156",
+     "deliveries": [
+      "delivery_574",
+      "delivery_575"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 582.48,
+      "qualifying_outcomes": 168,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 3.47,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "eligible_fold8_return_rate",
+       "value": 8.55,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       80,
+       936
+      ],
+      "_deliveries": [
+       "delivery_574",
+       "delivery_575"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1204",
+       "outcome-report_1206"
+      ],
+      "_secondary_reports": [
+       "secondary-report_665",
+       "secondary-report_666"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_156",
+     "element": "caption",
+     "proposed_change": "Keep the leading caption line “See what happens to your group chats when you switch to the Fold8.” as it successfully drove the superior cost per outcome of $3.47 compared to ad_41's $7.28.",
+     "reference": "See what happens to your group chats when you switch to the Fold8.",
+     "reason": "Arm 2 (ad_156) leads on the primary metric (cost per outcome of $3.47 vs $7.28) while meeting the secondary return rate limit of <= 10% (8.55%).",
+     "source_id": "ad_156"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_107",
+     "varied": [
+      "The caption adds “See what happens to your group chats when you switch to the Fold8.” before the original first sentence"
+     ],
+     "what_changed": "Arm 01 (ad_41) uses the original body copy without the lead-in caption sentence, whereas Arm 02 (ad_156) includes the caption sentence “See what happens to your group chats when you switch to the Fold8.” preceding the original first sentence. All other elements including offer, CTA, media, market, channel, and delivery dates were held fixed."
+    }
+   ],
+   "rationale": "The plan allocates the $160 budget entirely to ad_156 within scope_160, as it achieved a superior cost per outcome of $3.47 compared to ad_41's $7.28. Both variants successfully met the secondary return rate limit of 10% or less (ad_156 at 8.55% and ad_41 at 8.7%). Unfunded options like ad_41 were skipped because ad_156 secured the better primary metric performance under the scope cap and rank order. Evidence showing a return rate below the 10% ceiling and lower cost per outcome for ad_156 justifies carrying forward its winning caption copy variant into the California booking phase.",
+   "evidence": [
+    {
+     "source_id": "ad_156",
+     "detail": "ad_156 achieved $3.47 per outcome with an 8.55% return rate on a spend of $582.48."
+    },
+    {
+     "source_id": "ad_41",
+     "detail": "ad_41 achieved $7.28 per outcome with an 8.7% return rate on a spend of $582.48."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_156",
+   "scope": {
+    "scope_id": "scope_160"
+   },
+   "allocation_usd": 160
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

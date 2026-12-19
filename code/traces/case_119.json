@@ -1,0 +1,365 @@
+{
+ "case_id": "case_119",
+ "as_of": "2026-01-13",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_12"
+   },
+   "returned": [
+    "campaign_12"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_119"
+   },
+   "returned": [
+    "scope_377",
+    "scope_378"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_12"
+   },
+   "returned": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_377",
+     "scope_378"
+    ]
+   },
+   "returned": [
+    "delivery_887",
+    "delivery_888",
+    "delivery_889"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_887",
+    "as_of": "2026-01-13"
+   },
+   "returned": [
+    "outcome-report_1799",
+    "outcome-report_1795"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_887",
+    "metric": "qualified_demo_no_show_rate",
+    "as_of": "2026-01-13"
+   },
+   "returned": [
+    "secondary-report_956"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_887",
+    "as_of": "2026-01-13"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_888",
+    "as_of": "2026-01-13"
+   },
+   "returned": [
+    "outcome-report_1797",
+    "outcome-report_1796"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_888",
+    "metric": "qualified_demo_no_show_rate",
+    "as_of": "2026-01-13"
+   },
+   "returned": [
+    "secondary-report_957"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_888",
+    "as_of": "2026-01-13"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_889",
+    "as_of": "2026-01-13"
+   },
+   "returned": [
+    "outcome-report_1801",
+    "outcome-report_1800"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_889",
+    "metric": "qualified_demo_no_show_rate",
+    "as_of": "2026-01-13"
+   },
+   "returned": [
+    "secondary-report_958"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_889",
+    "as_of": "2026-01-13"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_377",
+    "as_of": "2026-01-13"
+   },
+   "returned": [
+    "ad-limit_82"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_378",
+    "as_of": "2026-01-13"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_887",
+     "delivery_888",
+     "delivery_889"
+    ],
+    "as_of": "2026-01-13"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_54",
+   "scope": {
+    "scope_id": "scope_377"
+   },
+   "spend_usd": 268.44,
+   "qualifying_outcomes": 0,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": null,
+    "unit": "USD",
+    "status": "unavailable"
+   },
+   "secondary": {
+    "name": "qualified_demo_no_show_rate",
+    "value": 17.65,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 20,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    27,
+    153
+   ],
+   "_deliveries": [
+    "delivery_887"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1799"
+   ],
+   "_secondary_reports": [
+    "secondary-report_956"
+   ],
+   "_settles_on": [],
+   "_primary_reason": "zero confirmed outcomes (cost per outcome undefined)",
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_55",
+   "scope": {
+    "scope_id": "scope_377"
+   },
+   "spend_usd": 318.78,
+   "qualifying_outcomes": 30,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 10.63,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "qualified_demo_no_show_rate",
+    "value": 18.06,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 20,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    39,
+    216
+   ],
+   "_deliveries": [
+    "delivery_888"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1797"
+   ],
+   "_secondary_reports": [
+    "secondary-report_957"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_54",
+   "scope_id": "scope_377",
+   "funded": 0,
+   "reason": "primary unavailable (zero confirmed outcomes (cost per outcome undefined))"
+  },
+  {
+   "ad_variant_id": "ad_55",
+   "scope_id": "scope_377",
+   "funded": 65,
+   "reason": "funded in rank order; no scope cap, ad limit ad-limit_82 65",
+   "limit_id": "ad-limit_82"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_55 creative element",
+    "ad_55 with the edited creative element"
+   ],
+   "varied": [
+    "creative element"
+   ],
+   "held_fixed": [
+    "Northeast audience",
+    "placement",
+    "copy",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and qualified demo no show rate stays at or below 20% once both arms settle; otherwise keep the current creative element.",
+   "_base": [
+    "ad_55",
+    "scope_377"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_54",
+     "element": "headline",
+     "proposed_change": "Revise headline to focus on provider-specific token visibility.",
+     "reference": "AI costs. Clearer ownership.",
+     "reason": "Current cohort has a settled count of zero qualifying outcomes, triggering a follow-up creative test.",
+     "source_id": "ad_54"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_55 creative element",
+     "ad_55 with the edited creative element"
+    ],
+    "varied": [
+     "creative element"
+    ],
+    "held_fixed": [
+     "Northeast audience",
+     "placement",
+     "copy",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and qualified demo no show rate stays at or below 20 percent once both arms settle; otherwise keep the current creative element."
+   },
+   "comparison_notes": [],
+   "rationale": "The plan allocates 65 USD to ad_55, which achieved a cost per outcome of 10.63 USD and a secondary qualified demo no show rate of 18.06 percent, meeting the 20 percent limit. Ad_54 is funded 0 USD because it has zero confirmed outcomes and an unavailable primary metric with a spend of 268.44 USD. Because ad_54 has a settled count of zero, a follow-up creative test is recommended. Unfunded options were skipped to respect the 130 USD budget limit and unallocated budget of 65 USD. Evidence showing 30 qualifying outcomes for ad_55 and 0 for ad_54 dictates this focus.",
+   "evidence": [
+    {
+     "source_id": "ad_54",
+     "detail": "ad_54 recorded 268.44 USD spend with 0 qualifying outcomes and a 17.65 percent secondary no-show rate."
+    },
+    {
+     "source_id": "ad_55",
+     "detail": "ad_55 recorded 318.78 USD spend with 30 qualifying outcomes and a cost per outcome of 10.63 USD."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_55",
+   "scope": {
+    "scope_id": "scope_377"
+   },
+   "allocation_usd": 65
+  }
+ ],
+ "unallocated_budget_usd": 65
+}

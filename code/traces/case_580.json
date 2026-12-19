@@ -1,0 +1,320 @@
+{
+ "case_id": "case_580",
+ "as_of": "2026-07-05",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_18"
+   },
+   "returned": [
+    "campaign_18"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_580"
+   },
+   "returned": [
+    "scope_634",
+    "scope_635"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_18"
+   },
+   "returned": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_634",
+     "scope_635"
+    ]
+   },
+   "returned": [
+    "delivery_1281",
+    "delivery_1282",
+    "delivery_1283"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1281",
+    "as_of": "2026-07-05"
+   },
+   "returned": [
+    "outcome-report_2692",
+    "outcome-report_2693"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1281",
+    "metric": "substitution_rate",
+    "as_of": "2026-07-05"
+   },
+   "returned": [
+    "secondary-report_1350"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1281",
+    "as_of": "2026-07-05"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1282",
+    "as_of": "2026-07-05"
+   },
+   "returned": [
+    "outcome-report_2694",
+    "outcome-report_2695"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1282",
+    "metric": "substitution_rate",
+    "as_of": "2026-07-05"
+   },
+   "returned": [
+    "secondary-report_1351"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1282",
+    "as_of": "2026-07-05"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1283",
+    "as_of": "2026-07-05"
+   },
+   "returned": [
+    "outcome-report_2696",
+    "outcome-report_2697"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1283",
+    "metric": "substitution_rate",
+    "as_of": "2026-07-05"
+   },
+   "returned": [
+    "secondary-report_1352"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1283",
+    "as_of": "2026-07-05"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_634",
+    "as_of": "2026-07-05"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_635",
+    "as_of": "2026-07-05"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1281",
+     "delivery_1282",
+     "delivery_1283"
+    ],
+    "as_of": "2026-07-05"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_81",
+   "scope": {
+    "scope_id": "scope_634"
+   },
+   "spend_usd": 1198.68,
+   "qualifying_outcomes": 204,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.88,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "substitution_rate",
+    "value": 11,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": false
+   },
+   "_secondary_counts": [
+    121,
+    1100
+   ],
+   "_deliveries": [
+    "delivery_1281"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2693"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1350"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_82",
+   "scope": {
+    "scope_id": "scope_634"
+   },
+   "spend_usd": 1198.68,
+   "qualifying_outcomes": 144,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 8.32,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "substitution_rate",
+    "value": 8,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    96,
+    1200
+   ],
+   "_deliveries": [
+    "delivery_1282"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2695"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1351"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_81",
+   "scope_id": "scope_634",
+   "funded": 0,
+   "reason": "secondary 11% misses the <= 10% limit"
+  },
+  {
+   "ad_variant_id": "ad_82",
+   "scope_id": "scope_634",
+   "funded": 160,
+   "reason": "funded in rank order; scope cap 160",
+   "limit_id": null
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_82",
+     "element": "copy",
+     "proposed_change": "Keep the headline and CTA as they are while focusing the creative on the successful elements of ad_82.",
+     "reference": "Restock the pantry with your first Amazon Grocery order. See which grocery staples are available for delivery where you live.",
+     "reason": "Ad_82 meets the secondary limit of substitution rate at 8 percent, earning the $160 budget allocation.",
+     "source_id": "ad_82"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates the $160 budget entirely to ad_82 because it satisfies the secondary limit by achieving a substitution rate of 8 percent, which is below the 10 percent limit. Ad_81 was skipped because its substitution rate of 11 percent misses the required limit of <= 10 percent, despite having a lower cost per outcome. The chosen plan directly serves the objective of cost per fulfilled first grocery order while respecting the quality constraint of the secondary metric. Evidence showing adherence to the substitution rate limit would change the plan, but current confirmed metrics dictate funding ad_82.",
+   "evidence": [
+    {
+     "source_id": "ad_82",
+     "detail": "Ad_82 has a substitution rate of 8 percent, meeting the limit of <= 10 percent."
+    },
+    {
+     "source_id": "ad_81",
+     "detail": "Ad_81 has a substitution rate of 11 percent, missing the limit of <= 10 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_82",
+   "scope": {
+    "scope_id": "scope_634"
+   },
+   "allocation_usd": 160
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

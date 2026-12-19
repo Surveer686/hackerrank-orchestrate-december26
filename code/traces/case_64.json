@@ -1,0 +1,314 @@
+{
+ "case_id": "case_64",
+ "as_of": "2026-08-27",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_28"
+   },
+   "returned": [
+    "campaign_28"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_64"
+   },
+   "returned": [
+    "scope_1089",
+    "scope_1090"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_28"
+   },
+   "returned": [
+    "ad_131",
+    "ad_132",
+    "ad_133",
+    "ad_134",
+    "ad_184"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1089",
+     "scope_1090"
+    ]
+   },
+   "returned": [
+    "delivery_1971",
+    "delivery_1972",
+    "delivery_1973"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1971",
+    "as_of": "2026-08-27"
+   },
+   "returned": [
+    "outcome-report_4141",
+    "outcome-report_4142"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1971",
+    "metric": "first_sandbox_publish_failure_rate",
+    "as_of": "2026-08-27"
+   },
+   "returned": [
+    "secondary-report_2038"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1971",
+    "as_of": "2026-08-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1972",
+    "as_of": "2026-08-27"
+   },
+   "returned": [
+    "outcome-report_4143",
+    "outcome-report_4144"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1972",
+    "metric": "first_sandbox_publish_failure_rate",
+    "as_of": "2026-08-27"
+   },
+   "returned": [
+    "secondary-report_2039"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1972",
+    "as_of": "2026-08-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1973",
+    "as_of": "2026-08-27"
+   },
+   "returned": [
+    "outcome-report_4145",
+    "outcome-report_4146"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1973",
+    "metric": "first_sandbox_publish_failure_rate",
+    "as_of": "2026-08-27"
+   },
+   "returned": [
+    "secondary-report_2040"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1973",
+    "as_of": "2026-08-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1089",
+    "as_of": "2026-08-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1090",
+    "as_of": "2026-08-27"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1971",
+     "delivery_1972",
+     "delivery_1973"
+    ],
+    "as_of": "2026-08-27"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_131",
+   "scope": {
+    "scope_id": "scope_1089"
+   },
+   "spend_usd": 294.12,
+   "qualifying_outcomes": 36,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 8.17,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_sandbox_publish_failure_rate",
+    "value": 7.84,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    16,
+    204
+   ],
+   "_deliveries": [
+    "delivery_1971"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4142"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2038"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_132",
+   "scope": {
+    "scope_id": "scope_1089"
+   },
+   "spend_usd": 294.12,
+   "qualifying_outcomes": 36,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 8.17,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_sandbox_publish_failure_rate",
+    "value": 6.35,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    16,
+    252
+   ],
+   "_deliveries": [
+    "delivery_1972"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4144"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2039"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_132",
+   "scope_id": "scope_1089",
+   "funded": 120,
+   "reason": "funded in rank order; scope cap 120",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_131",
+   "scope_id": "scope_1089",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_132",
+     "element": "visual and copy",
+     "proposed_change": "Keep visible the woman looking skeptically at the smoking flask on the wooden tray and the overlay text Cut the bull$pend., maintaining the views-without-conversions creative and copy.",
+     "reference": "Cut the bull$pend.",
+     "reason": "Placement approval requires the shipped creative to use views-without-conversions creative and copy.",
+     "source_id": "ad_132"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan funds ad_132 with 120 USD under scope_1089 to target the cost_per_outcome objective. Ad_132 achieved a cost per outcome of 8.17 USD and a first_sandbox_publish_failure_rate of 6.35 percent, successfully meeting the limit of 10 percent. Ad_131 was skipped because the scope cap was already used by ad_132. Placement approval requires the shipped creative to use views-without-conversions creative and copy.",
+   "evidence": [
+    {
+     "source_id": "ad_132",
+     "detail": "Ad_132 is funded with 120 USD under scope_1089 with a cost per outcome of 8.17 USD and a failure rate of 6.35 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_132",
+   "scope": {
+    "scope_id": "scope_1089"
+   },
+   "allocation_usd": 120
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

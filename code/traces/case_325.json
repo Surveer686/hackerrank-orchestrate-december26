@@ -1,0 +1,355 @@
+{
+ "case_id": "case_325",
+ "as_of": "2026-08-23",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned": [
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_325"
+   },
+   "returned": [
+    "scope_1237",
+    "scope_1238",
+    "scope_1239"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1237",
+     "scope_1238",
+     "scope_1239"
+    ]
+   },
+   "returned": [
+    "delivery_2177",
+    "delivery_2178",
+    "delivery_2179",
+    "delivery_2180"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2177",
+    "as_of": "2026-08-23"
+   },
+   "returned": [
+    "outcome-report_4572",
+    "outcome-report_4578",
+    "outcome-report_4573"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2177",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-08-23"
+   },
+   "returned": [
+    "secondary-report_2215"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2177",
+    "as_of": "2026-08-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2178",
+    "as_of": "2026-08-23"
+   },
+   "returned": [
+    "outcome-report_4574",
+    "outcome-report_4575"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2178",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-08-23"
+   },
+   "returned": [
+    "secondary-report_2216"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2178",
+    "as_of": "2026-08-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2179",
+    "as_of": "2026-08-23"
+   },
+   "returned": [
+    "outcome-report_4576",
+    "outcome-report_4577"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2179",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-08-23"
+   },
+   "returned": [
+    "secondary-report_2217"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2179",
+    "as_of": "2026-08-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2180",
+    "as_of": "2026-08-23"
+   },
+   "returned": [
+    "outcome-report_4579"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2180",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-08-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2180",
+    "as_of": "2026-08-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1237",
+    "as_of": "2026-08-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1238",
+    "as_of": "2026-08-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1239",
+    "as_of": "2026-08-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2177",
+     "delivery_2178",
+     "delivery_2179",
+     "delivery_2180"
+    ],
+    "as_of": "2026-08-23"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_46",
+   "scope": {
+    "scope_id": "scope_1238"
+   },
+   "spend_usd": 291.36,
+   "qualifying_outcomes": 60,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.86,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "value": 4.08,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    4,
+    98
+   ],
+   "_deliveries": [
+    "delivery_2177"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4573"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2215"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_47",
+   "scope": {
+    "scope_id": "scope_1238"
+   },
+   "spend_usd": 291.36,
+   "qualifying_outcomes": 48,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 6.07,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "value": 6.12,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    9,
+    147
+   ],
+   "_deliveries": [
+    "delivery_2178"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4575"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2216"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_46",
+   "scope_id": "scope_1238",
+   "funded": 120,
+   "reason": "funded in rank order; scope cap 120",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_47",
+   "scope_id": "scope_1238",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_46",
+     "element": "visual",
+     "proposed_change": "Keep the woman in the server room interacting with the server rack featuring NVIDIA branding as it successfully drives confirmed downloads.",
+     "reference": "A woman with long reddish-brown braided hair and a black top",
+     "reason": "It aligns with the successful delivery of unique confirmed AI factory guide downloads within the secondary limit.",
+     "source_id": "ad_46"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates 120 USD to ad_46 to optimize cost per outcome for unique confirmed AI factory guide downloads while keeping the failed guide delivery rate below 8 percent. Ad_47 was skipped because the scope cap of 120 USD was already used by ad_46. Unfunded options were not pursued due to budget constraints and rank order allocation. Evidence showing a shift in outcome costs or a higher failure rate would change this plan.",
+   "evidence": [
+    {
+     "source_id": "ad_46",
+     "detail": "Spend is 291.36 USD with 60 qualifying outcomes, a primary cost per outcome of 4.86 USD, and a secondary failed guide delivery rate of 4.08 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_46",
+   "scope": {
+    "scope_id": "scope_1238"
+   },
+   "allocation_usd": 120
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

@@ -1,0 +1,541 @@
+{
+ "case_id": "case_639",
+ "as_of": "2026-05-22",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_16"
+   },
+   "returned": [
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_639"
+   },
+   "returned": [
+    "scope_1455",
+    "scope_1456",
+    "scope_1457"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_16"
+   },
+   "returned": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1455",
+     "scope_1456",
+     "scope_1457"
+    ]
+   },
+   "returned": [
+    "delivery_2472",
+    "delivery_2473",
+    "delivery_2474",
+    "delivery_2475"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2472",
+    "as_of": "2026-05-22"
+   },
+   "returned": [
+    "outcome-report_5179",
+    "outcome-report_5180"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2472",
+    "metric": "invalid_campaign_code_rate",
+    "as_of": "2026-05-22"
+   },
+   "returned": [
+    "secondary-report_2483"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2472",
+    "as_of": "2026-05-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2473",
+    "as_of": "2026-05-22"
+   },
+   "returned": [
+    "outcome-report_5181",
+    "outcome-report_5182"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2473",
+    "metric": "invalid_campaign_code_rate",
+    "as_of": "2026-05-22"
+   },
+   "returned": [
+    "secondary-report_2484"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2473",
+    "as_of": "2026-05-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2474",
+    "as_of": "2026-05-22"
+   },
+   "returned": [
+    "outcome-report_5183",
+    "outcome-report_5184"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2474",
+    "metric": "invalid_campaign_code_rate",
+    "as_of": "2026-05-22"
+   },
+   "returned": [
+    "secondary-report_2485"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2474",
+    "as_of": "2026-05-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2475",
+    "as_of": "2026-05-22"
+   },
+   "returned": [
+    "outcome-report_5185",
+    "outcome-report_5186"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2475",
+    "metric": "invalid_campaign_code_rate",
+    "as_of": "2026-05-22"
+   },
+   "returned": [
+    "secondary-report_2486"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2475",
+    "as_of": "2026-05-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1455",
+    "as_of": "2026-05-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1456",
+    "as_of": "2026-05-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1457",
+    "as_of": "2026-05-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2472",
+     "delivery_2473",
+     "delivery_2474",
+     "delivery_2475"
+    ],
+    "as_of": "2026-05-22"
+   },
+   "returned": [
+    "ab-test_639"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_188",
+   "scope": {
+    "scope_id": "scope_1455"
+   },
+   "spend_usd": 115.62,
+   "qualifying_outcomes": 27,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.28,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_campaign_code_rate",
+    "value": 8.41,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    9,
+    107
+   ],
+   "_deliveries": [
+    "delivery_2473",
+    "delivery_2475"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5182",
+    "outcome-report_5186"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2484",
+    "secondary-report_2486"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_71",
+   "scope": {
+    "scope_id": "scope_1455"
+   },
+   "spend_usd": 115.62,
+   "qualifying_outcomes": 16,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 7.23,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_campaign_code_rate",
+    "value": 9.17,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    10,
+    109
+   ],
+   "_deliveries": [
+    "delivery_2472"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5180"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2483"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_188",
+   "scope_id": "scope_1455",
+   "funded": 150,
+   "reason": "funded in rank order; scope cap 150",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_71",
+   "scope_id": "scope_1455",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_639",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "Primary ad copy language from English to Marathi"
+   ],
+   "held_fixed": [
+    "audience eligibility",
+    "platform",
+    "placement",
+    "delivery dates",
+    "media asset",
+    "offer",
+    "destination",
+    "CTA label",
+    "total arm spend"
+   ],
+   "finding": "arm_01 (ad_71): $7.23 per outcome (16 outcomes on $115.62); invalid_campaign_code_rate 9.17% (10/109), meets the <= 10% limit. arm_02 (ad_188 pooled over delivery_2473, delivery_2475): $4.28 per outcome (27 outcomes on $115.62); invalid_campaign_code_rate 8.41% (9/107), meets the <= 10% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. Copy language changed; the audience language setting in the tested scope is mr-IN. The comparison isolates this one change, so it can take the credit.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_71",
+     "deliveries": [
+      "delivery_2472"
+     ],
+     "spend_usd": 115.62,
+     "qualifying_outcomes": 16,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 7.23,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "invalid_campaign_code_rate",
+      "value": 9.17,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_188",
+     "deliveries": [
+      "delivery_2473",
+      "delivery_2475"
+     ],
+     "spend_usd": 115.62,
+     "qualifying_outcomes": 27,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 4.28,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "invalid_campaign_code_rate",
+      "value": 8.41,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": true,
+   "_change_text": "Primary ad copy language from English to Marathi.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_71",
+     "deliveries": [
+      "delivery_2472"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 115.62,
+      "qualifying_outcomes": 16,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 7.23,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "invalid_campaign_code_rate",
+       "value": 9.17,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       10,
+       109
+      ],
+      "_deliveries": [
+       "delivery_2472"
+      ],
+      "_outcome_reports": [
+       "outcome-report_5180"
+      ],
+      "_secondary_reports": [
+       "secondary-report_2483"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_188",
+     "deliveries": [
+      "delivery_2473",
+      "delivery_2475"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 115.62,
+      "qualifying_outcomes": 27,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 4.28,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "invalid_campaign_code_rate",
+       "value": 8.41,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       9,
+       107
+      ],
+      "_deliveries": [
+       "delivery_2473",
+       "delivery_2475"
+      ],
+      "_outcome_reports": [
+       "outcome-report_5182",
+       "outcome-report_5186"
+      ],
+      "_secondary_reports": [
+       "secondary-report_2484",
+       "secondary-report_2486"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_188",
+     "element": "Primary ad copy",
+     "proposed_change": "Keep the Marathi primary ad copy as configured.",
+     "reference": null,
+     "reason": "Arm_02 (ad_188) achieved a lower cost per outcome of $4.28 compared to $7.23 for English copy, while maintaining an invalid campaign code rate of 8.41% which meets the <= 10% limit.",
+     "source_id": "ad_188"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_639",
+     "varied": [
+      "Primary ad copy language from English to Marathi"
+     ],
+     "what_changed": "Primary ad copy language from English to Marathi."
+    }
+   ],
+   "rationale": "The planning code allocates the $150 budget entirely to ad_188 based on settled evidence. Ad_188 achieved a cost per verified in-store purchase of $4.28 on $115.62 spend, outperforming ad_71 which cost $7.23 per outcome. Both ads successfully met the secondary limit of an invalid campaign code rate below 10%, with ad_188 recording 8.41%. Unfunded options like ad_71 were skipped because the scope cap was already used. New evidence showing a lower cost per outcome for English copy would change this plan.",
+   "evidence": [
+    {
+     "source_id": "ad_188",
+     "detail": "Achieved 27 qualifying outcomes at $4.28 per outcome and an invalid campaign code rate of 8.41%."
+    },
+    {
+     "source_id": "ad_71",
+     "detail": "Achieved 16 qualifying outcomes at $7.23 per outcome and an invalid campaign code rate of 9.17%."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_188",
+   "scope": {
+    "scope_id": "scope_1455"
+   },
+   "allocation_usd": 150
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

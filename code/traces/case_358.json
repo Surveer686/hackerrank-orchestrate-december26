@@ -1,0 +1,320 @@
+{
+ "case_id": "case_358",
+ "as_of": "2026-11-13",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned": [
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_358"
+   },
+   "returned": [
+    "scope_509",
+    "scope_510"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_509",
+     "scope_510"
+    ]
+   },
+   "returned": [
+    "delivery_1089",
+    "delivery_1090",
+    "delivery_1091"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1089",
+    "as_of": "2026-11-13"
+   },
+   "returned": [
+    "outcome-report_2262",
+    "outcome-report_2263"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1089",
+    "metric": "correct_practice_org_share_of_workflow_starts",
+    "as_of": "2026-11-13"
+   },
+   "returned": [
+    "secondary-report_2520"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1089",
+    "as_of": "2026-11-13"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1090",
+    "as_of": "2026-11-13"
+   },
+   "returned": [
+    "outcome-report_2264",
+    "outcome-report_2265"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1090",
+    "metric": "correct_practice_org_share_of_workflow_starts",
+    "as_of": "2026-11-13"
+   },
+   "returned": [
+    "secondary-report_2521"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1090",
+    "as_of": "2026-11-13"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1091",
+    "as_of": "2026-11-13"
+   },
+   "returned": [
+    "outcome-report_2267",
+    "outcome-report_2268"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1091",
+    "metric": "correct_practice_org_share_of_workflow_starts",
+    "as_of": "2026-11-13"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1091",
+    "as_of": "2026-11-13"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_509",
+    "as_of": "2026-11-13"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_510",
+    "as_of": "2026-11-13"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1089",
+     "delivery_1090",
+     "delivery_1091"
+    ],
+    "as_of": "2026-11-13"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_139",
+   "scope": {
+    "scope_id": "scope_509"
+   },
+   "spend_usd": 496,
+   "qualifying_outcomes": 120,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.13,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "correct_practice_org_share_of_workflow_starts",
+    "value": 78.16,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": ">=",
+    "limit": 82,
+    "meets_limit": false
+   },
+   "_secondary_counts": [
+    68,
+    87
+   ],
+   "_deliveries": [
+    "delivery_1089"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2263"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2520"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_140",
+   "scope": {
+    "scope_id": "scope_509"
+   },
+   "spend_usd": 496,
+   "qualifying_outcomes": 90,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.51,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "correct_practice_org_share_of_workflow_starts",
+    "value": 84.44,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": ">=",
+    "limit": 82,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    76,
+    90
+   ],
+   "_deliveries": [
+    "delivery_1090"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2265"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2521"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_139",
+   "scope_id": "scope_509",
+   "funded": 0,
+   "reason": "secondary 78.16% misses the >= 82% limit"
+  },
+  {
+   "ad_variant_id": "ad_140",
+   "scope_id": "scope_509",
+   "funded": 130,
+   "reason": "funded in rank order; scope cap 130",
+   "limit_id": null
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [
+   "fixed proposed_change time for the 15.0s video of ad_140: 'Extend the creative by featuring the closing text from 08:00 to 14:00 to emphasize scaling changes across multiple files.' -> 'Extend the creative by featuring the closing text from 00:08 to 00:14 to emphasize scaling changes across multiple files.'"
+  ],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_140",
+     "element": "on_screen_text",
+     "proposed_change": "Extend the creative by featuring the closing text from 08:00 to 14:00 to emphasize scaling changes across multiple files.",
+     "reference": "A single change, scaled across the stack.",
+     "reason": "ad_140 meets the quality floor with an audited rate of 84.44% which exceeds the 82% limit, while ad_139 misses the limit at 78.16%.",
+     "source_id": "ad_140"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates the full budget of 130 USD to ad_140 because it meets the required secondary limit of 82% correct practice organization share with an audited rate of 84.44%. Ad_139 was unfunded as its secondary share of 78.16% misses the limit of 82%. The plan achieves the objective of cost per outcome while respecting the quality floor. Evidence showing a secondary metric meeting the 82% threshold would change the plan.",
+   "evidence": [
+    {
+     "source_id": "ad_140",
+     "detail": "ad_140 achieved a secondary metric value of 84.44 percent, meeting the 82 percent limit."
+    },
+    {
+     "source_id": "ad_139",
+     "detail": "ad_139 achieved a secondary metric value of 78.16 percent, missing the 82 percent limit."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_140",
+   "scope": {
+    "scope_id": "scope_509"
+   },
+   "allocation_usd": 130
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

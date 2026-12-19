@@ -1,0 +1,424 @@
+{
+ "case_id": "case_113",
+ "as_of": "2026-04-07",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_13"
+   },
+   "returned": [
+    "campaign_13"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_113"
+   },
+   "returned": [
+    "scope_311",
+    "scope_312"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_13"
+   },
+   "returned": [
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_311",
+     "scope_312"
+    ]
+   },
+   "returned": [
+    "delivery_786",
+    "delivery_787",
+    "delivery_788"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_786",
+    "as_of": "2026-04-07"
+   },
+   "returned": [
+    "outcome-report_1572",
+    "outcome-report_1571"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_786",
+    "metric": "two_channel_publication_failure_rate",
+    "as_of": "2026-04-07"
+   },
+   "returned": [
+    "secondary-report_855"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_786",
+    "as_of": "2026-04-07"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_787",
+    "as_of": "2026-04-07"
+   },
+   "returned": [
+    "outcome-report_1574",
+    "outcome-report_1573"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_787",
+    "metric": "two_channel_publication_failure_rate",
+    "as_of": "2026-04-07"
+   },
+   "returned": [
+    "secondary-report_856"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_787",
+    "as_of": "2026-04-07"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_788",
+    "as_of": "2026-04-07"
+   },
+   "returned": [
+    "outcome-report_1576",
+    "outcome-report_1575"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_788",
+    "metric": "two_channel_publication_failure_rate",
+    "as_of": "2026-04-07"
+   },
+   "returned": [
+    "secondary-report_857"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_788",
+    "as_of": "2026-04-07"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_311",
+    "as_of": "2026-04-07"
+   },
+   "returned": [
+    "ad-limit_46"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_312",
+    "as_of": "2026-04-07"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_786",
+     "delivery_787",
+     "delivery_788"
+    ],
+    "as_of": "2026-04-07"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_58",
+   "scope": {
+    "scope_id": "scope_311"
+   },
+   "spend_usd": 109,
+   "qualifying_outcomes": 26,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.19,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "two_channel_publication_failure_rate",
+    "value": 9.43,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    5,
+    53
+   ],
+   "_deliveries": [
+    "delivery_786"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1571"
+   ],
+   "_secondary_reports": [
+    "secondary-report_855"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_61",
+   "scope": {
+    "scope_id": "scope_311"
+   },
+   "spend_usd": 109,
+   "qualifying_outcomes": 33,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.3,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "two_channel_publication_failure_rate",
+    "value": 14.75,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": false
+   },
+   "_secondary_counts": [
+    9,
+    61
+   ],
+   "_deliveries": [
+    "delivery_788"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1575"
+   ],
+   "_secondary_reports": [
+    "secondary-report_857"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_61",
+   "scope": {
+    "scope_id": "scope_312"
+   },
+   "spend_usd": 109,
+   "qualifying_outcomes": 20,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.45,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "two_channel_publication_failure_rate",
+    "value": 10,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    5,
+    50
+   ],
+   "_deliveries": [
+    "delivery_787"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1573"
+   ],
+   "_secondary_reports": [
+    "secondary-report_856"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_61",
+   "scope_id": "scope_311",
+   "funded": 0,
+   "reason": "secondary 14.75% misses the <= 12% limit"
+  },
+  {
+   "ad_variant_id": "ad_58",
+   "scope_id": "scope_311",
+   "funded": 45,
+   "reason": "funded in rank order; scope cap 101, ad limit ad-limit_46 45",
+   "limit_id": "ad-limit_46"
+  },
+  {
+   "ad_variant_id": "ad_61",
+   "scope_id": "scope_312",
+   "funded": 64,
+   "reason": "funded in rank order; scope cap 64",
+   "limit_id": null
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_61 creative element",
+    "ad_61 with the edited creative element"
+   ],
+   "varied": [
+    "creative element"
+   ],
+   "held_fixed": [
+    "US Pacific audience",
+    "placement",
+    "copy",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and two channel publication failure rate stays at or below 12% once both arms settle; otherwise keep the current creative element.",
+   "_base": [
+    "ad_61",
+    "scope_312"
+   ],
+   "estimated_cost_usd": 48,
+   "available_for_test_usd": 65,
+   "fits_budget": true,
+   "per_arm_minimum_usd": 24,
+   "affordable_per_arm_usd": 32.5
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_61",
+     "element": "ad_copy",
+     "proposed_change": "Change the prompt to emphasize a checklist step for verifying dual-channel distribution before final confirmation.",
+     "reference": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+     "reason": "Ad 61 achieves a lower cost per qualifying outcome but misses the secondary failure rate limit (14.75%); editing the text prompt aims to improve the failure rate while preserving efficiency.",
+     "source_id": "ad_61"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_61 creative element",
+     "ad_61 with the edited creative element"
+    ],
+    "varied": [
+     "creative element"
+    ],
+    "held_fixed": [
+     "US Pacific audience",
+     "placement",
+     "copy",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and two channel publication failure rate stays at or below 12% once both arms settle; otherwise keep the current creative element."
+   },
+   "comparison_notes": [],
+   "rationale": "The plan allocates the total budget of 174 USD across approved rollout placements in US Eastern and US Pacific up to their applicable caps, utilizing 109 USD and leaving 65 USD unallocated. A separate test slot of 48 USD is assessed using the available balance, meeting the minimum requirement of 24 USD per arm. Unfunded options like ad_61 in scope_311 were skipped because their secondary failure rate of 14.75% misses the 12% limit. The proposed text-only A/B test evaluates whether editing the creative element can bring the failure rate into compliance while maintaining low cost per outcome. The plan is supported by the available budget of 65 USD and decision deadline.",
+   "evidence": [
+    {
+     "source_id": "ad_61",
+     "detail": "Ad 61 has a secondary two-channel publication failure rate of 14.75% in scope_311, missing the <= 12% limit, and 10% in scope_312."
+    },
+    {
+     "source_id": "ad_58",
+     "detail": "Ad 58 meets the secondary limit with 9.43% failure rate and is funded for 45 USD."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_58",
+   "scope": {
+    "scope_id": "scope_311"
+   },
+   "allocation_usd": 45
+  },
+  {
+   "ad_variant_id": "ad_61",
+   "scope": {
+    "scope_id": "scope_312"
+   },
+   "allocation_usd": 64
+  }
+ ],
+ "unallocated_budget_usd": 65
+}

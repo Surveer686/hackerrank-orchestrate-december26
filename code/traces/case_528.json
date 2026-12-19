@@ -1,0 +1,490 @@
+{
+ "case_id": "case_528",
+ "as_of": "2026-10-17",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_21"
+   },
+   "returned": [
+    "campaign_21"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_528"
+   },
+   "returned": [
+    "scope_211",
+    "scope_212"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_21"
+   },
+   "returned": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_211",
+     "scope_212"
+    ]
+   },
+   "returned": [
+    "delivery_651",
+    "delivery_652",
+    "delivery_653"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_651",
+    "as_of": "2026-10-17"
+   },
+   "returned": [
+    "outcome-report_1357",
+    "outcome-report_1358"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_651",
+    "metric": "seven_day_uninstall_rate",
+    "as_of": "2026-10-17"
+   },
+   "returned": [
+    "secondary-report_745"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_651",
+    "as_of": "2026-10-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_652",
+    "as_of": "2026-10-17"
+   },
+   "returned": [
+    "outcome-report_1359",
+    "outcome-report_1360"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_652",
+    "metric": "seven_day_uninstall_rate",
+    "as_of": "2026-10-17"
+   },
+   "returned": [
+    "secondary-report_746"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_652",
+    "as_of": "2026-10-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_653",
+    "as_of": "2026-10-17"
+   },
+   "returned": [
+    "outcome-report_1361",
+    "outcome-report_1362"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_653",
+    "metric": "seven_day_uninstall_rate",
+    "as_of": "2026-10-17"
+   },
+   "returned": [
+    "secondary-report_747"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_653",
+    "as_of": "2026-10-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_211",
+    "as_of": "2026-10-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_212",
+    "as_of": "2026-10-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_651",
+     "delivery_652",
+     "delivery_653"
+    ],
+    "as_of": "2026-10-17"
+   },
+   "returned": [
+    "ab-test_528"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_174",
+   "scope": {
+    "scope_id": "scope_211"
+   },
+   "spend_usd": 486.92,
+   "qualifying_outcomes": 147,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.31,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "seven_day_uninstall_rate",
+    "value": 8.85,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    70,
+    791
+   ],
+   "_deliveries": [
+    "delivery_652"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1360"
+   ],
+   "_secondary_reports": [
+    "secondary-report_746"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_97",
+   "scope": {
+    "scope_id": "scope_211"
+   },
+   "spend_usd": 486.92,
+   "qualifying_outcomes": 84,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.8,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "seven_day_uninstall_rate",
+    "value": 9.47,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    63,
+    665
+   ],
+   "_deliveries": [
+    "delivery_651"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1358"
+   ],
+   "_secondary_reports": [
+    "secondary-report_745"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_174",
+   "scope_id": "scope_211",
+   "funded": 130,
+   "reason": "funded in rank order; scope cap 130",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_97",
+   "scope_id": "scope_211",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_528",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "added opening line “Check the PUMA app for products you can order during the drop.”"
+   ],
+   "held_fixed": [
+    "audience eligibility",
+    "platform",
+    "placement",
+    "delivery dates",
+    "media asset",
+    "offer",
+    "original body copy",
+    "CTA label",
+    "total arm spend"
+   ],
+   "finding": "arm_01 (ad_97): $5.8 per outcome (84 outcomes on $486.92); seven_day_uninstall_rate 9.47% (63/665), meets the <= 10% limit. arm_02 (ad_174): $3.31 per outcome (147 outcomes on $486.92); seven_day_uninstall_rate 8.85% (70/791), meets the <= 10% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. The comparison isolates this one change, so it can take the credit.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_97",
+     "deliveries": [
+      "delivery_651"
+     ],
+     "spend_usd": 486.92,
+     "qualifying_outcomes": 84,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 5.8,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "seven_day_uninstall_rate",
+      "value": 9.47,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_174",
+     "deliveries": [
+      "delivery_652"
+     ],
+     "spend_usd": 486.92,
+     "qualifying_outcomes": 147,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 3.31,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "seven_day_uninstall_rate",
+      "value": 8.85,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": true,
+   "_change_text": "Added an opening line to the existing ad copy.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_97",
+     "deliveries": [
+      "delivery_651"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 486.92,
+      "qualifying_outcomes": 84,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 5.8,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "seven_day_uninstall_rate",
+       "value": 9.47,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       63,
+       665
+      ],
+      "_deliveries": [
+       "delivery_651"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1358"
+      ],
+      "_secondary_reports": [
+       "secondary-report_745"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_174",
+     "deliveries": [
+      "delivery_652"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 486.92,
+      "qualifying_outcomes": 147,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 3.31,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "seven_day_uninstall_rate",
+       "value": 8.85,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       70,
+       791
+      ],
+      "_deliveries": [
+       "delivery_652"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1360"
+      ],
+      "_secondary_reports": [
+       "secondary-report_746"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_174",
+     "element": "ad_copy",
+     "proposed_change": "Keep the opening line added in ad_174: 'Check the PUMA app for products you can order during the drop.'",
+     "reference": "Check the PUMA app for products you can order during the drop.",
+     "reason": "Ad_174 successfully reduced cost per outcome to 3.31 USD compared to 5.8 USD for ad_97 while maintaining a secondary uninstall rate of 8.85% which meets the <= 10% limit.",
+     "source_id": "ad_174"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_528",
+     "varied": [
+      "added opening line “Check the PUMA app for products you can order during the drop.”"
+     ],
+     "what_changed": "Arm 02 (ad_174) included the added opening line in the ad copy while arm 01 (ad_97) did not."
+    }
+   ],
+   "rationale": "The plan allocates 130 USD of budget to ad_174 in scope_211, achieving the lowest cost per outcome of 3.31 USD while keeping the seven day uninstall rate at 8.85%, safely below the 10% secondary limit. Unfunded options such as ad_97 were skipped because scope caps were already used and it had a higher cost per outcome of 5.8 USD. The completed test demonstrates that adding the opening line improves performance. The team can apply this creative edit since it has been validated by settled evidence. New evidence regarding shifted uninstall rates or higher costs would change the plan.",
+   "evidence": [
+    {
+     "source_id": "ad_174",
+     "detail": "Cost per outcome is 3.31 USD and seven_day_uninstall_rate is 8.85%, meeting the limit of <= 10%."
+    },
+    {
+     "source_id": "ad_97",
+     "detail": "Cost per outcome is 5.8 USD and seven_day_uninstall_rate is 9.47%, meeting the limit of <= 10%."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_174",
+   "scope": {
+    "scope_id": "scope_211"
+   },
+   "allocation_usd": 130
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

@@ -1,0 +1,419 @@
+{
+ "case_id": "case_352",
+ "as_of": "2026-03-11",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned": [
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_352"
+   },
+   "returned": [
+    "scope_299",
+    "scope_300"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_299",
+     "scope_300"
+    ]
+   },
+   "returned": [
+    "delivery_768",
+    "delivery_769",
+    "delivery_770"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_768",
+    "as_of": "2026-03-11"
+   },
+   "returned": [
+    "outcome-report_1535",
+    "outcome-report_1536"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_768",
+    "metric": "number_transfer_failure_rate",
+    "as_of": "2026-03-11"
+   },
+   "returned": [
+    "secondary-report_837"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_768",
+    "as_of": "2026-03-11"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_769",
+    "as_of": "2026-03-11"
+   },
+   "returned": [
+    "outcome-report_1537",
+    "outcome-report_1538"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_769",
+    "metric": "number_transfer_failure_rate",
+    "as_of": "2026-03-11"
+   },
+   "returned": [
+    "secondary-report_838"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_769",
+    "as_of": "2026-03-11"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_770",
+    "as_of": "2026-03-11"
+   },
+   "returned": [
+    "outcome-report_1539",
+    "outcome-report_1540"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_770",
+    "metric": "number_transfer_failure_rate",
+    "as_of": "2026-03-11"
+   },
+   "returned": [
+    "secondary-report_839"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_770",
+    "as_of": "2026-03-11"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_299",
+    "as_of": "2026-03-11"
+   },
+   "returned": [
+    "ad-limit_28"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_300",
+    "as_of": "2026-03-11"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_768",
+     "delivery_769",
+     "delivery_770"
+    ],
+    "as_of": "2026-03-11"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_28",
+   "scope": {
+    "scope_id": "scope_299"
+   },
+   "spend_usd": 93,
+   "qualifying_outcomes": 26,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.58,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "number_transfer_failure_rate",
+    "value": 7.55,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    4,
+    53
+   ],
+   "_deliveries": [
+    "delivery_768"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1535"
+   ],
+   "_secondary_reports": [
+    "secondary-report_837"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_29",
+   "scope": {
+    "scope_id": "scope_299"
+   },
+   "spend_usd": 93,
+   "qualifying_outcomes": 33,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 2.82,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "number_transfer_failure_rate",
+    "value": 13.11,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": false
+   },
+   "_secondary_counts": [
+    8,
+    61
+   ],
+   "_deliveries": [
+    "delivery_770"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1539"
+   ],
+   "_secondary_reports": [
+    "secondary-report_839"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_29",
+   "scope": {
+    "scope_id": "scope_300"
+   },
+   "spend_usd": 93,
+   "qualifying_outcomes": 21,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.43,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "number_transfer_failure_rate",
+    "value": 7.84,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    4,
+    51
+   ],
+   "_deliveries": [
+    "delivery_769"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1537"
+   ],
+   "_secondary_reports": [
+    "secondary-report_838"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_29",
+   "scope_id": "scope_299",
+   "funded": 0,
+   "reason": "secondary 13.11% misses the <= 10% limit"
+  },
+  {
+   "ad_variant_id": "ad_28",
+   "scope_id": "scope_299",
+   "funded": 69,
+   "reason": "funded in rank order; scope cap 114, ad limit ad-limit_28 69",
+   "limit_id": "ad-limit_28"
+  },
+  {
+   "ad_variant_id": "ad_29",
+   "scope_id": "scope_300",
+   "funded": 75,
+   "reason": "funded in rank order; scope cap 75",
+   "limit_id": null
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_29 copy line",
+    "ad_29 with the edited copy line"
+   ],
+   "varied": [
+    "copy line"
+   ],
+   "held_fixed": [
+    "Houston audience",
+    "placement",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and number transfer failure rate stays at or below 10% once both arms settle; otherwise keep the current copy line.",
+   "_base": [
+    "ad_29",
+    "scope_300"
+   ],
+   "estimated_cost_usd": 64,
+   "available_for_test_usd": 71,
+   "fits_budget": true,
+   "per_arm_minimum_usd": 32,
+   "affordable_per_arm_usd": 35.5
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_29",
+     "element": "ad_copy",
+     "proposed_change": "Change the copy line to address households with fewer than four phones to qualify them earlier.",
+     "reference": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch.",
+     "reason": "AT&T is seeing interest from households that may have fewer than four eligible phones, so testing an edited copy line will help qualify them earlier.",
+     "source_id": "ad_29"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_29 copy line",
+     "ad_29 with the edited copy line"
+    ],
+    "varied": [
+     "copy line"
+    ],
+    "held_fixed": [
+     "Houston audience",
+     "placement",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and number transfer failure rate stays at or below 10% once both arms settle; otherwise keep the current copy line."
+   },
+   "comparison_notes": [],
+   "rationale": "The plan funds the approved rollout placements in Dallas-Fort Worth (ad_28 at $69) and Houston (ad_29 at $75) up to their applicable caps, totaling $144 out of the $215 budget. The remaining unallocated budget of $71 supports a test slot in Dallas-Fort Worth of $64 ($35.5 per arm), which exceeds the $32 minimum per arm requirement. Unfunded options like ad_29 in scope_299 were skipped because their secondary number transfer failure rate of 13.11% misses the <= 10% limit. The proposed test evaluates an edited copy line for ad_29 to address interest from households with fewer than four phones. Evidence showing a change in household interest or failure rates would alter the plan.",
+   "evidence": [
+    {
+     "source_id": "ad_29",
+     "detail": "Moving four lines to AT&T? Check which of your household's unlocked phones work with the offer before you switch."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_28",
+   "scope": {
+    "scope_id": "scope_299"
+   },
+   "allocation_usd": 69
+  },
+  {
+   "ad_variant_id": "ad_29",
+   "scope": {
+    "scope_id": "scope_300"
+   },
+   "allocation_usd": 75
+  }
+ ],
+ "unallocated_budget_usd": 71
+}

@@ -1,0 +1,347 @@
+{
+ "case_id": "case_82",
+ "as_of": "2026-10-06",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_29"
+   },
+   "returned": [
+    "campaign_29"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_82"
+   },
+   "returned": [
+    "scope_1381",
+    "scope_1382"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_29"
+   },
+   "returned": [
+    "ad_135",
+    "ad_136",
+    "ad_137",
+    "ad_138",
+    "ad_185",
+    "ad_186",
+    "ad_206",
+    "ad_207"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1381",
+     "scope_1382"
+    ]
+   },
+   "returned": [
+    "delivery_2376",
+    "delivery_2377"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2376",
+    "as_of": "2026-10-06"
+   },
+   "returned": [
+    "outcome-report_4988",
+    "outcome-report_4987"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2376",
+    "metric": "first_exercise_test_failure_rate",
+    "as_of": "2026-10-06"
+   },
+   "returned": [
+    "secondary-report_2387"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2376",
+    "as_of": "2026-10-06"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2377",
+    "as_of": "2026-10-06"
+   },
+   "returned": [
+    "outcome-report_4990",
+    "outcome-report_4989"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2377",
+    "metric": "first_exercise_test_failure_rate",
+    "as_of": "2026-10-06"
+   },
+   "returned": [
+    "secondary-report_2388"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2377",
+    "as_of": "2026-10-06"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1381",
+    "as_of": "2026-10-06"
+   },
+   "returned": [
+    "ad-limit_490"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1382",
+    "as_of": "2026-10-06"
+   },
+   "returned": [
+    "ad-limit_491"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2376",
+     "delivery_2377"
+    ],
+    "as_of": "2026-10-06"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_135",
+   "scope": {
+    "scope_id": "scope_1381"
+   },
+   "spend_usd": 407.45,
+   "qualifying_outcomes": 80,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.09,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_exercise_test_failure_rate",
+    "value": 9.09,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    60,
+    660
+   ],
+   "_deliveries": [
+    "delivery_2376"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4988"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2387"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_136",
+   "scope": {
+    "scope_id": "scope_1382"
+   },
+   "spend_usd": 407.45,
+   "qualifying_outcomes": 50,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 8.15,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_exercise_test_failure_rate",
+    "value": 10.47,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    36,
+    344
+   ],
+   "_deliveries": [
+    "delivery_2377"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4990"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2388"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_135",
+   "scope_id": "scope_1381",
+   "funded": 72,
+   "reason": "funded in rank order; scope cap 125, ad limit ad-limit_490 72",
+   "limit_id": "ad-limit_490"
+  },
+  {
+   "ad_variant_id": "ad_136",
+   "scope_id": "scope_1382",
+   "funded": 53,
+   "reason": "funded in rank order; scope cap 125, ad limit ad-limit_491 53",
+   "limit_id": "ad-limit_491"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_135 creative element",
+    "ad_135 with the edited creative element"
+   ],
+   "varied": [
+    "creative element"
+   ],
+   "held_fixed": [
+    "Northeast audience",
+    "placement",
+    "copy",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and first exercise test failure rate stays at or below 12% once both arms settle; otherwise keep the current creative element.",
+   "_base": [
+    "ad_135",
+    "scope_1381"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [
+   "fixed reference time for the 27.9s video of ad_135: '00:00-02:50' -> '00:00-00:02.5'"
+  ],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_135",
+     "element": "visual detail / scene",
+     "proposed_change": "Show a passing test result before the demo preview.",
+     "reference": "00:00-02:50",
+     "reason": "The draft creative question asks if the ad should show a passing test result before the demo preview to improve engagement and conversions.",
+     "source_id": "ad_135"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_135 creative element",
+     "ad_135 with the edited creative element"
+    ],
+    "varied": [
+     "creative element"
+    ],
+    "held_fixed": [
+     "Northeast audience",
+     "placement",
+     "copy",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and first exercise test failure rate stays at or below 12% once both arms settle; otherwise keep the current creative element."
+   },
+   "comparison_notes": [],
+   "rationale": "The client has $125 left, which is fully allocated into next week's budget across ad_135 ($72) and ad_136 ($53) to support first submitted reviews of passing agent changes. The proposed test skeleton evaluates whether showing a passing test result before the demo preview improves the primary metric while keeping the first exercise test failure rate at or below the 12% limit. Unfunded options were skipped as allocations are fixed by settled evidence and caps. Evidence for the plan comes from the confirmed performance metrics and current budget constraints.",
+   "evidence": [
+    {
+     "source_id": "ad_135",
+     "detail": "Ad ad_135 is allocated 72 USD."
+    },
+    {
+     "source_id": "ad_136",
+     "detail": "Ad ad_136 is allocated 53 USD."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_135",
+   "scope": {
+    "scope_id": "scope_1381"
+   },
+   "allocation_usd": 72
+  },
+  {
+   "ad_variant_id": "ad_136",
+   "scope": {
+    "scope_id": "scope_1382"
+   },
+   "allocation_usd": 53
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

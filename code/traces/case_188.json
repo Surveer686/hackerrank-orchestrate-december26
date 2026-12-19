@@ -1,0 +1,330 @@
+{
+ "case_id": "case_188",
+ "as_of": "2026-05-15",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_07"
+   },
+   "returned": [
+    "campaign_07"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_188"
+   },
+   "returned": [
+    "scope_1156",
+    "scope_1157"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_07"
+   },
+   "returned": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1156",
+     "scope_1157"
+    ]
+   },
+   "returned": [
+    "delivery_2065",
+    "delivery_2066",
+    "delivery_2067"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2065",
+    "as_of": "2026-05-15"
+   },
+   "returned": [
+    "outcome-report_4339",
+    "outcome-report_4340"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2065",
+    "metric": "eligible_case_return_rate",
+    "as_of": "2026-05-15"
+   },
+   "returned": [
+    "secondary-report_2119"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2065",
+    "as_of": "2026-05-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2066",
+    "as_of": "2026-05-15"
+   },
+   "returned": [
+    "outcome-report_4341",
+    "outcome-report_4342"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2066",
+    "metric": "eligible_case_return_rate",
+    "as_of": "2026-05-15"
+   },
+   "returned": [
+    "secondary-report_2120"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2066",
+    "as_of": "2026-05-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2067",
+    "as_of": "2026-05-15"
+   },
+   "returned": [
+    "outcome-report_4343",
+    "outcome-report_4344"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2067",
+    "metric": "eligible_case_return_rate",
+    "as_of": "2026-05-15"
+   },
+   "returned": [
+    "secondary-report_2121"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2067",
+    "as_of": "2026-05-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1156",
+    "as_of": "2026-05-15"
+   },
+   "returned": [
+    "ad-limit_665",
+    "ad-limit_662"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1157",
+    "as_of": "2026-05-15"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2065",
+     "delivery_2066",
+     "delivery_2067"
+    ],
+    "as_of": "2026-05-15"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_33",
+   "scope": {
+    "scope_id": "scope_1156"
+   },
+   "spend_usd": 539.52,
+   "qualifying_outcomes": 128,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.21,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_case_return_rate",
+    "value": 8,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    32,
+    400
+   ],
+   "_deliveries": [
+    "delivery_2065"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4340"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2119"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_34",
+   "scope": {
+    "scope_id": "scope_1156"
+   },
+   "spend_usd": 539.52,
+   "qualifying_outcomes": 128,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.21,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_case_return_rate",
+    "value": 7.55,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    32,
+    424
+   ],
+   "_deliveries": [
+    "delivery_2066"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4342"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2120"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_34",
+   "scope_id": "scope_1156",
+   "funded": 118,
+   "reason": "funded in rank order; scope cap 150, ad limit ad-limit_662 118",
+   "limit_id": "ad-limit_662"
+  },
+  {
+   "ad_variant_id": "ad_33",
+   "scope_id": "scope_1156",
+   "funded": 32,
+   "reason": "funded in rank order; scope cap 150, ad limit ad-limit_665 150",
+   "limit_id": "ad-limit_665"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_34",
+     "element": "visual styling",
+     "proposed_change": "Keep the person wearing a black blazer and dark top holding the maroon red phone case with circular cutouts, silver ring, brown leather watch, and neutral gray and black background.",
+     "reference": "A person wearing a black blazer and dark top, Holding a maroon red phone case with circular cutouts, The person has a silver ring on their finger and a brown leather watch, Neutral gray and black background",
+     "reason": "Ad 34 is the primary funded variant with 118 USD and meets the return rate limit of 7.55 percent, maintaining proven visual elements for the new still.",
+     "source_id": "ad_34"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates 118 USD to ad_34 and 32 USD to ad_33 totaling 150 USD to optimize cost per outcome for retained eligible Stack Leatherette orders. Ad_34 achieves a cost per outcome of 4.21 USD and an eligible case return rate of 7.55 percent, satisfying the secondary limit of 10 percent. Unfunded options were excluded following the settled rank order and ad limits. New performance or return rate data would be required to alter this allocation.",
+   "evidence": [
+    {
+     "source_id": "ad_34",
+     "detail": "Ad 34 has a spend of 539.52 USD, 128 qualifying outcomes, a cost per outcome of 4.21 USD, and a return rate of 7.55 percent."
+    },
+    {
+     "source_id": "ad_33",
+     "detail": "Ad 33 has a spend of 539.52 USD, 128 qualifying outcomes, a cost per outcome of 4.21 USD, and a return rate of 8 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_34",
+   "scope": {
+    "scope_id": "scope_1156"
+   },
+   "allocation_usd": 118
+  },
+  {
+   "ad_variant_id": "ad_33",
+   "scope": {
+    "scope_id": "scope_1156"
+   },
+   "allocation_usd": 32
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

@@ -1,0 +1,423 @@
+{
+ "case_id": "case_404",
+ "as_of": "2026-12-16",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_15"
+   },
+   "returned": [
+    "campaign_15"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_404"
+   },
+   "returned": [
+    "scope_1427",
+    "scope_1428"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_15"
+   },
+   "returned": [
+    "ad_166",
+    "ad_67",
+    "ad_68",
+    "ad_69",
+    "ad_70"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1427",
+     "scope_1428"
+    ]
+   },
+   "returned": [
+    "delivery_2433",
+    "delivery_2434",
+    "delivery_2435"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2433",
+    "as_of": "2026-12-16"
+   },
+   "returned": [
+    "outcome-report_5102",
+    "outcome-report_5101"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2433",
+    "metric": "stock_related_cancellation_rate",
+    "as_of": "2026-12-16"
+   },
+   "returned": [
+    "secondary-report_2444"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2433",
+    "as_of": "2026-12-16"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2434",
+    "as_of": "2026-12-16"
+   },
+   "returned": [
+    "outcome-report_5104",
+    "outcome-report_5103"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2434",
+    "metric": "stock_related_cancellation_rate",
+    "as_of": "2026-12-16"
+   },
+   "returned": [
+    "secondary-report_2445"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2434",
+    "as_of": "2026-12-16"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2435",
+    "as_of": "2026-12-16"
+   },
+   "returned": [
+    "outcome-report_5106",
+    "outcome-report_5105"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2435",
+    "metric": "stock_related_cancellation_rate",
+    "as_of": "2026-12-16"
+   },
+   "returned": [
+    "secondary-report_2446"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2435",
+    "as_of": "2026-12-16"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1427",
+    "as_of": "2026-12-16"
+   },
+   "returned": [
+    "ad-limit_578"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1428",
+    "as_of": "2026-12-16"
+   },
+   "returned": [
+    "ad-limit_579"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2433",
+     "delivery_2434",
+     "delivery_2435"
+    ],
+    "as_of": "2026-12-16"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_67",
+   "scope": {
+    "scope_id": "scope_1427"
+   },
+   "spend_usd": 1137.92,
+   "qualifying_outcomes": 168,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 6.77,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "stock_related_cancellation_rate",
+    "value": 5.33,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    32,
+    600
+   ],
+   "_deliveries": [
+    "delivery_2433"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5102"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2444"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_70",
+   "scope": {
+    "scope_id": "scope_1427"
+   },
+   "spend_usd": 1137.92,
+   "qualifying_outcomes": 232,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.9,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "stock_related_cancellation_rate",
+    "value": 13.04,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": false
+   },
+   "_secondary_counts": [
+    120,
+    920
+   ],
+   "_deliveries": [
+    "delivery_2435"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5106"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2446"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_68",
+   "scope": {
+    "scope_id": "scope_1428"
+   },
+   "spend_usd": 1137.92,
+   "qualifying_outcomes": 112,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 10.16,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "stock_related_cancellation_rate",
+    "value": 4.88,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    32,
+    656
+   ],
+   "_deliveries": [
+    "delivery_2434"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5104"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2445"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_70",
+   "scope_id": "scope_1427",
+   "funded": 0,
+   "reason": "secondary 13.04% misses the <= 8% limit"
+  },
+  {
+   "ad_variant_id": "ad_67",
+   "scope_id": "scope_1427",
+   "funded": 87,
+   "reason": "funded in rank order; scope cap 145, ad limit ad-limit_578 87",
+   "limit_id": "ad-limit_578"
+  },
+  {
+   "ad_variant_id": "ad_68",
+   "scope_id": "scope_1428",
+   "funded": 58,
+   "reason": "funded in rank order; scope cap 145, ad limit ad-limit_579 83",
+   "limit_id": "ad-limit_579"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_67 creative element",
+    "ad_67 with the edited creative element"
+   ],
+   "varied": [
+    "creative element"
+   ],
+   "held_fixed": [
+    "Greater London audience",
+    "placement",
+    "copy",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and stock related cancellation rate stays at or below 8% once both arms settle; otherwise keep the current creative element.",
+   "_base": [
+    "ad_67",
+    "scope_1427"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_67",
+     "element": "retailer availability and festive montage sequence",
+     "proposed_change": "Move retailer availability to appear before the festive montage",
+     "reference": "0.0-2.5",
+     "reason": "Addresses whether showing retailer availability earlier improves outcomes while keeping the stock-related cancellation rate at or below 8%.",
+     "source_id": "ad_67"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_67 creative element",
+     "ad_67 with the edited creative element"
+    ],
+    "varied": [
+     "creative element"
+    ],
+    "held_fixed": [
+     "Greater London audience",
+     "placement",
+     "copy",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and stock related cancellation rate stays at or below 8% once both arms settle; otherwise keep the current creative element."
+   },
+   "comparison_notes": [],
+   "rationale": "The budget of $145 is allocated as $87 to ad_67 and $58 to ad_68 based on settled plan decisions. The proposed creative test is currently awaiting approval and does not affect today's spend. Ad_70 is unfunded because its stock-related cancellation rate of 13.04 percent exceeds the 8 percent limit. The proposed comparison tests whether reordering the retailer availability before the festive montage improves performance. Evidence of lower cost per outcome while keeping cancellations under the limit would validate future rollout changes.",
+   "evidence": [
+    {
+     "source_id": "ad_67",
+     "detail": "Ad_67 has a spend of 1137.92 USD, 168 outcomes, a cost per outcome of 6.77 USD, and a stock-related cancellation rate of 5.33 percent."
+    },
+    {
+     "source_id": "ad_68",
+     "detail": "Ad_68 has a spend of 1137.92 USD, 112 outcomes, a cost per outcome of 10.16 USD, and a stock-related cancellation rate of 4.88 percent."
+    },
+    {
+     "source_id": "ad_70",
+     "detail": "Ad_70 has a stock-related cancellation rate of 13.04 percent, missing the <= 8 percent limit."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_67",
+   "scope": {
+    "scope_id": "scope_1427"
+   },
+   "allocation_usd": 87
+  },
+  {
+   "ad_variant_id": "ad_68",
+   "scope": {
+    "scope_id": "scope_1428"
+   },
+   "allocation_usd": 58
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

@@ -1,0 +1,318 @@
+{
+ "case_id": "case_242",
+ "as_of": "2026-10-16",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_21"
+   },
+   "returned": [
+    "campaign_21"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_242"
+   },
+   "returned": [
+    "scope_1188",
+    "scope_1189"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_21"
+   },
+   "returned": [
+    "ad_100",
+    "ad_174",
+    "ad_97",
+    "ad_98",
+    "ad_99"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1188",
+     "scope_1189"
+    ]
+   },
+   "returned": [
+    "delivery_2110",
+    "delivery_2111",
+    "delivery_2112"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2110",
+    "as_of": "2026-10-16"
+   },
+   "returned": [
+    "outcome-report_4432",
+    "outcome-report_4433"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2110",
+    "metric": "seven_day_uninstall_rate",
+    "as_of": "2026-10-16"
+   },
+   "returned": [
+    "secondary-report_2158"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2110",
+    "as_of": "2026-10-16"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2111",
+    "as_of": "2026-10-16"
+   },
+   "returned": [
+    "outcome-report_4434",
+    "outcome-report_4435"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2111",
+    "metric": "seven_day_uninstall_rate",
+    "as_of": "2026-10-16"
+   },
+   "returned": [
+    "secondary-report_2159"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2111",
+    "as_of": "2026-10-16"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2112",
+    "as_of": "2026-10-16"
+   },
+   "returned": [
+    "outcome-report_4436",
+    "outcome-report_4437"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2112",
+    "metric": "seven_day_uninstall_rate",
+    "as_of": "2026-10-16"
+   },
+   "returned": [
+    "secondary-report_2160"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2112",
+    "as_of": "2026-10-16"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1188",
+    "as_of": "2026-10-16"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1189",
+    "as_of": "2026-10-16"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2110",
+     "delivery_2111",
+     "delivery_2112"
+    ],
+    "as_of": "2026-10-16"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_97",
+   "scope": {
+    "scope_id": "scope_1188"
+   },
+   "spend_usd": 567.63,
+   "qualifying_outcomes": 133,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.27,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "seven_day_uninstall_rate",
+    "value": 7.41,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    28,
+    378
+   ],
+   "_deliveries": [
+    "delivery_2110"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4433"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2158"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_98",
+   "scope": {
+    "scope_id": "scope_1188"
+   },
+   "spend_usd": 567.63,
+   "qualifying_outcomes": 133,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.27,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "seven_day_uninstall_rate",
+    "value": 7.02,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    24,
+    342
+   ],
+   "_deliveries": [
+    "delivery_2111"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4435"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2159"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_98",
+   "scope_id": "scope_1188",
+   "funded": 130,
+   "reason": "funded in rank order; scope cap 130",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_97",
+   "scope_id": "scope_1188",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_98",
+     "element": "visual and copy",
+     "proposed_change": "Include early-access drop wording and visual to meet placement approval requirements and keep the woman wearing the black and white Puma tracksuit and holding a smartphone visible.",
+     "reference": "A woman wearing a black and white Puma tracksuit leans on a block while holding a smartphone in a studio with purple lighting.",
+     "reason": "Placement approval requires the shipped creative to use early-access drop wording and visual.",
+     "source_id": "ad_98"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan funds ad_98 with a budget of 130 USD under scope_1188 to serve the cost per outcome objective. Ad_98 achieves a cost per outcome of 4.27 USD with a seven day uninstall rate of 7.02 percent, which meets the secondary limit of 10 percent. Ad_97 is unfunded because the scope cap is already used. The creative recommendation ensures the ad meets placement approval requirements by incorporating early-access drop wording and visual while keeping the key product and model elements visible. Evidence showing the specific metrics and limits guides these decisions.",
+   "evidence": [
+    {
+     "source_id": "ad_98",
+     "detail": "ad_98 is funded with 130 USD and has a cost per outcome of 4.27 USD and a seven day uninstall rate of 7.02 percent."
+    },
+    {
+     "source_id": "ad_97",
+     "detail": "ad_97 is unfunded with 0 USD allocated because the scope cap is already used."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_98",
+   "scope": {
+    "scope_id": "scope_1188"
+   },
+   "allocation_usd": 130
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

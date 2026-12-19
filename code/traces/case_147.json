@@ -1,0 +1,319 @@
+{
+ "case_id": "case_147",
+ "as_of": "2026-01-17",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_12"
+   },
+   "returned": [
+    "campaign_12"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_147"
+   },
+   "returned": [
+    "scope_391",
+    "scope_392"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_12"
+   },
+   "returned": [
+    "ad_160",
+    "ad_161",
+    "ad_54",
+    "ad_55",
+    "ad_56",
+    "ad_57"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_391",
+     "scope_392"
+    ]
+   },
+   "returned": [
+    "delivery_909",
+    "delivery_910",
+    "delivery_911"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_909",
+    "as_of": "2026-01-17"
+   },
+   "returned": [
+    "outcome-report_1848",
+    "outcome-report_1847"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_909",
+    "metric": "qualified_demo_no_show_rate",
+    "as_of": "2026-01-17"
+   },
+   "returned": [
+    "secondary-report_978"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_909",
+    "as_of": "2026-01-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_910",
+    "as_of": "2026-01-17"
+   },
+   "returned": [
+    "outcome-report_1850",
+    "outcome-report_1849"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_910",
+    "metric": "qualified_demo_no_show_rate",
+    "as_of": "2026-01-17"
+   },
+   "returned": [
+    "secondary-report_979"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_910",
+    "as_of": "2026-01-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_911",
+    "as_of": "2026-01-17"
+   },
+   "returned": [
+    "outcome-report_1852",
+    "outcome-report_1851"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_911",
+    "metric": "qualified_demo_no_show_rate",
+    "as_of": "2026-01-17"
+   },
+   "returned": [
+    "secondary-report_980"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_911",
+    "as_of": "2026-01-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_391",
+    "as_of": "2026-01-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_392",
+    "as_of": "2026-01-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_909",
+     "delivery_910",
+     "delivery_911"
+    ],
+    "as_of": "2026-01-17"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_54",
+   "scope": {
+    "scope_id": "scope_391"
+   },
+   "spend_usd": 307.44,
+   "qualifying_outcomes": 76,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.05,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "qualified_demo_no_show_rate",
+    "value": 21,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 20,
+    "meets_limit": false
+   },
+   "_secondary_counts": [
+    42,
+    200
+   ],
+   "_deliveries": [
+    "delivery_909"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1848"
+   ],
+   "_secondary_reports": [
+    "secondary-report_978"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_55",
+   "scope": {
+    "scope_id": "scope_391"
+   },
+   "spend_usd": 307.44,
+   "qualifying_outcomes": 56,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.49,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "qualified_demo_no_show_rate",
+    "value": 18,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 20,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    18,
+    100
+   ],
+   "_deliveries": [
+    "delivery_910"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1850"
+   ],
+   "_secondary_reports": [
+    "secondary-report_979"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_54",
+   "scope_id": "scope_391",
+   "funded": 0,
+   "reason": "secondary 21% misses the <= 20% limit"
+  },
+  {
+   "ad_variant_id": "ad_55",
+   "scope_id": "scope_391",
+   "funded": 130,
+   "reason": "funded in rank order; scope cap 130",
+   "limit_id": null
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_55",
+     "element": "visual_details",
+     "proposed_change": "Keep the green gradient background and product UI mockups displaying AI token spend insights, while emphasizing the provider details like Cursor $1,090.",
+     "reference": "Cursor $1,090",
+     "reason": "ad_55 meets the secondary limit of 18 percent no-show rate while ad_54 misses it at 21 percent.",
+     "source_id": "ad_55"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates the $130 budget entirely to ad_55 because it successfully meets the secondary limit of an 18 percent qualified demo no-show rate, which is under the 20 percent cap. Ad_54 was skipped because its 21 percent no-show rate misses the <= 20 percent limit. Evidence showing ad_55 meeting the secondary limit while ad_54 fails determines this budget split. No changes to allocations, amounts, or metric values were made.",
+   "evidence": [
+    {
+     "source_id": "ad_55",
+     "detail": "ad_55 meets the secondary limit with an 18 percent qualified demo no-show rate and receives the $130 budget allocation."
+    },
+    {
+     "source_id": "ad_54",
+     "detail": "ad_54 is unfunded because its secondary 21 percent no-show rate misses the <= 20 percent limit."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_55",
+   "scope": {
+    "scope_id": "scope_391"
+   },
+   "allocation_usd": 130
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

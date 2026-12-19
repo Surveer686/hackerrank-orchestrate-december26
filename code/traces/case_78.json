@@ -1,0 +1,657 @@
+{
+ "case_id": "case_78",
+ "as_of": "2026-09-25",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_20"
+   },
+   "returned": [
+    "campaign_20"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_78"
+   },
+   "returned": [
+    "scope_1104",
+    "scope_1105"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_20"
+   },
+   "returned": [
+    "ad_173",
+    "ad_218",
+    "ad_219",
+    "ad_92",
+    "ad_93",
+    "ad_94",
+    "ad_96",
+    "ad_95"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1104",
+     "scope_1105"
+    ]
+   },
+   "returned": [
+    "delivery_1992",
+    "delivery_1993",
+    "delivery_1994"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": [
+     "ad_95"
+    ]
+   },
+   "returned": [
+    "delivery_1977",
+    "delivery_2225",
+    "delivery_738",
+    "delivery_739"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1992",
+    "as_of": "2026-09-25"
+   },
+   "returned": [
+    "outcome-report_4185",
+    "outcome-report_5270"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1992",
+    "metric": "eligible_air_monarch_iv_return_rate",
+    "as_of": "2026-09-25"
+   },
+   "returned": [
+    "secondary-report_2056"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1992",
+    "as_of": "2026-09-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1993",
+    "as_of": "2026-09-25"
+   },
+   "returned": [
+    "outcome-report_4187",
+    "outcome-report_5271"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1993",
+    "metric": "eligible_air_monarch_iv_return_rate",
+    "as_of": "2026-09-25"
+   },
+   "returned": [
+    "secondary-report_2057"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1993",
+    "as_of": "2026-09-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1994",
+    "as_of": "2026-09-25"
+   },
+   "returned": [
+    "outcome-report_4189",
+    "outcome-report_4190"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1994",
+    "metric": "eligible_air_monarch_iv_return_rate",
+    "as_of": "2026-09-25"
+   },
+   "returned": [
+    "secondary-report_2058"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1994",
+    "as_of": "2026-09-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1977",
+    "as_of": "2026-09-25"
+   },
+   "returned": [
+    "outcome-report_4154",
+    "outcome-report_4155"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1977",
+    "metric": "eligible_air_monarch_iv_return_rate",
+    "as_of": "2026-09-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1977",
+    "as_of": "2026-09-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2225",
+    "as_of": "2026-09-25"
+   },
+   "returned": [
+    "outcome-report_4676",
+    "outcome-report_4677"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2225",
+    "metric": "eligible_air_monarch_iv_return_rate",
+    "as_of": "2026-09-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2225",
+    "as_of": "2026-09-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_738",
+    "as_of": "2026-09-25"
+   },
+   "returned": [
+    "outcome-report_1077",
+    "outcome-report_1078"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_738",
+    "metric": "eligible_air_monarch_iv_return_rate",
+    "as_of": "2026-09-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_738",
+    "as_of": "2026-09-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_739",
+    "as_of": "2026-09-25"
+   },
+   "returned": [
+    "outcome-report_1079",
+    "outcome-report_1080"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_739",
+    "metric": "eligible_air_monarch_iv_return_rate",
+    "as_of": "2026-09-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_739",
+    "as_of": "2026-09-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1104",
+    "as_of": "2026-09-25"
+   },
+   "returned": [
+    "ad-limit_928",
+    "ad-limit_927"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1105",
+    "as_of": "2026-09-25"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1992",
+     "delivery_1993",
+     "delivery_1994",
+     "delivery_1977",
+     "delivery_2225",
+     "delivery_738",
+     "delivery_739"
+    ],
+    "as_of": "2026-09-25"
+   },
+   "returned": [
+    "ab-test_78"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_218",
+   "scope": {
+    "scope_id": "scope_1104"
+   },
+   "spend_usd": 518.14,
+   "qualifying_outcomes": 69,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 7.51,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_air_monarch_iv_return_rate",
+    "value": 7.14,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    23,
+    322
+   ],
+   "_deliveries": [
+    "delivery_1993"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5271"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2057"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_219",
+   "scope": {
+    "scope_id": "scope_1104"
+   },
+   "spend_usd": 518.14,
+   "qualifying_outcomes": 93,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.57,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_air_monarch_iv_return_rate",
+    "value": 7.02,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    28,
+    399
+   ],
+   "_deliveries": [
+    "delivery_1992"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5270"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2056"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_219",
+   "scope_id": "scope_1104",
+   "funded": 125,
+   "reason": "funded in rank order; scope cap 125, ad limit ad-limit_927 125",
+   "limit_id": "ad-limit_927"
+  },
+  {
+   "ad_variant_id": "ad_218",
+   "scope_id": "scope_1104",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_78",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "The planned comparison changed the presentation"
+   ],
+   "held_fixed": [
+    "eligible randomized audience",
+    "placement",
+    "delivery dates",
+    "qualifying cohort",
+    "Offer",
+    "destination"
+   ],
+   "finding": "arm_01 (ad_218): $7.51 per outcome (69 outcomes on $518.14); eligible_air_monarch_iv_return_rate 7.14% (23/322), meets the <= 10% limit. arm_02 (ad_219): $5.57 per outcome (93 outcomes on $518.14); eligible_air_monarch_iv_return_rate 7.02% (28/399), meets the <= 10% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. More than one element differs (or the change must be verified from the creative), so the result compares the full ads rather than crediting a single element.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_218",
+     "deliveries": [
+      "delivery_1993"
+     ],
+     "spend_usd": 518.14,
+     "qualifying_outcomes": 69,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 7.51,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "eligible_air_monarch_iv_return_rate",
+      "value": 7.14,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_219",
+     "deliveries": [
+      "delivery_1992"
+     ],
+     "spend_usd": 518.14,
+     "qualifying_outcomes": 93,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 5.57,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "eligible_air_monarch_iv_return_rate",
+      "value": 7.02,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": false,
+   "_change_text": "The planned comparison changed the presentation.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_218",
+     "deliveries": [
+      "delivery_1993"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 518.14,
+      "qualifying_outcomes": 69,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 7.51,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "eligible_air_monarch_iv_return_rate",
+       "value": 7.14,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       23,
+       322
+      ],
+      "_deliveries": [
+       "delivery_1993"
+      ],
+      "_outcome_reports": [
+       "outcome-report_5271"
+      ],
+      "_secondary_reports": [
+       "secondary-report_2057"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_219",
+     "deliveries": [
+      "delivery_1992"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 518.14,
+      "qualifying_outcomes": 93,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 5.57,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "eligible_air_monarch_iv_return_rate",
+       "value": 7.02,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       28,
+       399
+      ],
+      "_deliveries": [
+       "delivery_1992"
+      ],
+      "_outcome_reports": [
+       "outcome-report_5270"
+      ],
+      "_secondary_reports": [
+       "secondary-report_2056"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  },
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_219 copy line",
+    "ad_219 with the edited copy line"
+   ],
+   "varied": [
+    "copy line"
+   ],
+   "held_fixed": [
+    "California audience",
+    "placement",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and eligible air monarch iv return rate stays at or below 10% once both arms settle; otherwise keep the current copy line.",
+   "_base": [
+    "ad_219",
+    "scope_1104"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_219",
+     "element": "copy line",
+     "proposed_change": "Test an edited copy line while keeping the approved SKU presentation.",
+     "reference": "See available sizes for the Nike Air Monarch IV before ordering.",
+     "reason": "To optimize cost per retained Air Monarch IV order while maintaining return rates below 10%.",
+     "source_id": "ad_219"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_219 copy line",
+     "ad_219 with the edited copy line"
+    ],
+    "varied": [
+     "copy line"
+    ],
+    "held_fixed": [
+     "California audience",
+     "placement",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and eligible air monarch iv return rate stays at or below 10% once both arms settle; otherwise keep the current copy line."
+   },
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_78",
+     "varied": [
+      "The planned comparison changed the presentation"
+     ],
+     "what_changed": "arm_01 (ad_218) featured a single black Nike Air Monarch IV sneaker, whereas arm_02 (ad_219) featured a white and dark blue Nike Air Monarch IV trainer."
+    }
+   ],
+   "rationale": "The plan allocates $125 to ad_219 because it achieved a superior cost per outcome of $5.57 and a return rate of 7.02%, outperforming ad_218 at $7.51 and 7.14%. Unfunded options were skipped due to scope caps. A follow-up A/B test on ad_219 is proposed to test an edited copy line while keeping the approved SKU presentation fixed. Evidence of confirmed lower cost per outcome and a return rate meeting the 10% limit supports this plan.",
+   "evidence": [
+    {
+     "source_id": "ad_219",
+     "detail": "ad_219 achieved $5.57 per outcome with a 7.02% return rate."
+    },
+    {
+     "source_id": "ad_218",
+     "detail": "ad_218 achieved $7.51 per outcome with a 7.14% return rate."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_219",
+   "scope": {
+    "scope_id": "scope_1104"
+   },
+   "allocation_usd": 125
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

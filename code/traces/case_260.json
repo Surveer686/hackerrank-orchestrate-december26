@@ -1,0 +1,375 @@
+{
+ "case_id": "case_260",
+ "as_of": "2026-08-19",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned": [
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_260"
+   },
+   "returned": [
+    "scope_457",
+    "scope_458"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_457",
+     "scope_458"
+    ]
+   },
+   "returned": [
+    "delivery_1010",
+    "delivery_1011",
+    "delivery_1012"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1010",
+    "as_of": "2026-08-19"
+   },
+   "returned": [
+    "outcome-report_2079",
+    "outcome-report_2082"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1010",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-08-19"
+   },
+   "returned": [
+    "secondary-report_1079"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1010",
+    "as_of": "2026-08-19"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1011",
+    "as_of": "2026-08-19"
+   },
+   "returned": [
+    "outcome-report_2080",
+    "outcome-report_2081"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1011",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-08-19"
+   },
+   "returned": [
+    "secondary-report_1080"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1011",
+    "as_of": "2026-08-19"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1012",
+    "as_of": "2026-08-19"
+   },
+   "returned": [
+    "outcome-report_2084",
+    "outcome-report_2085"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1012",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-08-19"
+   },
+   "returned": [
+    "secondary-report_1081"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1012",
+    "as_of": "2026-08-19"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_457",
+    "as_of": "2026-08-19"
+   },
+   "returned": [
+    "ad-limit_98"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_458",
+    "as_of": "2026-08-19"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1010",
+     "delivery_1011",
+     "delivery_1012"
+    ],
+    "as_of": "2026-08-19"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_46",
+   "scope": {
+    "scope_id": "scope_457"
+   },
+   "spend_usd": 160.35,
+   "qualifying_outcomes": null,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": null,
+    "unit": "USD",
+    "status": "pending"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "value": 5.52,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    16,
+    290
+   ],
+   "_deliveries": [
+    "delivery_1010"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2082"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1079"
+   ],
+   "_settles_on": [
+    "2026-08-23"
+   ],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_47",
+   "scope": {
+    "scope_id": "scope_457"
+   },
+   "spend_usd": 190.41,
+   "qualifying_outcomes": 36,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.29,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "value": 5.31,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    12,
+    226
+   ],
+   "_deliveries": [
+    "delivery_1011"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2081"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1080"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_46",
+   "scope_id": "scope_457",
+   "funded": 0,
+   "reason": "primary pending"
+  },
+  {
+   "ad_variant_id": "ad_47",
+   "scope_id": "scope_457",
+   "funded": 60,
+   "reason": "funded in rank order; scope cap 120, ad limit ad-limit_98 60",
+   "limit_id": "ad-limit_98"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_47 creative element",
+    "ad_47 with the edited creative element"
+   ],
+   "varied": [
+    "creative element"
+   ],
+   "held_fixed": [
+    "Northeast audience",
+    "placement",
+    "copy",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and failed guide delivery rate stays at or below 8% once both arms settle; otherwise keep the current creative element.",
+   "_base": [
+    "ad_47",
+    "scope_457"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_46",
+     "element": "creative element",
+     "proposed_change": "Test an alternative image featuring server racks and clear hardware branding.",
+     "reference": "media/nvidia/ai-factory-build-1713723466935127.jpg",
+     "reason": "The current cohort for ad_46 has a settled count of zero, fulfilling the requirement for a follow-up creative test.",
+     "source_id": "ad_46"
+    },
+    {
+     "ad_variant_id": "ad_47",
+     "element": "creative element",
+     "proposed_change": "Edit the data center corridor image to emphasize modular computing units.",
+     "reference": "media/nvidia/ai-factory-roi-1124811817134233.jpg",
+     "reason": "Builds on the successful performance of ad_47 which delivered 36 qualifying outcomes at a cost of 5.29 USD per outcome.",
+     "source_id": "ad_47"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_47 creative element",
+     "ad_47 with the edited creative element"
+    ],
+    "varied": [
+     "creative element"
+    ],
+    "held_fixed": [
+     "Northeast audience",
+     "placement",
+     "copy",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and failed guide delivery rate stays at or below 8% once both arms settle; otherwise keep the current creative element."
+   },
+   "comparison_notes": [],
+   "rationale": "This plan allocates 60 USD to ad_47 while ad_46 remains pending with a settled count of zero, triggering a follow-up creative test recommendation. The objective is to optimize cost per unique confirmed AI factory guide download while keeping the failed guide delivery rate strictly below the 8% limit. Ad_47 currently achieves 36 qualifying outcomes at a cost of 5.29 USD per outcome, maintaining a 5.31% failed delivery rate. Unfunded options and alternative allocations were skipped to adhere strictly to the settled planning code. New evidence regarding confirmed guide delivery rates or changes in primary outcome costs would alter future allocations.",
+   "evidence": [
+    {
+     "source_id": "ad_47",
+     "detail": "ad_47 achieved 36 qualifying outcomes with a cost per outcome of 5.29 USD and a failed guide delivery rate of 5.31 percent."
+    },
+    {
+     "source_id": "ad_46",
+     "detail": "ad_46 has a spend of 160.35 USD with a pending primary status and a settled count of zero qualifying outcomes."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_47",
+   "scope": {
+    "scope_id": "scope_457"
+   },
+   "allocation_usd": 60
+  }
+ ],
+ "unallocated_budget_usd": 60
+}

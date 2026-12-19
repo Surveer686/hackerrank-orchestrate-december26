@@ -1,0 +1,323 @@
+{
+ "case_id": "case_497",
+ "as_of": "2026-02-08",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_24"
+   },
+   "returned": [
+    "campaign_24"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_497"
+   },
+   "returned": [
+    "scope_581",
+    "scope_582"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_24"
+   },
+   "returned": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_581",
+     "scope_582"
+    ]
+   },
+   "returned": [
+    "delivery_1198",
+    "delivery_1199",
+    "delivery_1200"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1198",
+    "as_of": "2026-02-08"
+   },
+   "returned": [
+    "outcome-report_2505",
+    "outcome-report_2506"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1198",
+    "metric": "post_publish_verification_failure_rate",
+    "as_of": "2026-02-08"
+   },
+   "returned": [
+    "secondary-report_1267"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1198",
+    "as_of": "2026-02-08"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1199",
+    "as_of": "2026-02-08"
+   },
+   "returned": [
+    "outcome-report_2507",
+    "outcome-report_2508"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1199",
+    "metric": "post_publish_verification_failure_rate",
+    "as_of": "2026-02-08"
+   },
+   "returned": [
+    "secondary-report_1268"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1199",
+    "as_of": "2026-02-08"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1200",
+    "as_of": "2026-02-08"
+   },
+   "returned": [
+    "outcome-report_2509",
+    "outcome-report_2510"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1200",
+    "metric": "post_publish_verification_failure_rate",
+    "as_of": "2026-02-08"
+   },
+   "returned": [
+    "secondary-report_1269"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1200",
+    "as_of": "2026-02-08"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_581",
+    "as_of": "2026-02-08"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_582",
+    "as_of": "2026-02-08"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1198",
+     "delivery_1199",
+     "delivery_1200"
+    ],
+    "as_of": "2026-02-08"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_113",
+   "scope": {
+    "scope_id": "scope_581"
+   },
+   "spend_usd": 680.48,
+   "qualifying_outcomes": 152,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.48,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "post_publish_verification_failure_rate",
+    "value": 10,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    80,
+    800
+   ],
+   "_deliveries": [
+    "delivery_1198"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2506"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1267"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_114",
+   "scope": {
+    "scope_id": "scope_581"
+   },
+   "spend_usd": 680.48,
+   "qualifying_outcomes": 112,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 6.08,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "post_publish_verification_failure_rate",
+    "value": 8,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    40,
+    500
+   ],
+   "_deliveries": [
+    "delivery_1199"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2508"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1268"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_113",
+   "scope_id": "scope_581",
+   "funded": 145,
+   "reason": "funded in rank order; no scope cap",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_114",
+   "scope_id": "scope_581",
+   "funded": 0,
+   "reason": "budget exhausted"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [
+   "fixed reference time for the 15.0s video of ad_113: '06:00–12:00' -> '00:06–00:12'"
+  ],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_113",
+     "element": "visual_details",
+     "proposed_change": "Keep the core shift schedule dashboard and chat interface animation.",
+     "reference": "06:00–12:00",
+     "reason": "ad_113 successfully achieves the objective with a lower cost per outcome of 4.48 USD compared to ad_114.",
+     "source_id": "ad_113"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates the entire budget of 145 USD to ad_113 because it achieved a lower cost per verified first published project at 4.48 USD compared to ad_114 at 6.08 USD, while fully meeting the secondary post-publish verification failure rate limit of exactly 10 percent. Ad_114 was skipped due to the budget being exhausted. New evidence showing changes in the cost per outcome or failure rates would alter future plan allocations.",
+   "evidence": [
+    {
+     "source_id": "ad_113",
+     "detail": "Achieved a cost per outcome of 4.48 USD with a 10 percent verification failure rate."
+    },
+    {
+     "source_id": "ad_114",
+     "detail": "Achieved a cost per outcome of 6.08 USD with an 8 percent verification failure rate."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_113",
+   "scope": {
+    "scope_id": "scope_581"
+   },
+   "allocation_usd": 145
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

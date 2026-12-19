@@ -1,0 +1,360 @@
+{
+ "case_id": "case_198",
+ "as_of": "2026-07-05",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_18"
+   },
+   "returned": [
+    "campaign_18"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_198"
+   },
+   "returned": [
+    "scope_1166",
+    "scope_1167",
+    "scope_1168"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_18"
+   },
+   "returned": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1166",
+     "scope_1167",
+     "scope_1168"
+    ]
+   },
+   "returned": [
+    "delivery_2079",
+    "delivery_2080",
+    "delivery_2081",
+    "delivery_2082"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2079",
+    "as_of": "2026-07-05"
+   },
+   "returned": [
+    "outcome-report_4367",
+    "outcome-report_4368",
+    "outcome-report_4373"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2079",
+    "metric": "substitution_rate",
+    "as_of": "2026-07-05"
+   },
+   "returned": [
+    "secondary-report_2131"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2079",
+    "as_of": "2026-07-05"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2080",
+    "as_of": "2026-07-05"
+   },
+   "returned": [
+    "outcome-report_4369",
+    "outcome-report_4370"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2080",
+    "metric": "substitution_rate",
+    "as_of": "2026-07-05"
+   },
+   "returned": [
+    "secondary-report_2132"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2080",
+    "as_of": "2026-07-05"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2081",
+    "as_of": "2026-07-05"
+   },
+   "returned": [
+    "outcome-report_4371",
+    "outcome-report_4372"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2081",
+    "metric": "substitution_rate",
+    "as_of": "2026-07-05"
+   },
+   "returned": [
+    "secondary-report_2133"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2081",
+    "as_of": "2026-07-05"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2082",
+    "as_of": "2026-07-05"
+   },
+   "returned": [
+    "outcome-report_4374"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2082",
+    "metric": "substitution_rate",
+    "as_of": "2026-07-05"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2082",
+    "as_of": "2026-07-05"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1166",
+    "as_of": "2026-07-05"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1167",
+    "as_of": "2026-07-05"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1168",
+    "as_of": "2026-07-05"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2079",
+     "delivery_2080",
+     "delivery_2081",
+     "delivery_2082"
+    ],
+    "as_of": "2026-07-05"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_81",
+   "scope": {
+    "scope_id": "scope_1167"
+   },
+   "spend_usd": 1255.65,
+   "qualifying_outcomes": 315,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.99,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "substitution_rate",
+    "value": 6.25,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    30,
+    480
+   ],
+   "_deliveries": [
+    "delivery_2079"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4368"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2131"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_82",
+   "scope": {
+    "scope_id": "scope_1167"
+   },
+   "spend_usd": 1255.65,
+   "qualifying_outcomes": 255,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.92,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "substitution_rate",
+    "value": 7.94,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    75,
+    945
+   ],
+   "_deliveries": [
+    "delivery_2080"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4370"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2132"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_81",
+   "scope_id": "scope_1167",
+   "funded": 160,
+   "reason": "funded in rank order; scope cap 160",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_82",
+   "scope_id": "scope_1167",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_81",
+     "element": "on_screen_text",
+     "proposed_change": "Keep the on-screen text 'Low prices, every day.' to reinforce value for first-time grocery baskets.",
+     "reference": "00:03–00:05",
+     "reason": "Ad 81 successfully meets the primary cost-per-outcome goal at $3.99 and secondary substitution rate limit at 6.25%, driving strong performance for first grocery orders.",
+     "source_id": "ad_81"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates the 160 USD budget entirely to ad_81 because it delivers a lower cost per fulfilled first grocery order at $3.99 compared to ad_82 at $4.92. Ad_82 is skipped as the scope cap is already used. Both ads meet the secondary limit with substitution rates below 10%, specifically 6.25% for ad_81 and 7.94% for ad_82. Peer ads were not available to serve as benchmarks. New empirical evidence showing shifted performance or cost per outcome changes would alter this allocation.",
+   "evidence": [
+    {
+     "source_id": "ad_81",
+     "detail": "Ad 81 achieved 315 qualifying outcomes with a cost per outcome of $3.99 and a substitution rate of 6.25%."
+    },
+    {
+     "source_id": "ad_82",
+     "detail": "Ad 82 achieved 255 qualifying outcomes with a cost per outcome of $4.92 and a substitution rate of 7.94%."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_81",
+   "scope": {
+    "scope_id": "scope_1167"
+   },
+   "allocation_usd": 160
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

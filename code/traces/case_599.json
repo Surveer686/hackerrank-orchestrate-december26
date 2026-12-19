@@ -1,0 +1,320 @@
+{
+ "case_id": "case_599",
+ "as_of": "2026-04-09",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_13"
+   },
+   "returned": [
+    "campaign_13"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_599"
+   },
+   "returned": [
+    "scope_1358",
+    "scope_1359"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_13"
+   },
+   "returned": [
+    "ad_162",
+    "ad_163",
+    "ad_58",
+    "ad_59",
+    "ad_60",
+    "ad_61",
+    "ad_62"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1358",
+     "scope_1359"
+    ]
+   },
+   "returned": [
+    "delivery_2342",
+    "delivery_2343",
+    "delivery_2344"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2342",
+    "as_of": "2026-04-09"
+   },
+   "returned": [
+    "outcome-report_4917",
+    "outcome-report_4918"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2342",
+    "metric": "two_channel_publication_failure_rate",
+    "as_of": "2026-04-09"
+   },
+   "returned": [
+    "secondary-report_2356"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2342",
+    "as_of": "2026-04-09"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2343",
+    "as_of": "2026-04-09"
+   },
+   "returned": [
+    "outcome-report_4919",
+    "outcome-report_4920"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2343",
+    "metric": "two_channel_publication_failure_rate",
+    "as_of": "2026-04-09"
+   },
+   "returned": [
+    "secondary-report_2357"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2343",
+    "as_of": "2026-04-09"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2344",
+    "as_of": "2026-04-09"
+   },
+   "returned": [
+    "outcome-report_4921",
+    "outcome-report_4922"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2344",
+    "metric": "two_channel_publication_failure_rate",
+    "as_of": "2026-04-09"
+   },
+   "returned": [
+    "secondary-report_2358"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2344",
+    "as_of": "2026-04-09"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1358",
+    "as_of": "2026-04-09"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1359",
+    "as_of": "2026-04-09"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2342",
+     "delivery_2343",
+     "delivery_2344"
+    ],
+    "as_of": "2026-04-09"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_58",
+   "scope": {
+    "scope_id": "scope_1358"
+   },
+   "spend_usd": 581.98,
+   "qualifying_outcomes": 105,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.54,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "two_channel_publication_failure_rate",
+    "value": 9.68,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    42,
+    434
+   ],
+   "_deliveries": [
+    "delivery_2342"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4918"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2356"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_61",
+   "scope": {
+    "scope_id": "scope_1358"
+   },
+   "spend_usd": 581.98,
+   "qualifying_outcomes": 105,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.54,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "two_channel_publication_failure_rate",
+    "value": 8.2,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    35,
+    427
+   ],
+   "_deliveries": [
+    "delivery_2343"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4920"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2357"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_61",
+   "scope_id": "scope_1358",
+   "funded": 135,
+   "reason": "funded in rank order; scope cap 135",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_58",
+   "scope_id": "scope_1358",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_61",
+     "element": "ad_copy",
+     "proposed_change": "Keep visible the calendar-first text proof and remove the checklist.",
+     "reference": "Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist",
+     "reason": "Placement approval requires the shipped creative to use calendar-first text proof with no checklist.",
+     "source_id": "ad_61"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan funds ad_61 with 135 USD under scope_1358 to serve the cost_per_outcome objective while keeping the two_channel_publication_failure_rate within the 12 percent limit at 8.2 percent. Ad_58 was skipped because the scope cap was already used. The creative recommendation ensures compliance by using calendar-first text proof with no checklist. Evidence of metrics and funding constraints is drawn directly from the placement metrics and plan allocations.",
+   "evidence": [
+    {
+     "source_id": "ad_61",
+     "detail": "ad_copy: Schedule a test post\nOpen on the scheduled post preview\nScheduling checklist"
+    },
+    {
+     "source_id": "scope_1358",
+     "detail": "ad_61 allocated 135 USD"
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_61",
+   "scope": {
+    "scope_id": "scope_1358"
+   },
+   "allocation_usd": 135
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

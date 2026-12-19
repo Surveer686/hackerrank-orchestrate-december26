@@ -1,0 +1,490 @@
+{
+ "case_id": "case_613",
+ "as_of": "2026-02-07",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_24"
+   },
+   "returned": [
+    "campaign_24"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_613"
+   },
+   "returned": [
+    "scope_225",
+    "scope_226"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_24"
+   },
+   "returned": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_225",
+     "scope_226"
+    ]
+   },
+   "returned": [
+    "delivery_672",
+    "delivery_673",
+    "delivery_674"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_672",
+    "as_of": "2026-02-07"
+   },
+   "returned": [
+    "outcome-report_1399",
+    "outcome-report_1400"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_672",
+    "metric": "post_publish_verification_failure_rate",
+    "as_of": "2026-02-07"
+   },
+   "returned": [
+    "secondary-report_767"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_672",
+    "as_of": "2026-02-07"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_673",
+    "as_of": "2026-02-07"
+   },
+   "returned": [
+    "outcome-report_1401",
+    "outcome-report_1402"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_673",
+    "metric": "post_publish_verification_failure_rate",
+    "as_of": "2026-02-07"
+   },
+   "returned": [
+    "secondary-report_768"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_673",
+    "as_of": "2026-02-07"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_674",
+    "as_of": "2026-02-07"
+   },
+   "returned": [
+    "outcome-report_1403",
+    "outcome-report_1404"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_674",
+    "metric": "post_publish_verification_failure_rate",
+    "as_of": "2026-02-07"
+   },
+   "returned": [
+    "secondary-report_769"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_674",
+    "as_of": "2026-02-07"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_225",
+    "as_of": "2026-02-07"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_226",
+    "as_of": "2026-02-07"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_672",
+     "delivery_673",
+     "delivery_674"
+    ],
+    "as_of": "2026-02-07"
+   },
+   "returned": [
+    "ab-test_613"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_113",
+   "scope": {
+    "scope_id": "scope_225"
+   },
+   "spend_usd": 783.37,
+   "qualifying_outcomes": 77,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 10.17,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "post_publish_verification_failure_rate",
+    "value": 8.8,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    77,
+    875
+   ],
+   "_deliveries": [
+    "delivery_672"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1400"
+   ],
+   "_secondary_reports": [
+    "secondary-report_767"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_180",
+   "scope": {
+    "scope_id": "scope_225"
+   },
+   "spend_usd": 783.37,
+   "qualifying_outcomes": 175,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.48,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "post_publish_verification_failure_rate",
+    "value": 9.38,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    84,
+    896
+   ],
+   "_deliveries": [
+    "delivery_673"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1402"
+   ],
+   "_secondary_reports": [
+    "secondary-report_768"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_180",
+   "scope_id": "scope_225",
+   "funded": 145,
+   "reason": "funded in rank order; scope cap 145",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_113",
+   "scope_id": "scope_225",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_613",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "added opening line “Run the required workflow before publishing your first project.”",
+    "The CTA changed from no label to “Learn More”"
+   ],
+   "held_fixed": [
+    "audience eligibility",
+    "platform",
+    "placement",
+    "delivery dates",
+    "media asset",
+    "offer",
+    "original body copy",
+    "total arm spend"
+   ],
+   "finding": "arm_01 (ad_113): $10.17 per outcome (77 outcomes on $783.37); post_publish_verification_failure_rate 8.8% (77/875), meets the <= 10% limit. arm_02 (ad_180): $4.48 per outcome (175 outcomes on $783.37); post_publish_verification_failure_rate 9.38% (84/896), meets the <= 10% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. More than one element differs (or the change must be verified from the creative), so the result compares the full ads rather than crediting a single element.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_113",
+     "deliveries": [
+      "delivery_672"
+     ],
+     "spend_usd": 783.37,
+     "qualifying_outcomes": 77,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 10.17,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "post_publish_verification_failure_rate",
+      "value": 8.8,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_180",
+     "deliveries": [
+      "delivery_673"
+     ],
+     "spend_usd": 783.37,
+     "qualifying_outcomes": 175,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 4.48,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "post_publish_verification_failure_rate",
+      "value": 9.38,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": false,
+   "_change_text": "Added an opening line to the existing ad copy. The CTA changed from no label to “Learn More”.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_113",
+     "deliveries": [
+      "delivery_672"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 783.37,
+      "qualifying_outcomes": 77,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 10.17,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "post_publish_verification_failure_rate",
+       "value": 8.8,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       77,
+       875
+      ],
+      "_deliveries": [
+       "delivery_672"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1400"
+      ],
+      "_secondary_reports": [
+       "secondary-report_767"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_180",
+     "deliveries": [
+      "delivery_673"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 783.37,
+      "qualifying_outcomes": 175,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 4.48,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "post_publish_verification_failure_rate",
+       "value": 9.38,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       84,
+       896
+      ],
+      "_deliveries": [
+       "delivery_673"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1402"
+      ],
+      "_secondary_reports": [
+       "secondary-report_768"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_180",
+     "element": "opening line and CTA",
+     "proposed_change": "Keep both the opening line 'Run the required workflow before publishing your first project.' and the 'Learn More' CTA.",
+     "reference": null,
+     "reason": "Because more than one element changed between ad_113 and ad_180, we cannot claim a single creative edit drove the improvement; both changes must be kept together.",
+     "source_id": "ad_180"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_613",
+     "varied": [
+      "opening line",
+      "CTA"
+     ],
+     "what_changed": "Added an opening line to the existing ad copy and changed the CTA from no label to Learn More."
+    }
+   ],
+   "rationale": "The plan allocates the budget of 145 USD to ad_180 because it achieved 175 outcomes at 4.48 USD per outcome while maintaining a post_publish_verification_failure_rate of 9.38 percent, which is below the 10 percent limit. Unfunded options like ad_113 were skipped because the scope cap was already used and ad_113 had a higher cost per outcome of 10.17 USD. We cannot claim a single creative edit for the improvement since multiple elements varied in ab-test_613. Evidence that would change this plan includes a new controlled test isolating the individual effects of the opening line and the CTA.",
+   "evidence": [
+    {
+     "source_id": "ab-test_613",
+     "detail": "Arm_02 (ad_180) yielded 175 qualifying outcomes at 4.48 USD per outcome and a 9.38 percent failure rate, outperforming arm_01 (ad_113) which yielded 77 qualifying outcomes at 10.17 USD per outcome and an 8.8 percent failure rate."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_180",
+   "scope": {
+    "scope_id": "scope_225"
+   },
+   "allocation_usd": 145
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

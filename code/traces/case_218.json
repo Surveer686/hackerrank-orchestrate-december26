@@ -1,0 +1,316 @@
+{
+ "case_id": "case_218",
+ "as_of": "2026-07-05",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_18"
+   },
+   "returned": [
+    "campaign_18"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_218"
+   },
+   "returned": [
+    "scope_429",
+    "scope_430"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_18"
+   },
+   "returned": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_429",
+     "scope_430"
+    ]
+   },
+   "returned": [
+    "delivery_967",
+    "delivery_968",
+    "delivery_969"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_967",
+    "as_of": "2026-07-05"
+   },
+   "returned": [
+    "outcome-report_1980",
+    "outcome-report_1981"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_967",
+    "metric": "substitution_rate",
+    "as_of": "2026-07-05"
+   },
+   "returned": [
+    "secondary-report_1036"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_967",
+    "as_of": "2026-07-05"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_968",
+    "as_of": "2026-07-05"
+   },
+   "returned": [
+    "outcome-report_1982",
+    "outcome-report_1983"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_968",
+    "metric": "substitution_rate",
+    "as_of": "2026-07-05"
+   },
+   "returned": [
+    "secondary-report_1037"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_968",
+    "as_of": "2026-07-05"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_969",
+    "as_of": "2026-07-05"
+   },
+   "returned": [
+    "outcome-report_1984",
+    "outcome-report_1985"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_969",
+    "metric": "substitution_rate",
+    "as_of": "2026-07-05"
+   },
+   "returned": [
+    "secondary-report_1038"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_969",
+    "as_of": "2026-07-05"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_429",
+    "as_of": "2026-07-05"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_430",
+    "as_of": "2026-07-05"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_967",
+     "delivery_968",
+     "delivery_969"
+    ],
+    "as_of": "2026-07-05"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_81",
+   "scope": {
+    "scope_id": "scope_429"
+   },
+   "spend_usd": 691.2,
+   "qualifying_outcomes": 136,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.08,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "substitution_rate",
+    "value": 10,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    73,
+    730
+   ],
+   "_deliveries": [
+    "delivery_967"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1981"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1036"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_82",
+   "scope": {
+    "scope_id": "scope_429"
+   },
+   "spend_usd": 691.2,
+   "qualifying_outcomes": 96,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 7.2,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "substitution_rate",
+    "value": 8,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    64,
+    800
+   ],
+   "_deliveries": [
+    "delivery_968"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1983"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1037"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_81",
+   "scope_id": "scope_429",
+   "funded": 160,
+   "reason": "funded in rank order; scope cap 160",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_82",
+   "scope_id": "scope_429",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_81",
+     "element": "on_screen_text",
+     "proposed_change": "Keep the on-screen text 'Low prices, every day.' and 'Spend less. Smile more.' to maintain performance.",
+     "reference": "Low prices, every day.",
+     "reason": "ad_81 successfully met the cost per outcome and substitution rate limits.",
+     "source_id": "ad_81"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates 160 USD to ad_81, which achieved a cost per outcome of 5.08 USD and a substitution rate of 10 percent, fully meeting the secondary limit of 10 percent. Ad_82 was unfunded because the scope cap was already used and it had a higher cost per outcome of 7.20 USD. The budget of 160 USD is deployed to ad_81 to maximize fulfilled first grocery orders within the specified constraints. Evidence from the placement metrics confirms that ad_81 satisfies all performance requirements.",
+   "evidence": [
+    {
+     "source_id": "ad_81",
+     "detail": "ad_81 achieved 136 qualifying outcomes with a spend of 691.20 USD, a cost per outcome of 5.08 USD, and a substitution rate of 10 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_81",
+   "scope": {
+    "scope_id": "scope_429"
+   },
+   "allocation_usd": 160
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

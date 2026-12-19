@@ -1,0 +1,439 @@
+{
+ "case_id": "case_516",
+ "as_of": "2026-12-18",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_02"
+   },
+   "returned": [
+    "campaign_02"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_516"
+   },
+   "returned": [
+    "scope_1325",
+    "scope_1326"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_02"
+   },
+   "returned": [
+    "ad_06",
+    "ad_07",
+    "ad_08",
+    "ad_09",
+    "ad_11",
+    "ad_145",
+    "ad_10"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1325",
+     "scope_1326"
+    ]
+   },
+   "returned": [
+    "delivery_2298",
+    "delivery_2299",
+    "delivery_2300"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": [
+     "ad_10"
+    ]
+   },
+   "returned": [
+    "delivery_2024",
+    "delivery_2290",
+    "delivery_722",
+    "delivery_723"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2298",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "outcome-report_4826",
+    "outcome-report_4827"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2298",
+    "metric": "late_gift_fulfillment_rate",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "secondary-report_2317"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2298",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2299",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "outcome-report_4828",
+    "outcome-report_4829"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2299",
+    "metric": "late_gift_fulfillment_rate",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "secondary-report_2318"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2299",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2300",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "outcome-report_4830",
+    "outcome-report_4831"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2300",
+    "metric": "late_gift_fulfillment_rate",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "secondary-report_2319"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2300",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2024",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "outcome-report_4253",
+    "outcome-report_4252"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2024",
+    "metric": "late_gift_fulfillment_rate",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2024",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2290",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "outcome-report_4809",
+    "outcome-report_4810"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2290",
+    "metric": "late_gift_fulfillment_rate",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2290",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_722",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "outcome-report_1046",
+    "outcome-report_1045"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_722",
+    "metric": "late_gift_fulfillment_rate",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_722",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_723",
+    "as_of": "2026-12-18"
+   },
+   "returned": [
+    "outcome-report_1048",
+    "outcome-report_1047"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_723",
+    "metric": "late_gift_fulfillment_rate",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_723",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1325",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1326",
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2298",
+     "delivery_2299",
+     "delivery_2300",
+     "delivery_2024",
+     "delivery_2290",
+     "delivery_722",
+     "delivery_723"
+    ],
+    "as_of": "2026-12-18"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_09",
+   "scope": {
+    "scope_id": "scope_1325"
+   },
+   "spend_usd": 721.8,
+   "qualifying_outcomes": 170,
+   "primary": {
+    "name": "max_confirmed_outcomes",
+    "value": 170,
+    "unit": "count",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "late_gift_fulfillment_rate",
+    "value": 4.17,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 6,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    20,
+    480
+   ],
+   "_deliveries": [
+    "delivery_2298"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4827"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2317"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_11",
+   "scope": {
+    "scope_id": "scope_1325"
+   },
+   "spend_usd": 721.8,
+   "qualifying_outcomes": 170,
+   "primary": {
+    "name": "max_confirmed_outcomes",
+    "value": 170,
+    "unit": "count",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "late_gift_fulfillment_rate",
+    "value": 2.94,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 6,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    15,
+    510
+   ],
+   "_deliveries": [
+    "delivery_2299"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4829"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2318"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_11",
+   "scope_id": "scope_1325",
+   "funded": 125,
+   "reason": "funded in rank order; scope cap 125",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_09",
+   "scope_id": "scope_1325",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_11",
+     "element": "product visualization",
+     "proposed_change": "Keep the AirPods Max 2 headphones nested concentrically in a rainbow of pastel colors against a plain white background visible, and do not let holiday pickup availability lead the ad.",
+     "reference": "Minimalist product presentation",
+     "reason": "Placement approval strictly requires the shipped creative to use AirPods Max 2 creative.",
+     "source_id": "ad_11"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan funds ad_11 with 125 USD under the placement review, as it meets the scope cap and achieves 170 outcomes. Ad_09 was skipped because the scope cap was already used. The late gift fulfillment rate for ad_11 is 2.94 percent, comfortably below the 6 percent secondary limit. Holiday pickup availability should not lead the ad since placement approval requires the AirPods Max 2 creative. New evidence regarding shifted budget caps or fulfillment rates would alter this plan.",
+   "evidence": [
+    {
+     "source_id": "ad_11",
+     "detail": "Ad ad_11 is funded with 125 USD and achieves 170 outcomes with a late gift fulfillment rate of 2.94 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_11",
+   "scope": {
+    "scope_id": "scope_1325"
+   },
+   "allocation_usd": 125
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

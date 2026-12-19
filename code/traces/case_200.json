@@ -1,0 +1,496 @@
+{
+ "case_id": "case_200",
+ "as_of": "2026-07-04",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_18"
+   },
+   "returned": [
+    "campaign_18"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_200"
+   },
+   "returned": [
+    "scope_200",
+    "scope_201"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_18"
+   },
+   "returned": [
+    "ad_170",
+    "ad_220",
+    "ad_221",
+    "ad_81",
+    "ad_82",
+    "ad_83",
+    "ad_84"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_200",
+     "scope_201"
+    ]
+   },
+   "returned": [
+    "delivery_634",
+    "delivery_635",
+    "delivery_636"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_634",
+    "as_of": "2026-07-04"
+   },
+   "returned": [
+    "outcome-report_1323",
+    "outcome-report_1324"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_634",
+    "metric": "substitution_rate",
+    "as_of": "2026-07-04"
+   },
+   "returned": [
+    "secondary-report_727"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_634",
+    "as_of": "2026-07-04"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_635",
+    "as_of": "2026-07-04"
+   },
+   "returned": [
+    "outcome-report_1325",
+    "outcome-report_1326"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_635",
+    "metric": "substitution_rate",
+    "as_of": "2026-07-04"
+   },
+   "returned": [
+    "secondary-report_728"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_635",
+    "as_of": "2026-07-04"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_636",
+    "as_of": "2026-07-04"
+   },
+   "returned": [
+    "outcome-report_1327",
+    "outcome-report_1328"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_636",
+    "metric": "substitution_rate",
+    "as_of": "2026-07-04"
+   },
+   "returned": [
+    "secondary-report_730"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_636",
+    "as_of": "2026-07-04"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_200",
+    "as_of": "2026-07-04"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_201",
+    "as_of": "2026-07-04"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_634",
+     "delivery_635",
+     "delivery_636"
+    ],
+    "as_of": "2026-07-04"
+   },
+   "returned": [
+    "ab-test_200"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_170",
+   "scope": {
+    "scope_id": "scope_200"
+   },
+   "spend_usd": 790.32,
+   "qualifying_outcomes": 132,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.99,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "substitution_rate",
+    "value": null,
+    "unit": "percent",
+    "status": "pending",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": null
+   },
+   "_secondary_counts": [
+    null,
+    null
+   ],
+   "_deliveries": [
+    "delivery_635"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1326"
+   ],
+   "_secondary_reports": [
+    "secondary-report_728"
+   ],
+   "_settles_on": [
+    "2026-07-09"
+   ],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_81",
+   "scope": {
+    "scope_id": "scope_200"
+   },
+   "spend_usd": 790.32,
+   "qualifying_outcomes": 78,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 10.13,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "substitution_rate",
+    "value": 8.85,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    60,
+    678
+   ],
+   "_deliveries": [
+    "delivery_634"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1324"
+   ],
+   "_secondary_reports": [
+    "secondary-report_727"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_170",
+   "scope_id": "scope_200",
+   "funded": 0,
+   "reason": "secondary pending"
+  },
+  {
+   "ad_variant_id": "ad_81",
+   "scope_id": "scope_200",
+   "funded": 160,
+   "reason": "funded in rank order; scope cap 160",
+   "limit_id": null
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_200",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "added opening line “Check grocery delivery for your ZIP code before building a basket.”"
+   ],
+   "held_fixed": [
+    "audience eligibility",
+    "platform",
+    "placement",
+    "delivery dates",
+    "media asset",
+    "offer",
+    "original body copy",
+    "CTA label",
+    "total arm spend"
+   ],
+   "finding": "arm_01 (ad_81): $10.13 per outcome (78 outcomes on $790.32); substitution_rate 8.85% (60/678), meets the <= 10% limit. arm_02 (ad_170): $5.99 per outcome (132 outcomes on $790.32); substitution_rate pending. arm_02 leads on the primary metric but does not meet the secondary limit; arms meeting the secondary limit: arm_01. Pending at the cutoff: arm_02. The comparison isolates this one change, so it can take the credit.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_81",
+     "deliveries": [
+      "delivery_634"
+     ],
+     "spend_usd": 790.32,
+     "qualifying_outcomes": 78,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 10.13,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "substitution_rate",
+      "value": 8.85,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_170",
+     "deliveries": [
+      "delivery_635"
+     ],
+     "spend_usd": 790.32,
+     "qualifying_outcomes": 132,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 5.99,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "substitution_rate",
+      "value": null,
+      "unit": "percent",
+      "status": "pending",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": null
+     }
+    }
+   ],
+   "_isolated": true,
+   "_change_text": "Added an opening line to the existing ad copy.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_81",
+     "deliveries": [
+      "delivery_634"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 790.32,
+      "qualifying_outcomes": 78,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 10.13,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "substitution_rate",
+       "value": 8.85,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       60,
+       678
+      ],
+      "_deliveries": [
+       "delivery_634"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1324"
+      ],
+      "_secondary_reports": [
+       "secondary-report_727"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_170",
+     "deliveries": [
+      "delivery_635"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 790.32,
+      "qualifying_outcomes": 132,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 5.99,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "substitution_rate",
+       "value": null,
+       "unit": "percent",
+       "status": "pending",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": null
+      },
+      "_secondary_counts": [
+       null,
+       null
+      ],
+      "_deliveries": [
+       "delivery_635"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1326"
+      ],
+      "_secondary_reports": [
+       "secondary-report_728"
+      ],
+      "_settles_on": [
+       "2026-07-09"
+      ],
+      "_primary_reason": null
+     }
+    }
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_81",
+     "element": "ad copy",
+     "proposed_change": "Add the opening line 'Check grocery delivery for your ZIP code before building a basket.' as tested in ad_170.",
+     "reference": "Check grocery delivery for your ZIP code before building a basket.",
+     "reason": "Ad_170 includes this opening line and leads on the primary metric with $5.99 per outcome compared to ad_81 at $10.13, but its secondary metric is pending; however, the completed test shows that the comparison isolates this change and ad_81 successfully meets the <= 10% substitution rate limit at 8.85%.",
+     "source_id": "ad_170"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_200",
+     "varied": [
+      "added opening line “Check grocery delivery for your ZIP code before building a basket.”"
+     ],
+     "what_changed": "Arm 01 (ad_81) uses the original copy while arm_02 (ad_170) adds an opening line to the existing ad copy: 'Check grocery delivery for your ZIP code before building a basket.'"
+    }
+   ],
+   "rationale": "The plan allocates the $160 budget to ad_81 because ad_170 has a pending secondary metric, leaving ad_81 as the funded variant meeting the <= 10% substitution rate limit with 8.85%. Unfunded options like ad_170 were skipped because its substitution rate is pending confirmation. The team cannot fully apply the proposed creative edit in Atlanta as a definitive winner yet because ad_170's secondary metric is still pending at the cutoff, though ad_81 successfully meets the limit. Evidence that changes the plan would be the confirmation of ad_170's substitution rate meeting the <= 10% limit.",
+   "evidence": [
+    {
+     "source_id": "ab-test_200",
+     "detail": "arm_01 (ad_81): $10.13 per outcome (78 outcomes on $790.32); substitution_rate 8.85% (60/678), meets the <= 10% limit. arm_02 (ad_170): $5.99 per outcome (132 outcomes on $790.32); substitution_rate pending."
+    },
+    {
+     "source_id": "ad_170",
+     "detail": "Ad copy includes 'Check grocery delivery for your ZIP code before building a basket.\nPlanning dinners for the week? Build your first Amazon Grocery basket and check delivery for your ZIP code.'"
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_81",
+   "scope": {
+    "scope_id": "scope_200"
+   },
+   "allocation_usd": 160
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

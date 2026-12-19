@@ -1,0 +1,258 @@
+{
+ "case_id": "case_609",
+ "as_of": "2026-11-11",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned": [
+    "campaign_30"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_609"
+   },
+   "returned": [
+    "scope_646"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_30"
+   },
+   "returned": [
+    "ad_139",
+    "ad_140",
+    "ad_141",
+    "ad_142",
+    "ad_187",
+    "ad_202",
+    "ad_203"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_646"
+    ]
+   },
+   "returned": [
+    "delivery_1298",
+    "delivery_1299"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1298",
+    "as_of": "2026-11-11"
+   },
+   "returned": [
+    "outcome-report_2729",
+    "outcome-report_2732"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1298",
+    "metric": "workflow_verification_failure_rate",
+    "as_of": "2026-11-11"
+   },
+   "returned": [
+    "secondary-report_1367"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1298",
+    "as_of": "2026-11-11"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1299",
+    "as_of": "2026-11-11"
+   },
+   "returned": [
+    "outcome-report_2730",
+    "outcome-report_2731"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1299",
+    "metric": "workflow_verification_failure_rate",
+    "as_of": "2026-11-11"
+   },
+   "returned": [
+    "secondary-report_1368"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1299",
+    "as_of": "2026-11-11"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_646",
+    "as_of": "2026-11-11"
+   },
+   "returned": [
+    "ad-limit_126"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1298",
+     "delivery_1299"
+    ],
+    "as_of": "2026-11-11"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": 10,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_139",
+   "scope": {
+    "scope_id": "scope_646"
+   },
+   "spend_usd": 106.09,
+   "qualifying_outcomes": null,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": null,
+    "unit": "USD",
+    "status": "pending"
+   },
+   "secondary": {
+    "name": "workflow_verification_failure_rate",
+    "value": 10.53,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    10,
+    95
+   ],
+   "_deliveries": [
+    "delivery_1298"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2732"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1367"
+   ],
+   "_settles_on": [
+    "2026-11-15"
+   ],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_140",
+   "scope": {
+    "scope_id": "scope_646"
+   },
+   "spend_usd": 106.09,
+   "qualifying_outcomes": 12,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 8.84,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "workflow_verification_failure_rate",
+    "value": 9.82,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 12,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    11,
+    112
+   ],
+   "_deliveries": [
+    "delivery_1299"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2731"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1368"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_139",
+   "scope_id": "scope_646",
+   "funded": 0,
+   "reason": "primary pending"
+  },
+  {
+   "ad_variant_id": "ad_140",
+   "scope_id": "scope_646",
+   "funded": 65,
+   "reason": "funded in rank order; scope cap 130, ad limit ad-limit_126 65",
+   "limit_id": "ad-limit_126"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": false,
+  "notes": [],
+  "output": {}
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_140",
+   "scope": {
+    "scope_id": "scope_646"
+   },
+   "allocation_usd": 65
+  }
+ ],
+ "unallocated_budget_usd": 65
+}

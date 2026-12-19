@@ -1,0 +1,494 @@
+{
+ "case_id": "case_294",
+ "as_of": "2026-03-14",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned": [
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_294"
+   },
+   "returned": [
+    "scope_150",
+    "scope_151"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_150",
+     "scope_151"
+    ]
+   },
+   "returned": [
+    "delivery_558",
+    "delivery_559",
+    "delivery_560"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_558",
+    "as_of": "2026-03-14"
+   },
+   "returned": [
+    "outcome-report_1172",
+    "outcome-report_1171"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_558",
+    "metric": "number_transfer_failure_rate",
+    "as_of": "2026-03-14"
+   },
+   "returned": [
+    "secondary-report_648"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_558",
+    "as_of": "2026-03-14"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_559",
+    "as_of": "2026-03-14"
+   },
+   "returned": [
+    "outcome-report_1174",
+    "outcome-report_1173"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_559",
+    "metric": "number_transfer_failure_rate",
+    "as_of": "2026-03-14"
+   },
+   "returned": [
+    "secondary-report_649"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_559",
+    "as_of": "2026-03-14"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_560",
+    "as_of": "2026-03-14"
+   },
+   "returned": [
+    "outcome-report_1176",
+    "outcome-report_1175"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_560",
+    "metric": "number_transfer_failure_rate",
+    "as_of": "2026-03-14"
+   },
+   "returned": [
+    "secondary-report_650"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_560",
+    "as_of": "2026-03-14"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_150",
+    "as_of": "2026-03-14"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_151",
+    "as_of": "2026-03-14"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_558",
+     "delivery_559",
+     "delivery_560"
+    ],
+    "as_of": "2026-03-14"
+   },
+   "returned": [
+    "ab-test_294"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_152",
+   "scope": {
+    "scope_id": "scope_150"
+   },
+   "spend_usd": 621.54,
+   "qualifying_outcomes": 162,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.84,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "number_transfer_failure_rate",
+    "value": 8.66,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    33,
+    381
+   ],
+   "_deliveries": [
+    "delivery_559"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1174"
+   ],
+   "_secondary_reports": [
+    "secondary-report_649"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_28",
+   "scope": {
+    "scope_id": "scope_150"
+   },
+   "spend_usd": 621.54,
+   "qualifying_outcomes": 78,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 7.97,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "number_transfer_failure_rate",
+    "value": 8.57,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    21,
+    245
+   ],
+   "_deliveries": [
+    "delivery_558"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1172"
+   ],
+   "_secondary_reports": [
+    "secondary-report_648"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_152",
+   "scope_id": "scope_150",
+   "funded": 145,
+   "reason": "funded in rank order; scope cap 145",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_28",
+   "scope_id": "scope_150",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_294",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "added opening line “Check all four devices before you start switching your household.”",
+    "The CTA changed from “Shop Now” to “Learn More”"
+   ],
+   "held_fixed": [
+    "audience eligibility",
+    "platform",
+    "placement",
+    "delivery dates",
+    "media asset",
+    "offer",
+    "original body copy",
+    "total arm spend"
+   ],
+   "finding": "arm_01 (ad_28): $7.97 per outcome (78 outcomes on $621.54); number_transfer_failure_rate 8.57% (21/245), meets the <= 10% limit. arm_02 (ad_152): $3.84 per outcome (162 outcomes on $621.54); number_transfer_failure_rate 8.66% (33/381), meets the <= 10% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. More than one element differs (or the change must be verified from the creative), so the result compares the full ads rather than crediting a single element.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_28",
+     "deliveries": [
+      "delivery_558"
+     ],
+     "spend_usd": 621.54,
+     "qualifying_outcomes": 78,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 7.97,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "number_transfer_failure_rate",
+      "value": 8.57,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_152",
+     "deliveries": [
+      "delivery_559"
+     ],
+     "spend_usd": 621.54,
+     "qualifying_outcomes": 162,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 3.84,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "number_transfer_failure_rate",
+      "value": 8.66,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": false,
+   "_change_text": "Added an opening line to the existing ad copy. The CTA changed from “Shop Now” to “Learn More”.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_28",
+     "deliveries": [
+      "delivery_558"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 621.54,
+      "qualifying_outcomes": 78,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 7.97,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "number_transfer_failure_rate",
+       "value": 8.57,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       21,
+       245
+      ],
+      "_deliveries": [
+       "delivery_558"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1172"
+      ],
+      "_secondary_reports": [
+       "secondary-report_648"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_152",
+     "deliveries": [
+      "delivery_559"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 621.54,
+      "qualifying_outcomes": 162,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 3.84,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "number_transfer_failure_rate",
+       "value": 8.66,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       33,
+       381
+      ],
+      "_deliveries": [
+       "delivery_559"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1174"
+      ],
+      "_secondary_reports": [
+       "secondary-report_649"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_152",
+     "element": "copy and cta",
+     "proposed_change": "Keep the opening line 'Check all four devices before you start switching your household.' and CTA 'Learn More' as they appear in ad_152.",
+     "reference": "Check all four devices before you start switching your household.",
+     "reason": "Ad_152 achieved a lower cost per outcome ($3.84 vs $7.97) while maintaining the secondary transfer failure rate limit.",
+     "source_id": "ad_152"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_294",
+     "varied": [
+      "added opening line “Check all four devices before you start switching your household.”",
+      "The CTA changed from “Shop Now” to “Learn More”"
+     ],
+     "what_changed": "More than one element differs, so the account team cannot credit a single creative edit for the improvement; the comparison is between ad_28 and ad_152."
+    }
+   ],
+   "rationale": "The plan allocates $145 to ad_152, which achieved 162 qualifying outcomes at a cost of $3.84 per outcome, successfully meeting the cost_per_outcome objective while keeping the number_transfer_failure_rate at 8.66%, well below the 10% secondary limit. Ad_28 was skipped as it is part of the same scope cap and had a higher cost per outcome of $7.97. Because the completed test changed multiple elements (adding an opening line and changing the CTA), we cannot credit a single edit. Evidence showing a primary metric regression or a secondary failure rate exceeding 10% would change the plan.",
+   "evidence": [
+    {
+     "source_id": "ad_152",
+     "detail": "Achieved $3.84 per outcome with 162 outcomes and a transfer failure rate of 8.66%."
+    },
+    {
+     "source_id": "ad_28",
+     "detail": "Achieved $7.97 per outcome with 78 outcomes and a transfer failure rate of 8.57%."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_152",
+   "scope": {
+    "scope_id": "scope_150"
+   },
+   "allocation_usd": 145
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

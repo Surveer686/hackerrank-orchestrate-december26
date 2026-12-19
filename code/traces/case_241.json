@@ -1,0 +1,534 @@
+{
+ "case_id": "case_241",
+ "as_of": "2026-02-20",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_05"
+   },
+   "returned": [
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_241"
+   },
+   "returned": [
+    "scope_1186",
+    "scope_1187"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_05"
+   },
+   "returned": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1186",
+     "scope_1187"
+    ]
+   },
+   "returned": [
+    "delivery_2107",
+    "delivery_2108",
+    "delivery_2109"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2107",
+    "as_of": "2026-02-20"
+   },
+   "returned": [
+    "outcome-report_4426",
+    "outcome-report_5254"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2107",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-02-20"
+   },
+   "returned": [
+    "secondary-report_2155"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2107",
+    "as_of": "2026-02-20"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2108",
+    "as_of": "2026-02-20"
+   },
+   "returned": [
+    "outcome-report_4428",
+    "outcome-report_5255"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2108",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-02-20"
+   },
+   "returned": [
+    "secondary-report_2156"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2108",
+    "as_of": "2026-02-20"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2109",
+    "as_of": "2026-02-20"
+   },
+   "returned": [
+    "outcome-report_4430",
+    "outcome-report_4431"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2109",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-02-20"
+   },
+   "returned": [
+    "secondary-report_2157"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2109",
+    "as_of": "2026-02-20"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1186",
+    "as_of": "2026-02-20"
+   },
+   "returned": [
+    "ad-limit_880",
+    "ad-limit_879"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1187",
+    "as_of": "2026-02-20"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2107",
+     "delivery_2108",
+     "delivery_2109"
+    ],
+    "as_of": "2026-02-20"
+   },
+   "returned": [
+    "ab-test_241"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_210",
+   "scope": {
+    "scope_id": "scope_1186"
+   },
+   "spend_usd": 558.46,
+   "qualifying_outcomes": 92,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 6.07,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "value": 5.88,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    17,
+    289
+   ],
+   "_deliveries": [
+    "delivery_2108"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5255"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2156"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_211",
+   "scope": {
+    "scope_id": "scope_1186"
+   },
+   "spend_usd": 558.46,
+   "qualifying_outcomes": 68,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 8.21,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "value": 5.56,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    20,
+    360
+   ],
+   "_deliveries": [
+    "delivery_2107"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5254"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2155"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_210",
+   "scope_id": "scope_1186",
+   "funded": 140,
+   "reason": "funded in rank order; scope cap 140, ad limit ad-limit_880 140",
+   "limit_id": "ad-limit_880"
+  },
+  {
+   "ad_variant_id": "ad_211",
+   "scope_id": "scope_1186",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_241",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "The planned comparison changed the presentation",
+    "The handoff confirms a different advertised PDF edition and destination"
+   ],
+   "held_fixed": [
+    "eligible randomized audience",
+    "placement",
+    "delivery dates",
+    "qualifying cohort"
+   ],
+   "finding": "arm_01 (ad_211): $8.21 per outcome (68 outcomes on $558.46); failed_guide_delivery_rate 5.56% (20/360), meets the <= 8% limit. arm_02 (ad_210): $6.07 per outcome (92 outcomes on $558.46); failed_guide_delivery_rate 5.88% (17/289), meets the <= 8% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. More than one element differs (or the change must be verified from the creative), so the result compares the full ads rather than crediting a single element.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_211",
+     "deliveries": [
+      "delivery_2107"
+     ],
+     "spend_usd": 558.46,
+     "qualifying_outcomes": 68,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 8.21,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "failed_guide_delivery_rate",
+      "value": 5.56,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 8,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_210",
+     "deliveries": [
+      "delivery_2108"
+     ],
+     "spend_usd": 558.46,
+     "qualifying_outcomes": 92,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 6.07,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "failed_guide_delivery_rate",
+      "value": 5.88,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 8,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": false,
+   "_change_text": "The planned comparison changed the presentation. The handoff confirms a different advertised PDF edition and destination.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_211",
+     "deliveries": [
+      "delivery_2107"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 558.46,
+      "qualifying_outcomes": 68,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 8.21,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "failed_guide_delivery_rate",
+       "value": 5.56,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 8,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       20,
+       360
+      ],
+      "_deliveries": [
+       "delivery_2107"
+      ],
+      "_outcome_reports": [
+       "outcome-report_5254"
+      ],
+      "_secondary_reports": [
+       "secondary-report_2155"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_210",
+     "deliveries": [
+      "delivery_2108"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 558.46,
+      "qualifying_outcomes": 92,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 6.07,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "failed_guide_delivery_rate",
+       "value": 5.88,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 8,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       17,
+       289
+      ],
+      "_deliveries": [
+       "delivery_2108"
+      ],
+      "_outcome_reports": [
+       "outcome-report_5255"
+      ],
+      "_secondary_reports": [
+       "secondary-report_2156"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  },
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_210 copy line",
+    "ad_210 with the edited copy line"
+   ],
+   "varied": [
+    "copy line"
+   ],
+   "held_fixed": [
+    "United States audience",
+    "placement",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and failed guide delivery rate stays at or below 8% once both arms settle; otherwise keep the current copy line.",
+   "_base": [
+    "ad_210",
+    "scope_1186"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_210",
+     "element": "headline",
+     "proposed_change": "Keep the headline text reading A faster way to tame API sprawl and build on ad_210 which outperformed ad_211.",
+     "reference": "A faster way to tame API sprawl",
+     "reason": "ad_210 achieved a lower cost per outcome of $6.07 compared to ad_211's $8.21.",
+     "source_id": "ad_210"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_210 copy line",
+     "ad_210 with the edited copy line"
+    ],
+    "varied": [
+     "copy line"
+    ],
+    "held_fixed": [
+     "United States audience",
+     "placement",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and failed guide delivery rate stays at or below 8% once both arms settle; otherwise keep the current copy line."
+   },
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_241",
+     "varied": [
+      "The planned comparison changed the presentation",
+      "The handoff confirms a different advertised PDF edition and destination"
+     ],
+     "what_changed": "More than one element differs between ad_210 and ad_211, comparing the full ads rather than crediting a single element. arm_01 (ad_211) scored $8.21 per outcome with 5.56% failed guide delivery rate, while arm_02 (ad_210) scored $6.07 per outcome with 5.88% failed guide delivery rate."
+    }
+   ],
+   "rationale": "The plan allocates the $140 budget to ad_210 because it achieved a lower cost per outcome of $6.07 compared to ad_211's $8.21, while both met the secondary limit of a failed guide delivery rate <= 8%. Ad_211 was skipped as the scope cap was already used. The proposed A/B test evaluates a copy line edit while keeping the United States audience, placement, CTA, offer, delivery dates, and spend per arm fixed. Evidence that would change the plan includes a shift in primary metric performance or failure to meet the secondary limit.",
+   "evidence": [
+    {
+     "source_id": "ad_210",
+     "detail": "ad_210 achieved $6.07 per outcome with 92 qualifying outcomes on $558.46 spend and 5.88% failed guide delivery rate."
+    },
+    {
+     "source_id": "ad_211",
+     "detail": "ad_211 achieved $8.21 per outcome with 68 qualifying outcomes on $558.46 spend and 5.56% failed guide delivery rate."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_210",
+   "scope": {
+    "scope_id": "scope_1186"
+   },
+   "allocation_usd": 140
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

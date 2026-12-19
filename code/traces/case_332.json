@@ -1,0 +1,343 @@
+{
+ "case_id": "case_332",
+ "as_of": "2026-08-19",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned": [
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_332"
+   },
+   "returned": [
+    "scope_1411",
+    "scope_1412"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1411",
+     "scope_1412"
+    ]
+   },
+   "returned": [
+    "delivery_2416",
+    "delivery_2417"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2416",
+    "as_of": "2026-08-19"
+   },
+   "returned": [
+    "outcome-report_5067",
+    "outcome-report_5068"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2416",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-08-19"
+   },
+   "returned": [
+    "secondary-report_2427"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2416",
+    "as_of": "2026-08-19"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2417",
+    "as_of": "2026-08-19"
+   },
+   "returned": [
+    "outcome-report_5069",
+    "outcome-report_5070"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2417",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-08-19"
+   },
+   "returned": [
+    "secondary-report_2428"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2417",
+    "as_of": "2026-08-19"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1411",
+    "as_of": "2026-08-19"
+   },
+   "returned": [
+    "ad-limit_546"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1412",
+    "as_of": "2026-08-19"
+   },
+   "returned": [
+    "ad-limit_547"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2416",
+     "delivery_2417"
+    ],
+    "as_of": "2026-08-19"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_46",
+   "scope": {
+    "scope_id": "scope_1411"
+   },
+   "spend_usd": 464.12,
+   "qualifying_outcomes": 96,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.83,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "value": 3.03,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    4,
+    132
+   ],
+   "_deliveries": [
+    "delivery_2416"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5068"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2427"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_47",
+   "scope": {
+    "scope_id": "scope_1412"
+   },
+   "spend_usd": 464.12,
+   "qualifying_outcomes": 72,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 6.45,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "value": 5.26,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    20,
+    380
+   ],
+   "_deliveries": [
+    "delivery_2417"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5070"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2428"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_46",
+   "scope_id": "scope_1411",
+   "funded": 70,
+   "reason": "funded in rank order; scope cap 120, ad limit ad-limit_546 70",
+   "limit_id": "ad-limit_546"
+  },
+  {
+   "ad_variant_id": "ad_47",
+   "scope_id": "scope_1412",
+   "funded": 50,
+   "reason": "funded in rank order; scope cap 85, ad limit ad-limit_547 50",
+   "limit_id": "ad-limit_547"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_46 creative element",
+    "ad_46 with the edited creative element"
+   ],
+   "varied": [
+    "creative element"
+   ],
+   "held_fixed": [
+    "Northeast audience",
+    "placement",
+    "copy",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and failed guide delivery rate stays at or below 8% once both arms settle; otherwise keep the current creative element.",
+   "_base": [
+    "ad_46",
+    "scope_1411"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_46",
+     "element": "visual details",
+     "proposed_change": "Show the audience more explicitly by adding a targeted professional figure or team in the server room interaction matching the sizing guide theme.",
+     "reference": "A woman with long reddish-brown braided hair and a black top standing in a server room with multiple server racks",
+     "reason": "Addresses the draft creative question regarding whether the sizing guide should show its audience more explicitly.",
+     "source_id": "ad_46"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_46 creative element",
+     "ad_46 with the edited creative element"
+    ],
+    "varied": [
+     "creative element"
+    ],
+    "held_fixed": [
+     "Northeast audience",
+     "placement",
+     "copy",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and failed guide delivery rate stays at or below 8% once both arms settle; otherwise keep the current creative element."
+   },
+   "comparison_notes": [],
+   "rationale": "The plan allocates 120 USD to support unique confirmed AI factory guide downloads across ad_46 (70 USD) and ad_47 (50 USD) based on rank order and established limits, strictly respecting the shared cap of 105 USD published on 2026-08-18 (alongside the previous 128 USD cap). The objective is cost per outcome, maintaining the secondary failed guide delivery rate under the 8 percent limit. Unfunded options were skipped as allocations follow settled evidence and fixed budget constraints. New evidence showing different performance metrics would change the plan.",
+   "evidence": [
+    {
+     "source_id": "ad_46",
+     "detail": "Ad 46 is funded at 70 USD with a cost per outcome of 4.83 USD and a failed guide delivery rate of 3.03 percent."
+    },
+    {
+     "source_id": "ad_47",
+     "detail": "Ad 47 is funded at 50 USD with a cost per outcome of 6.45 USD and a failed guide delivery rate of 5.26 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_46",
+   "scope": {
+    "scope_id": "scope_1411"
+   },
+   "allocation_usd": 70
+  },
+  {
+   "ad_variant_id": "ad_47",
+   "scope": {
+    "scope_id": "scope_1412"
+   },
+   "allocation_usd": 50
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

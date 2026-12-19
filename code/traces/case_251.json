@@ -1,0 +1,492 @@
+{
+ "case_id": "case_251",
+ "as_of": "2026-05-08",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_27"
+   },
+   "returned": [
+    "campaign_27"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_251"
+   },
+   "returned": [
+    "scope_235",
+    "scope_236"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_27"
+   },
+   "returned": [
+    "ad_127",
+    "ad_128",
+    "ad_129",
+    "ad_130",
+    "ad_183",
+    "ad_208",
+    "ad_209"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_235",
+     "scope_236"
+    ]
+   },
+   "returned": [
+    "delivery_687",
+    "delivery_688",
+    "delivery_689"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_687",
+    "as_of": "2026-05-08"
+   },
+   "returned": [
+    "outcome-report_1429",
+    "outcome-report_1430"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_687",
+    "metric": "featured_bar_substitution_rate",
+    "as_of": "2026-05-08"
+   },
+   "returned": [
+    "secondary-report_784"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_687",
+    "as_of": "2026-05-08"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_688",
+    "as_of": "2026-05-08"
+   },
+   "returned": [
+    "outcome-report_1431",
+    "outcome-report_1432"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_688",
+    "metric": "featured_bar_substitution_rate",
+    "as_of": "2026-05-08"
+   },
+   "returned": [
+    "secondary-report_785"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_688",
+    "as_of": "2026-05-08"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_689",
+    "as_of": "2026-05-08"
+   },
+   "returned": [
+    "outcome-report_1433",
+    "outcome-report_1434"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_689",
+    "metric": "featured_bar_substitution_rate",
+    "as_of": "2026-05-08"
+   },
+   "returned": [
+    "secondary-report_786"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_689",
+    "as_of": "2026-05-08"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_235",
+    "as_of": "2026-05-08"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_236",
+    "as_of": "2026-05-08"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_687",
+     "delivery_688",
+     "delivery_689"
+    ],
+    "as_of": "2026-05-08"
+   },
+   "returned": [
+    "ab-test_251"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_127",
+   "scope": {
+    "scope_id": "scope_235"
+   },
+   "spend_usd": 596.4,
+   "qualifying_outcomes": 98,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 6.09,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "featured_bar_substitution_rate",
+    "value": 8.79,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    40,
+    455
+   ],
+   "_deliveries": [
+    "delivery_687"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1430"
+   ],
+   "_secondary_reports": [
+    "secondary-report_784"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_183",
+   "scope": {
+    "scope_id": "scope_235"
+   },
+   "spend_usd": 596.4,
+   "qualifying_outcomes": 161,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.7,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "featured_bar_substitution_rate",
+    "value": 8.77,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    35,
+    399
+   ],
+   "_deliveries": [
+    "delivery_688"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1432"
+   ],
+   "_secondary_reports": [
+    "secondary-report_785"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_183",
+   "scope_id": "scope_235",
+   "funded": 160,
+   "reason": "funded in rank order; scope cap 160",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_127",
+   "scope_id": "scope_235",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_251",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "added opening line “Look for the Affogato Creme Bar in your retailer’s current stock.”"
+   ],
+   "held_fixed": [
+    "audience eligibility",
+    "platform",
+    "placement",
+    "delivery dates",
+    "media asset",
+    "offer",
+    "original body copy",
+    "CTA label",
+    "total arm spend"
+   ],
+   "finding": "arm_01 (ad_127): $6.09 per outcome (98 outcomes on $596.4); featured_bar_substitution_rate 8.79% (40/455), meets the <= 10% limit. arm_02 (ad_183): $3.7 per outcome (161 outcomes on $596.4); featured_bar_substitution_rate 8.77% (35/399), meets the <= 10% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. The comparison isolates this one change, so it can take the credit.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_127",
+     "deliveries": [
+      "delivery_687"
+     ],
+     "spend_usd": 596.4,
+     "qualifying_outcomes": 98,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 6.09,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "featured_bar_substitution_rate",
+      "value": 8.79,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_183",
+     "deliveries": [
+      "delivery_688"
+     ],
+     "spend_usd": 596.4,
+     "qualifying_outcomes": 161,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 3.7,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "featured_bar_substitution_rate",
+      "value": 8.77,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": true,
+   "_change_text": "Added an opening line to the existing ad copy.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_127",
+     "deliveries": [
+      "delivery_687"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 596.4,
+      "qualifying_outcomes": 98,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 6.09,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "featured_bar_substitution_rate",
+       "value": 8.79,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       40,
+       455
+      ],
+      "_deliveries": [
+       "delivery_687"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1430"
+      ],
+      "_secondary_reports": [
+       "secondary-report_784"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_183",
+     "deliveries": [
+      "delivery_688"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 596.4,
+      "qualifying_outcomes": 161,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 3.7,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "featured_bar_substitution_rate",
+       "value": 8.77,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       35,
+       399
+      ],
+      "_deliveries": [
+       "delivery_688"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1432"
+      ],
+      "_secondary_reports": [
+       "secondary-report_785"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_183",
+     "element": "ad copy",
+     "proposed_change": "Keep the opening line \"Look for the Affogato Creme Bar in your retailer’s current stock.\" as established in arm_02.",
+     "reference": "Look for the Affogato Creme Bar in your retailer’s current stock.",
+     "reason": "Ad_183 achieved a lower cost per retained order of 3.7 USD compared to 6.09 USD for ad_127, while keeping the substitution rate at 8.77%, which satisfies the <= 10% limit.",
+     "source_id": "ad_183"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_251",
+     "varied": [
+      "added opening line ‘Look for the Affogato Creme Bar in your retailer’s current stock.’"
+     ],
+     "what_changed": "Added an opening line to the existing ad copy."
+    }
+   ],
+   "rationale": "The plan allocates 160 USD to ad_183 because it delivered a superior cost per outcome of 3.7 USD compared to 6.09 USD for ad_127. Both variants successfully met the secondary limit by maintaining substitution rates below the 10 percent threshold. The team can apply the proposed creative edit as the completed A/B test confirms its effectiveness and isolates this specific change. Unfunded options like ad_127 were skipped because the scope cap of 160 USD was already used by the winning rank order. New evidence showing a shift in costs or substitution rates would change the plan.",
+   "evidence": [
+    {
+     "source_id": "ad_183",
+     "detail": "ad_183 achieved 161 outcomes at a cost of 3.7 USD per outcome and a substitution rate of 8.77%."
+    },
+    {
+     "source_id": "ad_127",
+     "detail": "ad_127 achieved 98 outcomes at a cost of 6.09 USD per outcome and a substitution rate of 8.79%."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_183",
+   "scope": {
+    "scope_id": "scope_235"
+   },
+   "allocation_usd": 160
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

@@ -1,0 +1,383 @@
+{
+ "case_id": "case_212",
+ "as_of": "2026-06-18",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned": [
+    "campaign_26"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_212"
+   },
+   "returned": [
+    "scope_772",
+    "scope_773"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_26"
+   },
+   "returned": [
+    "ad_123",
+    "ad_124",
+    "ad_125",
+    "ad_126",
+    "ad_182"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_772",
+     "scope_773"
+    ]
+   },
+   "returned": [
+    "delivery_1496",
+    "delivery_1497",
+    "delivery_1498"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1496",
+    "as_of": "2026-06-18"
+   },
+   "returned": [
+    "outcome-report_3146",
+    "outcome-report_3152",
+    "outcome-report_3147"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1496",
+    "metric": "coastal_collection_return_rate",
+    "as_of": "2026-06-18"
+   },
+   "returned": [
+    "secondary-report_1565"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1496",
+    "as_of": "2026-06-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1497",
+    "as_of": "2026-06-18"
+   },
+   "returned": [
+    "outcome-report_3148",
+    "outcome-report_3149"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1497",
+    "metric": "coastal_collection_return_rate",
+    "as_of": "2026-06-18"
+   },
+   "returned": [
+    "secondary-report_1566"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1497",
+    "as_of": "2026-06-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1498",
+    "as_of": "2026-06-18"
+   },
+   "returned": [
+    "outcome-report_3150",
+    "outcome-report_3151"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1498",
+    "metric": "coastal_collection_return_rate",
+    "as_of": "2026-06-18"
+   },
+   "returned": [
+    "secondary-report_1567"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1498",
+    "as_of": "2026-06-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_772",
+    "as_of": "2026-06-18"
+   },
+   "returned": [
+    "ad-limit_217",
+    "ad-limit_216"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_773",
+    "as_of": "2026-06-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1496",
+     "delivery_1497",
+     "delivery_1498"
+    ],
+    "as_of": "2026-06-18"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_123",
+   "scope": {
+    "scope_id": "scope_772"
+   },
+   "spend_usd": 1233.76,
+   "qualifying_outcomes": 176,
+   "primary": {
+    "name": "net_value",
+    "value": 6158.24,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "coastal_collection_return_rate",
+    "value": 6.25,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    66,
+    1056
+   ],
+   "_deliveries": [
+    "delivery_1497"
+   ],
+   "_outcome_reports": [
+    "outcome-report_3149"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1566"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_124",
+   "scope": {
+    "scope_id": "scope_772"
+   },
+   "spend_usd": 1233.76,
+   "qualifying_outcomes": 110,
+   "primary": {
+    "name": "net_value",
+    "value": 3386.24,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "coastal_collection_return_rate",
+    "value": 5.56,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    42,
+    756
+   ],
+   "_deliveries": [
+    "delivery_1496"
+   ],
+   "_outcome_reports": [
+    "outcome-report_3147"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1565"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_124",
+   "scope": {
+    "scope_id": "scope_773"
+   },
+   "spend_usd": 1310.87,
+   "qualifying_outcomes": 77,
+   "primary": {
+    "name": "net_value",
+    "value": 1923.13,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "coastal_collection_return_rate",
+    "value": 4.55,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    33,
+    726
+   ],
+   "_deliveries": [
+    "delivery_1498"
+   ],
+   "_outcome_reports": [
+    "outcome-report_3151"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1567"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_123",
+   "scope_id": "scope_772",
+   "funded": 77,
+   "reason": "funded in rank order; scope cap 77, ad limit ad-limit_217 77",
+   "limit_id": "ad-limit_217"
+  },
+  {
+   "ad_variant_id": "ad_124",
+   "scope_id": "scope_772",
+   "funded": 0,
+   "reason": "scope cap already used"
+  },
+  {
+   "ad_variant_id": "ad_124",
+   "scope_id": "scope_773",
+   "funded": 35,
+   "reason": "funded in rank order; scope cap 35",
+   "limit_id": null
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_123",
+     "element": "Visuals and copy",
+     "proposed_change": "Keep the split-screen layout showing the young man wearing blue Bose Sport Open Earbuds and the headline 'Flex a cool hue'.",
+     "reference": "Young man with brown hair wearing blue Bose Sport Open Earbuds",
+     "reason": "Ad 123 delivered the highest net value of $6158.24 with a return rate of 6.25%, meeting the secondary limit.",
+     "source_id": "ad_123"
+    },
+    {
+     "ad_variant_id": "ad_124",
+     "element": "Video and copy",
+     "proposed_change": "Keep the female model dancing in light blue QuietComfort Headphones against a blue background with the text 'Soak up epic sound'.",
+     "reference": "A female model wearing light blue headphones and a denim jacket dances in front of a blue background.",
+     "reason": "Ad 124 successfully generated net contribution in scope_773 ($1923.13) with a return rate of 4.55%.",
+     "source_id": "ad_124"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates $77 to ad_123 in scope_772 and $35 to ad_124 in scope_773, totaling $112 out of the $155 budget based on settled performance and available market room. Ad 123 achieved a net value of $6158.24 with a 6.25% return rate, while ad_124 achieved $1923.13 in scope_773 with a 4.55% return rate, both safely under the 8% return rate limit. Unfunded options and the remaining unallocated budget of $43 were skipped due to scope caps and delivery-level constraints. New evidence regarding net contribution or return rates would be required to alter these funding decisions.",
+   "evidence": [
+    {
+     "source_id": "ad_123",
+     "detail": "Ad 123 generated $6158.24 net value with a 6.25% return rate in scope_772."
+    },
+    {
+     "source_id": "ad_124",
+     "detail": "Ad 124 generated $1923.13 net value with a 4.55% return rate in scope_773."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_123",
+   "scope": {
+    "scope_id": "scope_772"
+   },
+   "allocation_usd": 77
+  },
+  {
+   "ad_variant_id": "ad_124",
+   "scope": {
+    "scope_id": "scope_773"
+   },
+   "allocation_usd": 35
+  }
+ ],
+ "unallocated_budget_usd": 43
+}

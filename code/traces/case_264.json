@@ -1,0 +1,345 @@
+{
+ "case_id": "case_264",
+ "as_of": "2026-02-18",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_05"
+   },
+   "returned": [
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_264"
+   },
+   "returned": [
+    "scope_1400",
+    "scope_1401"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_05"
+   },
+   "returned": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1400",
+     "scope_1401"
+    ]
+   },
+   "returned": [
+    "delivery_2400",
+    "delivery_2401"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2400",
+    "as_of": "2026-02-18"
+   },
+   "returned": [
+    "outcome-report_5035",
+    "outcome-report_5036"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2400",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-02-18"
+   },
+   "returned": [
+    "secondary-report_2411"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2400",
+    "as_of": "2026-02-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2401",
+    "as_of": "2026-02-18"
+   },
+   "returned": [
+    "outcome-report_5037",
+    "outcome-report_5038"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2401",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-02-18"
+   },
+   "returned": [
+    "secondary-report_2412"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2401",
+    "as_of": "2026-02-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1400",
+    "as_of": "2026-02-18"
+   },
+   "returned": [
+    "ad-limit_526"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1401",
+    "as_of": "2026-02-18"
+   },
+   "returned": [
+    "ad-limit_527"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2400",
+     "delivery_2401"
+    ],
+    "as_of": "2026-02-18"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_24",
+   "scope": {
+    "scope_id": "scope_1400"
+   },
+   "spend_usd": 336.12,
+   "qualifying_outcomes": 60,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.6,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "value": 4.6,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    12,
+    261
+   ],
+   "_deliveries": [
+    "delivery_2400"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5036"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2411"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_25",
+   "scope": {
+    "scope_id": "scope_1401"
+   },
+   "spend_usd": 336.12,
+   "qualifying_outcomes": 42,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 8,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "value": 5.68,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    15,
+    264
+   ],
+   "_deliveries": [
+    "delivery_2401"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5038"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2412"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_24",
+   "scope_id": "scope_1400",
+   "funded": 80,
+   "reason": "funded in rank order; scope cap 115, ad limit ad-limit_526 80",
+   "limit_id": "ad-limit_526"
+  },
+  {
+   "ad_variant_id": "ad_25",
+   "scope_id": "scope_1401",
+   "funded": 60,
+   "reason": "funded in rank order; scope cap 140, ad limit ad-limit_527 60",
+   "limit_id": "ad-limit_527"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_24 creative element",
+    "ad_24 with the edited creative element"
+   ],
+   "varied": [
+    "creative element"
+   ],
+   "held_fixed": [
+    "United States audience",
+    "placement",
+    "copy",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and failed guide delivery rate stays at or below 8% once both arms settle; otherwise keep the current creative element.",
+   "_base": [
+    "ad_24",
+    "scope_1400"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_24",
+     "element": "creative element",
+     "proposed_change": "Incorporate finance-specific examples into the visual guide cover and headlines to make the right guide easier to recognize.",
+     "reference": "A faster way to tame API sprawl.",
+     "reason": "The draft creative question explores if finance-specific examples make the right guide easier to recognize, building on the success of ad_25 which targets financial services.",
+     "source_id": "ad_24"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_24 creative element",
+     "ad_24 with the edited creative element"
+    ],
+    "varied": [
+     "creative element"
+    ],
+    "held_fixed": [
+     "United States audience",
+     "placement",
+     "copy",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and failed guide delivery rate stays at or below 8% once both arms settle; otherwise keep the current creative element."
+   },
+   "comparison_notes": [],
+   "rationale": "The plan allocates $140 total, with $80 to ad_24 and $60 to ad_25, supporting unique intended PDF downloads while maintaining the failed guide delivery rate below the 8% secondary limit. Unfunded options were skipped as allocations are fixed by settled evidence based on rank order and budget caps. The proposed test evaluates whether adding finance-specific examples to ad_24 improves performance while keeping the secondary metric within limits. Evidence showing changes in cost per outcome and failed guide delivery rate for each arm would change the plan.",
+   "evidence": [
+    {
+     "source_id": "ad_24",
+     "detail": "Ad 24 has a cost per outcome of 5.6 USD and a failed guide delivery rate of 4.6 percent."
+    },
+    {
+     "source_id": "ad_25",
+     "detail": "Ad 25 has a cost per outcome of 8 USD and a failed guide delivery rate of 5.68 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_24",
+   "scope": {
+    "scope_id": "scope_1400"
+   },
+   "allocation_usd": 80
+  },
+  {
+   "ad_variant_id": "ad_25",
+   "scope": {
+    "scope_id": "scope_1401"
+   },
+   "allocation_usd": 60
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

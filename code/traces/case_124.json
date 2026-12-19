@@ -1,0 +1,370 @@
+{
+ "case_id": "case_124",
+ "as_of": "2026-02-04",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_24"
+   },
+   "returned": [
+    "campaign_24"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_124"
+   },
+   "returned": [
+    "scope_381",
+    "scope_382"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_24"
+   },
+   "returned": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_381",
+     "scope_382"
+    ]
+   },
+   "returned": [
+    "delivery_893",
+    "delivery_894",
+    "delivery_895"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_893",
+    "as_of": "2026-02-04"
+   },
+   "returned": [
+    "outcome-report_1809",
+    "outcome-report_1813"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_893",
+    "metric": "post_publish_verification_failure_rate",
+    "as_of": "2026-02-04"
+   },
+   "returned": [
+    "secondary-report_962"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_893",
+    "as_of": "2026-02-04"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_894",
+    "as_of": "2026-02-04"
+   },
+   "returned": [
+    "outcome-report_1810",
+    "outcome-report_1811"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_894",
+    "metric": "post_publish_verification_failure_rate",
+    "as_of": "2026-02-04"
+   },
+   "returned": [
+    "secondary-report_963"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_894",
+    "as_of": "2026-02-04"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_895",
+    "as_of": "2026-02-04"
+   },
+   "returned": [
+    "outcome-report_1814",
+    "outcome-report_1815"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_895",
+    "metric": "post_publish_verification_failure_rate",
+    "as_of": "2026-02-04"
+   },
+   "returned": [
+    "secondary-report_964"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_895",
+    "as_of": "2026-02-04"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_381",
+    "as_of": "2026-02-04"
+   },
+   "returned": [
+    "ad-limit_83"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_382",
+    "as_of": "2026-02-04"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_893",
+     "delivery_894",
+     "delivery_895"
+    ],
+    "as_of": "2026-02-04"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_113",
+   "scope": {
+    "scope_id": "scope_381"
+   },
+   "spend_usd": 383.05,
+   "qualifying_outcomes": 0,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": null,
+    "unit": "USD",
+    "status": "unavailable"
+   },
+   "secondary": {
+    "name": "post_publish_verification_failure_rate",
+    "value": 7.41,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    48,
+    648
+   ],
+   "_deliveries": [
+    "delivery_893"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1813"
+   ],
+   "_secondary_reports": [
+    "secondary-report_962"
+   ],
+   "_settles_on": [],
+   "_primary_reason": "zero confirmed outcomes (cost per outcome undefined)",
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_114",
+   "scope": {
+    "scope_id": "scope_381"
+   },
+   "spend_usd": 454.85,
+   "qualifying_outcomes": 50,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 9.1,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "post_publish_verification_failure_rate",
+    "value": 7.48,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    40,
+    535
+   ],
+   "_deliveries": [
+    "delivery_894"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1811"
+   ],
+   "_secondary_reports": [
+    "secondary-report_963"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_113",
+   "scope_id": "scope_381",
+   "funded": 0,
+   "reason": "primary unavailable (zero confirmed outcomes (cost per outcome undefined))"
+  },
+  {
+   "ad_variant_id": "ad_114",
+   "scope_id": "scope_381",
+   "funded": 72,
+   "reason": "funded in rank order; scope cap 145, ad limit ad-limit_83 72",
+   "limit_id": "ad-limit_83"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_114 creative element",
+    "ad_114 with the edited creative element"
+   ],
+   "varied": [
+    "creative element"
+   ],
+   "held_fixed": [
+    "Northeast audience",
+    "placement",
+    "copy",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and post publish verification failure rate stays at or below 10% once both arms settle; otherwise keep the current creative element.",
+   "_base": [
+    "ad_114",
+    "scope_381"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [
+   "fixed reference time for the 15.0s video of ad_114: '06:00-12:00' -> '00:06-00:12'",
+   "fixed proposed_change time for the 15.0s video of ad_114: 'Edit the video to showcase the dashboard interface earlier by moving the 06:00-12:00 segment to start right after the opening hook.' -> 'Edit the video to showcase the dashboard interface earlier by moving the 00:06-00:12 segment to start right after the opening hook.'"
+  ],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_114",
+     "element": "video scene",
+     "proposed_change": "Edit the video to showcase the dashboard interface earlier by moving the 06:00-12:00 segment to start right after the opening hook.",
+     "reference": "06:00-12:00",
+     "reason": "The dashboard display highlights the actual product solution clearly, which helps drive the primary metric of cost per outcome.",
+     "source_id": "ad_114"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_114 creative element",
+     "ad_114 with the edited creative element"
+    ],
+    "varied": [
+     "creative element"
+    ],
+    "held_fixed": [
+     "Northeast audience",
+     "placement",
+     "copy",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and post publish verification failure rate stays at or below 10% once both arms settle; otherwise keep the current creative element."
+   },
+   "comparison_notes": [],
+   "rationale": "The plan allocates 72 USD to ad_114 to optimize cost per verified first published working project while keeping the post-publish verification failure rate below the 10% limit. Ad_113 is not funded because its primary outcome count is zero, rendering cost per outcome undefined. We do not recommend a follow-up creative test for ad_113 since its current cohort has a settled count of zero outcomes. Evidence showing a shift in engagement or improved outcome rates would change the plan.",
+   "evidence": [
+    {
+     "source_id": "ad_114",
+     "detail": "ad_114 achieved 50 qualifying outcomes at a cost per outcome of 9.1 USD and a post publish verification failure rate of 7.48 percent."
+    },
+    {
+     "source_id": "ad_113",
+     "detail": "ad_113 recorded zero confirmed outcomes and an undefined primary metric status with a verification failure rate of 7.41 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_114",
+   "scope": {
+    "scope_id": "scope_381"
+   },
+   "allocation_usd": 72
+  }
+ ],
+ "unallocated_budget_usd": 73
+}

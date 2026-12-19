@@ -1,0 +1,534 @@
+{
+ "case_id": "case_523",
+ "as_of": "2026-11-17",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_19"
+   },
+   "returned": [
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_523"
+   },
+   "returned": [
+    "scope_1439",
+    "scope_1440"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_19"
+   },
+   "returned": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_89",
+    "ad_90",
+    "ad_88",
+    "ad_91"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1439",
+     "scope_1440"
+    ]
+   },
+   "returned": [
+    "delivery_2447",
+    "delivery_2448"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": [
+     "ad_88",
+     "ad_91"
+    ]
+   },
+   "returned": [
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2447",
+    "as_of": "2026-11-17"
+   },
+   "returned": [
+    "outcome-report_5129",
+    "outcome-report_5130"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2447",
+    "metric": "first_order_delivery_failure_rate",
+    "as_of": "2026-11-17"
+   },
+   "returned": [
+    "secondary-report_2458"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2447",
+    "as_of": "2026-11-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2448",
+    "as_of": "2026-11-17"
+   },
+   "returned": [
+    "outcome-report_5131",
+    "outcome-report_5132"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2448",
+    "metric": "first_order_delivery_failure_rate",
+    "as_of": "2026-11-17"
+   },
+   "returned": [
+    "secondary-report_2459"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2448",
+    "as_of": "2026-11-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1984",
+    "as_of": "2026-11-17"
+   },
+   "returned": [
+    "outcome-report_4169",
+    "outcome-report_4170"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1984",
+    "metric": "first_order_delivery_failure_rate",
+    "as_of": "2026-11-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1984",
+    "as_of": "2026-11-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2187",
+    "as_of": "2026-11-17"
+   },
+   "returned": [
+    "outcome-report_4595",
+    "outcome-report_4594"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2187",
+    "metric": "first_order_delivery_failure_rate",
+    "as_of": "2026-11-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2187",
+    "as_of": "2026-11-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_734",
+    "as_of": "2026-11-17"
+   },
+   "returned": [
+    "outcome-report_1070",
+    "outcome-report_1069"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_734",
+    "metric": "first_order_delivery_failure_rate",
+    "as_of": "2026-11-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_734",
+    "as_of": "2026-11-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_735",
+    "as_of": "2026-11-17"
+   },
+   "returned": [
+    "outcome-report_1072",
+    "outcome-report_1071"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_735",
+    "metric": "first_order_delivery_failure_rate",
+    "as_of": "2026-11-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_735",
+    "as_of": "2026-11-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_736",
+    "as_of": "2026-11-17"
+   },
+   "returned": [
+    "outcome-report_1074",
+    "outcome-report_1073"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_736",
+    "metric": "first_order_delivery_failure_rate",
+    "as_of": "2026-11-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_736",
+    "as_of": "2026-11-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_737",
+    "as_of": "2026-11-17"
+   },
+   "returned": [
+    "outcome-report_1076",
+    "outcome-report_1075"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_737",
+    "metric": "first_order_delivery_failure_rate",
+    "as_of": "2026-11-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_737",
+    "as_of": "2026-11-17"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1439",
+    "as_of": "2026-11-17"
+   },
+   "returned": [
+    "ad-limit_602"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1440",
+    "as_of": "2026-11-17"
+   },
+   "returned": [
+    "ad-limit_603"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2447",
+     "delivery_2448",
+     "delivery_1984",
+     "delivery_2187",
+     "delivery_734",
+     "delivery_735",
+     "delivery_736",
+     "delivery_737"
+    ],
+    "as_of": "2026-11-17"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_85",
+   "scope": {
+    "scope_id": "scope_1439"
+   },
+   "spend_usd": 591.4,
+   "qualifying_outcomes": 270,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 2.19,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_order_delivery_failure_rate",
+    "value": 7.97,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    140,
+    1757
+   ],
+   "_deliveries": [
+    "delivery_2447"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5130"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2458"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_86",
+   "scope": {
+    "scope_id": "scope_1440"
+   },
+   "spend_usd": 591.4,
+   "qualifying_outcomes": 210,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 2.82,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_order_delivery_failure_rate",
+    "value": 7.79,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    60,
+    770
+   ],
+   "_deliveries": [
+    "delivery_2448"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5132"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2459"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_85",
+   "scope_id": "scope_1439",
+   "funded": 70,
+   "reason": "funded in rank order; scope cap 120, ad limit ad-limit_602 70",
+   "limit_id": "ad-limit_602"
+  },
+  {
+   "ad_variant_id": "ad_86",
+   "scope_id": "scope_1440",
+   "funded": 50,
+   "reason": "funded in rank order; scope cap 120, ad limit ad-limit_603 50",
+   "limit_id": "ad-limit_603"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_85 creative element",
+    "ad_85 with the edited creative element"
+   ],
+   "varied": [
+    "creative element"
+   ],
+   "held_fixed": [
+    "Hyderabad audience",
+    "placement",
+    "copy",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and first order delivery failure rate stays at or below 10% once both arms settle; otherwise keep the current creative element.",
+   "_base": [
+    "ad_85",
+    "scope_1439"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_85",
+     "element": "ad_copy",
+     "proposed_change": "Incorporate explicit PIN-code eligibility wording to answer the draft question 'would stating PIN-code eligibility reduce mismatched clicks?'",
+     "reference": "New to Flipkart? Check the first-order offer in the app and shop styles that can be delivered to your PIN code.",
+     "reason": "Addresses the draft creative question regarding PIN-code eligibility to potentially reduce mismatched clicks while maintaining alignment with the successful first-order offer structure.",
+     "source_id": "ad_85"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_85 creative element",
+     "ad_85 with the edited creative element"
+    ],
+    "varied": [
+     "creative element"
+    ],
+    "held_fixed": [
+     "Hyderabad audience",
+     "placement",
+     "copy",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and first order delivery failure rate stays at or below 10% once both arms settle; otherwise keep the current creative element."
+   },
+   "comparison_notes": [],
+   "rationale": "The client has 120 USD left, matching the 120 USD allocated total across ad_85 (70 USD) and ad_86 (50 USD) to support first paid delivered eligible app orders. The plan serves the cost_per_outcome objective while respecting the 10% secondary limit for first_order_delivery_failure_rate, where ad_85 achieved 7.97% and ad_86 achieved 7.79%. Unfunded options were skipped as allocations are determined by settled evidence and fixed budget caps. The proposed test addresses whether stating PIN-code eligibility reduces mismatched clicks. Evidence of changes in shared caps, such as the 105 USD cap effective on 2026-11-16, guides overall planning limits.",
+   "evidence": [
+    {
+     "source_id": "ad_85",
+     "detail": "ad_85 is allocated 70 USD out of the remaining budget and achieves a cost per outcome of 2.19 USD with a 7.97% delivery failure rate."
+    },
+    {
+     "source_id": "ad_86",
+     "detail": "ad_86 is allocated 50 USD and achieves a cost per outcome of 2.82 USD with a 7.79% delivery failure rate."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_85",
+   "scope": {
+    "scope_id": "scope_1439"
+   },
+   "allocation_usd": 70
+  },
+  {
+   "ad_variant_id": "ad_86",
+   "scope": {
+    "scope_id": "scope_1440"
+   },
+   "allocation_usd": 50
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

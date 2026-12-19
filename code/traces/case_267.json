@@ -1,0 +1,315 @@
+{
+ "case_id": "case_267",
+ "as_of": "2026-08-21",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned": [
+    "campaign_10"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_267"
+   },
+   "returned": [
+    "scope_1194",
+    "scope_1195"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_10"
+   },
+   "returned": [
+    "ad_157",
+    "ad_158",
+    "ad_46",
+    "ad_47",
+    "ad_48",
+    "ad_49"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1194",
+     "scope_1195"
+    ]
+   },
+   "returned": [
+    "delivery_2119",
+    "delivery_2120",
+    "delivery_2121"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2119",
+    "as_of": "2026-08-21"
+   },
+   "returned": [
+    "outcome-report_4450",
+    "outcome-report_4451"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2119",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-08-21"
+   },
+   "returned": [
+    "secondary-report_2167"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2119",
+    "as_of": "2026-08-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2120",
+    "as_of": "2026-08-21"
+   },
+   "returned": [
+    "outcome-report_4452",
+    "outcome-report_4453"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2120",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-08-21"
+   },
+   "returned": [
+    "secondary-report_2168"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2120",
+    "as_of": "2026-08-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2121",
+    "as_of": "2026-08-21"
+   },
+   "returned": [
+    "outcome-report_4454",
+    "outcome-report_4455"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2121",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-08-21"
+   },
+   "returned": [
+    "secondary-report_2169"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2121",
+    "as_of": "2026-08-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1194",
+    "as_of": "2026-08-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1195",
+    "as_of": "2026-08-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2119",
+     "delivery_2120",
+     "delivery_2121"
+    ],
+    "as_of": "2026-08-21"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_46",
+   "scope": {
+    "scope_id": "scope_1194"
+   },
+   "spend_usd": 174.39,
+   "qualifying_outcomes": 45,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.88,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "value": 5,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    9,
+    180
+   ],
+   "_deliveries": [
+    "delivery_2119"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4451"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2167"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_47",
+   "scope": {
+    "scope_id": "scope_1194"
+   },
+   "spend_usd": 174.39,
+   "qualifying_outcomes": 45,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.88,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "value": 6.12,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    9,
+    147
+   ],
+   "_deliveries": [
+    "delivery_2120"
+   ],
+   "_outcome_reports": [
+    "outcome-report_4453"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2168"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_46",
+   "scope_id": "scope_1194",
+   "funded": 120,
+   "reason": "funded in rank order; scope cap 120",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_47",
+   "scope_id": "scope_1194",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_46",
+     "element": "visual and message",
+     "proposed_change": "Keep the woman interacting with the server rack in the server room visible, and include the cost and capacity sizing guide message explicitly.",
+     "reference": "A woman with long reddish-brown braided hair and a black top standing in a server room with multiple server racks touching a textured beige server unit with an NVIDIA logo visible on the side handle.",
+     "reason": "Ad 46 is funded under the placement review with a spend of 174.39 USD and a cost per outcome of 3.88 USD, meeting the secondary limit of 5 percent failed guide delivery rate against the 8 percent limit. Placement approval requires the shipped creative to use the cost and capacity sizing guide message.",
+     "source_id": "ad_46"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates 120 USD to ad_46 under scope_1194 based on rank order and scope cap, while ad_47 is skipped because the scope cap is already used. Ad_46 achieved 45 qualifying outcomes at a cost per outcome of 3.88 USD and a failed guide delivery rate of 5 percent, successfully meeting the secondary limit of 8 percent. The creative recommendation keeps the core visual of ad_46 visible and adds the required cost and capacity sizing guide message to meet placement approval rules. No alternative ads or unallocated budgets were used since the cap and allocations are fixed.",
+   "evidence": [
+    {
+     "source_id": "ad_46",
+     "detail": "Spent 174.39 USD with 45 qualifying outcomes, achieving a cost per outcome of 3.88 USD and a failed guide delivery rate of 5 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_46",
+   "scope": {
+    "scope_id": "scope_1194"
+   },
+   "allocation_usd": 120
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

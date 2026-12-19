@@ -1,0 +1,426 @@
+{
+ "case_id": "case_465",
+ "as_of": "2026-11-04",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_08"
+   },
+   "returned": [
+    "campaign_08"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_465"
+   },
+   "returned": [
+    "scope_1431",
+    "scope_1432"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_08"
+   },
+   "returned": [
+    "ad_154",
+    "ad_155",
+    "ad_214",
+    "ad_215",
+    "ad_37",
+    "ad_38",
+    "ad_39",
+    "ad_40"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1431",
+     "scope_1432"
+    ]
+   },
+   "returned": [
+    "delivery_2438",
+    "delivery_2439",
+    "delivery_2440"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2438",
+    "as_of": "2026-11-04"
+   },
+   "returned": [
+    "outcome-report_5112",
+    "outcome-report_5111"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2438",
+    "metric": "invalid_estimate_rate",
+    "as_of": "2026-11-04"
+   },
+   "returned": [
+    "secondary-report_2449"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2438",
+    "as_of": "2026-11-04"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2439",
+    "as_of": "2026-11-04"
+   },
+   "returned": [
+    "outcome-report_5114",
+    "outcome-report_5113"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2439",
+    "metric": "invalid_estimate_rate",
+    "as_of": "2026-11-04"
+   },
+   "returned": [
+    "secondary-report_2450"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2439",
+    "as_of": "2026-11-04"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2440",
+    "as_of": "2026-11-04"
+   },
+   "returned": [
+    "outcome-report_5116",
+    "outcome-report_5115"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2440",
+    "metric": "invalid_estimate_rate",
+    "as_of": "2026-11-04"
+   },
+   "returned": [
+    "secondary-report_2451"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2440",
+    "as_of": "2026-11-04"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1431",
+    "as_of": "2026-11-04"
+   },
+   "returned": [
+    "ad-limit_586"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1432",
+    "as_of": "2026-11-04"
+   },
+   "returned": [
+    "ad-limit_587"
+   ]
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2438",
+     "delivery_2439",
+     "delivery_2440"
+    ],
+    "as_of": "2026-11-04"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_154",
+   "scope": {
+    "scope_id": "scope_1431"
+   },
+   "spend_usd": 1336.8,
+   "qualifying_outcomes": 270,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.95,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_estimate_rate",
+    "value": 13.4,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": false
+   },
+   "_secondary_counts": [
+    117,
+    873
+   ],
+   "_deliveries": [
+    "delivery_2440"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5116"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2451"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_37",
+   "scope": {
+    "scope_id": "scope_1431"
+   },
+   "spend_usd": 1336.8,
+   "qualifying_outcomes": 190,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 7.04,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_estimate_rate",
+    "value": 6.25,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    40,
+    640
+   ],
+   "_deliveries": [
+    "delivery_2438"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5112"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2449"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_38",
+   "scope": {
+    "scope_id": "scope_1432"
+   },
+   "spend_usd": 1336.8,
+   "qualifying_outcomes": 120,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 11.14,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_estimate_rate",
+    "value": 5.59,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    72,
+    1288
+   ],
+   "_deliveries": [
+    "delivery_2439"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5114"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2450"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_154",
+   "scope_id": "scope_1431",
+   "funded": 0,
+   "reason": "secondary 13.4% misses the <= 8% limit"
+  },
+  {
+   "ad_variant_id": "ad_37",
+   "scope_id": "scope_1431",
+   "funded": 57,
+   "reason": "funded in rank order; scope cap 155, ad limit ad-limit_586 57",
+   "limit_id": "ad-limit_586"
+  },
+  {
+   "ad_variant_id": "ad_38",
+   "scope_id": "scope_1432",
+   "funded": 88,
+   "reason": "funded in rank order; no scope cap, ad limit ad-limit_587 88",
+   "limit_id": "ad-limit_587"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_38 creative element",
+    "ad_38 with the edited creative element"
+   ],
+   "varied": [
+    "creative element"
+   ],
+   "held_fixed": [
+    "New York audience",
+    "placement",
+    "copy",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and invalid estimate rate stays at or below 8% once both arms settle; otherwise keep the current creative element.",
+   "_base": [
+    "ad_38",
+    "scope_1432"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_38",
+     "element": "creative element",
+     "proposed_change": "Add an explicit model check step or graphic detail to avoid low-quality starts.",
+     "reference": "Product: Two views of a modern smartphone model in white/silver finish, positioned side by side with the back-facing device slightly overlapping the front-facing device.",
+     "reason": "Draft creative question tests whether a more explicit model check avoids low-quality starts without violating the secondary limit.",
+     "source_id": "ad_38"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_38 creative element",
+     "ad_38 with the edited creative element"
+    ],
+    "varied": [
+     "creative element"
+    ],
+    "held_fixed": [
+     "New York audience",
+     "placement",
+     "copy",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and invalid estimate rate stays at or below 8% once both arms settle; otherwise keep the current creative element."
+   },
+   "comparison_notes": [],
+   "rationale": "The plan allocates $155 across the two approved markets with $57 to ad_37 and $88 to ad_38 based on settled evidence and allocation rules, leaving $10 unallocated. Ad_154 is unfunded because its invalid estimate rate of 13.4% misses the <= 8% limit. The proposed test is awaiting approval and should not affect today's spend allocations. Evidence supporting these decisions comes from the confirmed performance metrics and limits in the plan.",
+   "evidence": [
+    {
+     "source_id": "ad_37",
+     "detail": "Allocated $57 with cost per outcome of 7.04 USD and invalid estimate rate of 6.25 percent meeting the <= 8% limit."
+    },
+    {
+     "source_id": "ad_38",
+     "detail": "Allocated $88 with cost per outcome of 11.14 USD and invalid estimate rate of 5.59 percent meeting the <= 8% limit."
+    },
+    {
+     "source_id": "ad_154",
+     "detail": "Funded 0 because secondary metric invalid estimate rate of 13.4 percent misses the <= 8% limit."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_37",
+   "scope": {
+    "scope_id": "scope_1431"
+   },
+   "allocation_usd": 57
+  },
+  {
+   "ad_variant_id": "ad_38",
+   "scope": {
+    "scope_id": "scope_1432"
+   },
+   "allocation_usd": 88
+  }
+ ],
+ "unallocated_budget_usd": 10
+}

@@ -1,0 +1,542 @@
+{
+ "case_id": "case_126",
+ "as_of": "2026-02-06",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_24"
+   },
+   "returned": [
+    "campaign_24"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_126"
+   },
+   "returned": [
+    "scope_1120",
+    "scope_1121"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_24"
+   },
+   "returned": [
+    "ad_113",
+    "ad_114",
+    "ad_115",
+    "ad_116",
+    "ad_179",
+    "ad_180",
+    "ad_198",
+    "ad_199"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1120",
+     "scope_1121"
+    ]
+   },
+   "returned": [
+    "delivery_2015",
+    "delivery_2016",
+    "delivery_2017"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2015",
+    "as_of": "2026-02-06"
+   },
+   "returned": [
+    "outcome-report_4233",
+    "outcome-report_5230"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2015",
+    "metric": "post_publish_verification_failure_rate",
+    "as_of": "2026-02-06"
+   },
+   "returned": [
+    "secondary-report_2077"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2015",
+    "as_of": "2026-02-06"
+   },
+   "returned": [
+    "video-segment_546",
+    "video-segment_547",
+    "video-segment_548"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2016",
+    "as_of": "2026-02-06"
+   },
+   "returned": [
+    "outcome-report_4235",
+    "outcome-report_5231"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2016",
+    "metric": "post_publish_verification_failure_rate",
+    "as_of": "2026-02-06"
+   },
+   "returned": [
+    "secondary-report_2078"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2016",
+    "as_of": "2026-02-06"
+   },
+   "returned": [
+    "video-segment_543",
+    "video-segment_544",
+    "video-segment_545"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2017",
+    "as_of": "2026-02-06"
+   },
+   "returned": [
+    "outcome-report_4237",
+    "outcome-report_4238"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2017",
+    "metric": "post_publish_verification_failure_rate",
+    "as_of": "2026-02-06"
+   },
+   "returned": [
+    "secondary-report_2079"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2017",
+    "as_of": "2026-02-06"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1120",
+    "as_of": "2026-02-06"
+   },
+   "returned": [
+    "ad-limit_808",
+    "ad-limit_807"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1121",
+    "as_of": "2026-02-06"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2015",
+     "delivery_2016",
+     "delivery_2017"
+    ],
+    "as_of": "2026-02-06"
+   },
+   "returned": [
+    "ab-test_126"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_198",
+   "scope": {
+    "scope_id": "scope_1120"
+   },
+   "spend_usd": 801.9,
+   "qualifying_outcomes": 39,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 20.56,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "post_publish_verification_failure_rate",
+    "value": 7.35,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    45,
+    612
+   ],
+   "_deliveries": [
+    "delivery_2016"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5231"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2078"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_199",
+   "scope": {
+    "scope_id": "scope_1120"
+   },
+   "spend_usd": 801.9,
+   "qualifying_outcomes": 53,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 15.13,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "post_publish_verification_failure_rate",
+    "value": 6.45,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    36,
+    558
+   ],
+   "_deliveries": [
+    "delivery_2015"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5230"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2077"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_199",
+   "scope_id": "scope_1120",
+   "funded": 145,
+   "reason": "funded in rank order; scope cap 145, ad limit ad-limit_807 145",
+   "limit_id": "ad-limit_807"
+  },
+  {
+   "ad_variant_id": "ad_198",
+   "scope_id": "scope_1120",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_126",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "The planned comparison changed the presentation"
+   ],
+   "held_fixed": [
+    "eligible randomized audience",
+    "placement",
+    "delivery dates",
+    "qualifying cohort",
+    "Offer",
+    "destination"
+   ],
+   "finding": "arm_01 (ad_198): $20.56 per outcome (39 outcomes on $801.9); post_publish_verification_failure_rate 7.35% (45/612), meets the <= 10% limit. arm_02 (ad_199): $15.13 per outcome (53 outcomes on $801.9); post_publish_verification_failure_rate 6.45% (36/558), meets the <= 10% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. More than one element differs (or the change must be verified from the creative), so the result compares the full ads rather than crediting a single element.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_198",
+     "deliveries": [
+      "delivery_2016"
+     ],
+     "spend_usd": 801.9,
+     "qualifying_outcomes": 39,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 20.56,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "post_publish_verification_failure_rate",
+      "value": 7.35,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_199",
+     "deliveries": [
+      "delivery_2015"
+     ],
+     "spend_usd": 801.9,
+     "qualifying_outcomes": 53,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 15.13,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "post_publish_verification_failure_rate",
+      "value": 6.45,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": false,
+   "_change_text": "The planned comparison changed the presentation.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_198",
+     "deliveries": [
+      "delivery_2016"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 801.9,
+      "qualifying_outcomes": 39,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 20.56,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "post_publish_verification_failure_rate",
+       "value": 7.35,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       45,
+       612
+      ],
+      "_deliveries": [
+       "delivery_2016"
+      ],
+      "_outcome_reports": [
+       "outcome-report_5231"
+      ],
+      "_secondary_reports": [
+       "secondary-report_2078"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_199",
+     "deliveries": [
+      "delivery_2015"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 801.9,
+      "qualifying_outcomes": 53,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 15.13,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "post_publish_verification_failure_rate",
+       "value": 6.45,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       36,
+       558
+      ],
+      "_deliveries": [
+       "delivery_2015"
+      ],
+      "_outcome_reports": [
+       "outcome-report_5230"
+      ],
+      "_secondary_reports": [
+       "secondary-report_2077"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  },
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_199 copy line",
+    "ad_199 with the edited copy line"
+   ],
+   "varied": [
+    "copy line"
+   ],
+   "held_fixed": [
+    "Northeast audience",
+    "placement",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and post publish verification failure rate stays at or below 10% once both arms settle; otherwise keep the current copy line.",
+   "_base": [
+    "ad_199",
+    "scope_1120"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_199",
+     "element": "video window",
+     "proposed_change": "Use the high retention window to reinforce the dashboard view showing weekly shifts.",
+     "reference": "00:03.7–00:05.2",
+     "reason": "This segment shows strong retention and engagement, supporting the objective of driving first-time builders to publish.",
+     "source_id": "video-segment_548"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_199 copy line",
+     "ad_199 with the edited copy line"
+    ],
+    "varied": [
+     "copy line"
+    ],
+    "held_fixed": [
+     "Northeast audience",
+     "placement",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and post publish verification failure rate stays at or below 10% once both arms settle; otherwise keep the current copy line."
+   },
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_126",
+     "varied": [
+      "The planned comparison changed the presentation"
+     ],
+     "what_changed": "The planned comparison changed the presentation."
+    }
+   ],
+   "rationale": "The plan allocates $145 to ad_199 based on settled evidence where ad_199 achieved $15.13 per outcome with a 6.45% post publish verification failure rate, successfully meeting the secondary limit of <= 10%. Ad_198 was unfunded due to a higher cost per outcome of $20.56 and because the scope cap was already used. Unfunded options were skipped to adhere strictly to the settled budget split. Evidence showing a lower cost per outcome and successful secondary metric performance for ad_199 would change this allocation.",
+   "evidence": [
+    {
+     "source_id": "video-segment_548",
+     "detail": "Window 00:03.7–00:05.2 achieved 88.7 retention_pct and 52 cta_clicks."
+    },
+    {
+     "source_id": "video-segment_545",
+     "detail": "Window 00:09.10–00:11.5 achieved 88.7 retention_pct and 90 cta_clicks."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_199",
+   "scope": {
+    "scope_id": "scope_1120"
+   },
+   "allocation_usd": 145
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

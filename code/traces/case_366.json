@@ -1,0 +1,367 @@
+{
+ "case_id": "case_366",
+ "as_of": "2026-03-11",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned": [
+    "campaign_06"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_366"
+   },
+   "returned": [
+    "scope_517",
+    "scope_518"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_06"
+   },
+   "returned": [
+    "ad_151",
+    "ad_152",
+    "ad_196",
+    "ad_197",
+    "ad_28",
+    "ad_29",
+    "ad_30",
+    "ad_31"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_517",
+     "scope_518"
+    ]
+   },
+   "returned": [
+    "delivery_1101",
+    "delivery_1102",
+    "delivery_1103"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1101",
+    "as_of": "2026-03-11"
+   },
+   "returned": [
+    "outcome-report_2291",
+    "outcome-report_2288"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1101",
+    "metric": "number_transfer_failure_rate",
+    "as_of": "2026-03-11"
+   },
+   "returned": [
+    "secondary-report_1170"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1101",
+    "as_of": "2026-03-11"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1102",
+    "as_of": "2026-03-11"
+   },
+   "returned": [
+    "outcome-report_2290",
+    "outcome-report_2289"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1102",
+    "metric": "number_transfer_failure_rate",
+    "as_of": "2026-03-11"
+   },
+   "returned": [
+    "secondary-report_1171"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1102",
+    "as_of": "2026-03-11"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1103",
+    "as_of": "2026-03-11"
+   },
+   "returned": [
+    "outcome-report_2294",
+    "outcome-report_2293"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1103",
+    "metric": "number_transfer_failure_rate",
+    "as_of": "2026-03-11"
+   },
+   "returned": [
+    "secondary-report_1172"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1103",
+    "as_of": "2026-03-11"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_517",
+    "as_of": "2026-03-11"
+   },
+   "returned": [
+    "ad-limit_106"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_518",
+    "as_of": "2026-03-11"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1101",
+     "delivery_1102",
+     "delivery_1103"
+    ],
+    "as_of": "2026-03-11"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_28",
+   "scope": {
+    "scope_id": "scope_517"
+   },
+   "spend_usd": 518.6,
+   "qualifying_outcomes": null,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": null,
+    "unit": "USD",
+    "status": "pending"
+   },
+   "secondary": {
+    "name": "number_transfer_failure_rate",
+    "value": 7.87,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    50,
+    635
+   ],
+   "_deliveries": [
+    "delivery_1101"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2291"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1170"
+   ],
+   "_settles_on": [
+    "2026-03-16"
+   ],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_29",
+   "scope": {
+    "scope_id": "scope_517"
+   },
+   "spend_usd": 615.8,
+   "qualifying_outcomes": 60,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 10.26,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "number_transfer_failure_rate",
+    "value": 7.55,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    40,
+    530
+   ],
+   "_deliveries": [
+    "delivery_1102"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2290"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1171"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_28",
+   "scope_id": "scope_517",
+   "funded": 0,
+   "reason": "primary pending"
+  },
+  {
+   "ad_variant_id": "ad_29",
+   "scope_id": "scope_517",
+   "funded": 72,
+   "reason": "funded in rank order; no scope cap, ad limit ad-limit_106 72",
+   "limit_id": "ad-limit_106"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_29 copy line",
+    "ad_29 with the edited copy line"
+   ],
+   "varied": [
+    "copy line"
+   ],
+   "held_fixed": [
+    "Dallas–Fort Worth audience",
+    "placement",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and number transfer failure rate stays at or below 10% once both arms settle; otherwise keep the current copy line.",
+   "_base": [
+    "ad_29",
+    "scope_517"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_29",
+     "element": "copy line",
+     "proposed_change": "Test an edited copy line focusing on phone compatibility and smooth transfers.",
+     "reference": "Same phones. New plan.",
+     "reason": "Ad_29 successfully generated 60 qualifying outcomes at a cost per outcome of 10.26 USD while keeping the transfer failure rate at 7.55%, providing a strong baseline for copy optimization.",
+     "source_id": "ad_29"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_29 copy line",
+     "ad_29 with the edited copy line"
+    ],
+    "varied": [
+     "copy line"
+    ],
+    "held_fixed": [
+     "Dallas–Fort Worth audience",
+     "placement",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and number transfer failure rate stays at or below 10% once both arms settle; otherwise keep the current copy line."
+   },
+   "comparison_notes": [],
+   "rationale": "The plan allocates 72 USD to ad_29 to optimize cost per outcome, which achieved 10.26 USD per qualifying outcome with a 7.55% number transfer failure rate well below the 10% limit. Ad_28 remains unfunded because its primary metric status is pending with null qualifying outcomes despite 518.6 USD in spend. We propose testing an edited copy line for ad_29 while holding the audience, placement, CTA, offer, delivery dates, and spend per arm fixed. The decision rule ensures we only switch if the primary metric improves and the secondary limit of 10% is respected. Settled outcome data and transfer failure confirmations would guide future scaling decisions.",
+   "evidence": [
+    {
+     "source_id": "ad_29",
+     "detail": "ad_29 achieved 60 qualifying outcomes at a cost of 10.26 USD per outcome and a number transfer failure rate of 7.55%."
+    },
+    {
+     "source_id": "ad_28",
+     "detail": "ad_28 has a spend of 518.6 USD with pending primary outcomes and a number transfer failure rate of 7.87%."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_29",
+   "scope": {
+    "scope_id": "scope_517"
+   },
+   "allocation_usd": 72
+  }
+ ],
+ "unallocated_budget_usd": 73
+}

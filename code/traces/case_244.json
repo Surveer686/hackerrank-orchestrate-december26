@@ -1,0 +1,490 @@
+{
+ "case_id": "case_244",
+ "as_of": "2026-02-21",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_05"
+   },
+   "returned": [
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_244"
+   },
+   "returned": [
+    "scope_146",
+    "scope_147"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_05"
+   },
+   "returned": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_146",
+     "scope_147"
+    ]
+   },
+   "returned": [
+    "delivery_552",
+    "delivery_553",
+    "delivery_554"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_552",
+    "as_of": "2026-02-21"
+   },
+   "returned": [
+    "outcome-report_1159",
+    "outcome-report_1160"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_552",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-02-21"
+   },
+   "returned": [
+    "secondary-report_642"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_552",
+    "as_of": "2026-02-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_553",
+    "as_of": "2026-02-21"
+   },
+   "returned": [
+    "outcome-report_1161",
+    "outcome-report_1162"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_553",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-02-21"
+   },
+   "returned": [
+    "secondary-report_643"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_553",
+    "as_of": "2026-02-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_554",
+    "as_of": "2026-02-21"
+   },
+   "returned": [
+    "outcome-report_1163",
+    "outcome-report_1164"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_554",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-02-21"
+   },
+   "returned": [
+    "secondary-report_644"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_554",
+    "as_of": "2026-02-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_146",
+    "as_of": "2026-02-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_147",
+    "as_of": "2026-02-21"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_552",
+     "delivery_553",
+     "delivery_554"
+    ],
+    "as_of": "2026-02-21"
+   },
+   "returned": [
+    "ab-test_244"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_150",
+   "scope": {
+    "scope_id": "scope_146"
+   },
+   "spend_usd": 484.32,
+   "qualifying_outcomes": 156,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 3.1,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "value": 6.84,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    40,
+    585
+   ],
+   "_deliveries": [
+    "delivery_553"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1162"
+   ],
+   "_secondary_reports": [
+    "secondary-report_643"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_24",
+   "scope": {
+    "scope_id": "scope_146"
+   },
+   "spend_usd": 484.32,
+   "qualifying_outcomes": 72,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 6.73,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "value": 7.45,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    28,
+    376
+   ],
+   "_deliveries": [
+    "delivery_552"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1160"
+   ],
+   "_secondary_reports": [
+    "secondary-report_642"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_150",
+   "scope_id": "scope_146",
+   "funded": 140,
+   "reason": "funded in rank order; scope cap 140",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_24",
+   "scope_id": "scope_146",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_244",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "added opening line “Find out who owns each API before your next platform review.”",
+    "The CTA changed from “Download” to “Learn More”"
+   ],
+   "held_fixed": [
+    "audience eligibility",
+    "platform",
+    "placement",
+    "delivery dates",
+    "media asset",
+    "offer",
+    "original body copy",
+    "total arm spend"
+   ],
+   "finding": "arm_01 (ad_24): $6.73 per outcome (72 outcomes on $484.32); failed_guide_delivery_rate 7.45% (28/376), meets the <= 8% limit. arm_02 (ad_150): $3.1 per outcome (156 outcomes on $484.32); failed_guide_delivery_rate 6.84% (40/585), meets the <= 8% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. More than one element differs (or the change must be verified from the creative), so the result compares the full ads rather than crediting a single element.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_24",
+     "deliveries": [
+      "delivery_552"
+     ],
+     "spend_usd": 484.32,
+     "qualifying_outcomes": 72,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 6.73,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "failed_guide_delivery_rate",
+      "value": 7.45,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 8,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_150",
+     "deliveries": [
+      "delivery_553"
+     ],
+     "spend_usd": 484.32,
+     "qualifying_outcomes": 156,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 3.1,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "failed_guide_delivery_rate",
+      "value": 6.84,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 8,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": false,
+   "_change_text": "Added an opening line to the existing ad copy. The CTA changed from “Download” to “Learn More”.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_24",
+     "deliveries": [
+      "delivery_552"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 484.32,
+      "qualifying_outcomes": 72,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 6.73,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "failed_guide_delivery_rate",
+       "value": 7.45,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 8,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       28,
+       376
+      ],
+      "_deliveries": [
+       "delivery_552"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1160"
+      ],
+      "_secondary_reports": [
+       "secondary-report_642"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_150",
+     "deliveries": [
+      "delivery_553"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 484.32,
+      "qualifying_outcomes": 156,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 3.1,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "failed_guide_delivery_rate",
+       "value": 6.84,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 8,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       40,
+       585
+      ],
+      "_deliveries": [
+       "delivery_553"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1162"
+      ],
+      "_secondary_reports": [
+       "secondary-report_643"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_150",
+     "element": "opening line and CTA",
+     "proposed_change": "Maintain the combination of the added opening line and the 'Learn More' CTA used in ad_150.",
+     "reference": null,
+     "reason": "Completed test ab-test_244 modified multiple elements simultaneously, so we cannot claim a single creative edit caused the improvement, but ad_150 is the winning full variant.",
+     "source_id": "ad_150"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_244",
+     "varied": [
+      "added opening line “Find out who owns each API before your next platform review.”",
+      "The CTA changed from “Download” to “Learn More”"
+     ],
+     "what_changed": "More than one element differs, so we cannot credit a single creative edit for the improvement; the test compares the full ads."
+    }
+   ],
+   "rationale": "The plan allocates the $140 budget entirely to ad_150 within scope_146 to optimize the cost_per_outcome objective, while ad_24 is unfunded due to the scope cap. Completed test ab-test_244 shows that arm_02 (ad_150) achieved $3.10 per outcome with a 6.84% failed_guide_delivery_rate, meeting the <= 8% limit. Meanwhile, arm_01 (ad_24) yielded $6.73 per outcome with a 7.45% failed_guide_delivery_rate. Because multiple elements changed between the two arms, a single creative edit cannot be credited. Evidence isolating a single change would alter this conclusion.",
+   "evidence": [
+    {
+     "source_id": "ab-test_244",
+     "detail": "Completed test ab-test_244 recorded multiple changes and found arm_02 (ad_150) at $3.10 per outcome and 6.84% failed guide delivery rate, outperforming arm_01 (ad_24) at $6.73 per outcome and 7.45% failed guide delivery rate."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_150",
+   "scope": {
+    "scope_id": "scope_146"
+   },
+   "allocation_usd": 140
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

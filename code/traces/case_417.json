@@ -1,0 +1,321 @@
+{
+ "case_id": "case_417",
+ "as_of": "2026-02-22",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_05"
+   },
+   "returned": [
+    "campaign_05"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_417"
+   },
+   "returned": [
+    "scope_540",
+    "scope_541"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_05"
+   },
+   "returned": [
+    "ad_149",
+    "ad_150",
+    "ad_210",
+    "ad_211",
+    "ad_24",
+    "ad_25",
+    "ad_26",
+    "ad_27"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_540",
+     "scope_541"
+    ]
+   },
+   "returned": [
+    "delivery_1136",
+    "delivery_1137",
+    "delivery_1138"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1136",
+    "as_of": "2026-02-22"
+   },
+   "returned": [
+    "outcome-report_2367",
+    "outcome-report_2368"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1136",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-02-22"
+   },
+   "returned": [
+    "secondary-report_1205"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1136",
+    "as_of": "2026-02-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1137",
+    "as_of": "2026-02-22"
+   },
+   "returned": [
+    "outcome-report_2369",
+    "outcome-report_2370"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1137",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-02-22"
+   },
+   "returned": [
+    "secondary-report_1206"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1137",
+    "as_of": "2026-02-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1138",
+    "as_of": "2026-02-22"
+   },
+   "returned": [
+    "outcome-report_2371",
+    "outcome-report_2372"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1138",
+    "metric": "failed_guide_delivery_rate",
+    "as_of": "2026-02-22"
+   },
+   "returned": [
+    "secondary-report_1207"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1138",
+    "as_of": "2026-02-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_540",
+    "as_of": "2026-02-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_541",
+    "as_of": "2026-02-22"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1136",
+     "delivery_1137",
+     "delivery_1138"
+    ],
+    "as_of": "2026-02-22"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_24",
+   "scope": {
+    "scope_id": "scope_540"
+   },
+   "spend_usd": 335.84,
+   "qualifying_outcomes": 84,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "value": 8,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    20,
+    250
+   ],
+   "_deliveries": [
+    "delivery_1136"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2368"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1205"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_25",
+   "scope": {
+    "scope_id": "scope_540"
+   },
+   "spend_usd": 335.84,
+   "qualifying_outcomes": 64,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.25,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "value": 6,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    9,
+    150
+   ],
+   "_deliveries": [
+    "delivery_1137"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2370"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1206"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_24",
+   "scope_id": "scope_540",
+   "funded": 140,
+   "reason": "funded in rank order; no scope cap",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_25",
+   "scope_id": "scope_540",
+   "funded": 0,
+   "reason": "budget exhausted"
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_24",
+     "element": "ad_copy",
+     "proposed_change": "Keep the headline focusing on teams building the same API twice and improving API ownership and governance.",
+     "reference": "Teams building the same API twice? Download Postman's platform engineering guide for ways to improve API ownership and governance.",
+     "reason": "Ad_24 successfully meets the objective with a cost per outcome of 4 USD while keeping the failed guide delivery rate at 8 percent, exactly within the 8 percent limit.",
+     "source_id": "ad_24"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates the entire budget of 140 USD to ad_24 because it achieves a lower cost per outcome of 4 USD compared to ad_25 at 5.25 USD. Both ads meet the secondary limit of an 8 percent failed guide delivery rate, with ad_24 hitting exactly 8 percent and ad_25 hitting 6 percent. Ad_25 was skipped because the budget was exhausted by ad_24. This plan serves the cost per outcome objective effectively within the specified budget and secondary limits.",
+   "evidence": [
+    {
+     "source_id": "ad_24",
+     "detail": "Cost per outcome is 4 USD with a failed guide delivery rate of 8 percent."
+    },
+    {
+     "source_id": "ad_25",
+     "detail": "Cost per outcome is 5.25 USD with a failed guide delivery rate of 6 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_24",
+   "scope": {
+    "scope_id": "scope_540"
+   },
+   "allocation_usd": 140
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

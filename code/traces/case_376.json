@@ -1,0 +1,731 @@
+{
+ "case_id": "case_376",
+ "as_of": "2026-10-23",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_23"
+   },
+   "returned": [
+    "campaign_23"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_376"
+   },
+   "returned": [
+    "scope_1263",
+    "scope_1264"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_23"
+   },
+   "returned": [
+    "ad_107",
+    "ad_108",
+    "ad_111",
+    "ad_112",
+    "ad_177",
+    "ad_178",
+    "ad_191",
+    "ad_204",
+    "ad_205",
+    "ad_109",
+    "ad_110"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_1263",
+     "scope_1264"
+    ]
+   },
+   "returned": [
+    "delivery_2212",
+    "delivery_2213",
+    "delivery_2214"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": [
+     "ad_109",
+     "ad_110"
+    ]
+   },
+   "returned": [
+    "delivery_2057",
+    "delivery_2159",
+    "delivery_742",
+    "delivery_743",
+    "delivery_744",
+    "delivery_745"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2212",
+    "as_of": "2026-10-23"
+   },
+   "returned": [
+    "outcome-report_4648",
+    "outcome-report_5242"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2212",
+    "metric": "live_mode_misrouting_rate",
+    "as_of": "2026-10-23"
+   },
+   "returned": [
+    "secondary-report_2242"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2212",
+    "as_of": "2026-10-23"
+   },
+   "returned": [
+    "video-segment_582",
+    "video-segment_583",
+    "video-segment_584"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2213",
+    "as_of": "2026-10-23"
+   },
+   "returned": [
+    "outcome-report_4650",
+    "outcome-report_5243"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2213",
+    "metric": "live_mode_misrouting_rate",
+    "as_of": "2026-10-23"
+   },
+   "returned": [
+    "secondary-report_2243"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2213",
+    "as_of": "2026-10-23"
+   },
+   "returned": [
+    "video-segment_579",
+    "video-segment_580",
+    "video-segment_581"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2214",
+    "as_of": "2026-10-23"
+   },
+   "returned": [
+    "outcome-report_4652",
+    "outcome-report_4653"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2214",
+    "metric": "live_mode_misrouting_rate",
+    "as_of": "2026-10-23"
+   },
+   "returned": [
+    "secondary-report_2244"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2214",
+    "as_of": "2026-10-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2057",
+    "as_of": "2026-10-23"
+   },
+   "returned": [
+    "outcome-report_4322",
+    "outcome-report_4323"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2057",
+    "metric": "live_mode_misrouting_rate",
+    "as_of": "2026-10-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2057",
+    "as_of": "2026-10-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2159",
+    "as_of": "2026-10-23"
+   },
+   "returned": [
+    "outcome-report_4535",
+    "outcome-report_4536"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2159",
+    "metric": "live_mode_misrouting_rate",
+    "as_of": "2026-10-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2159",
+    "as_of": "2026-10-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_742",
+    "as_of": "2026-10-23"
+   },
+   "returned": [
+    "outcome-report_1085",
+    "outcome-report_1086"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_742",
+    "metric": "live_mode_misrouting_rate",
+    "as_of": "2026-10-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_742",
+    "as_of": "2026-10-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_743",
+    "as_of": "2026-10-23"
+   },
+   "returned": [
+    "outcome-report_1087",
+    "outcome-report_1088"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_743",
+    "metric": "live_mode_misrouting_rate",
+    "as_of": "2026-10-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_743",
+    "as_of": "2026-10-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_744",
+    "as_of": "2026-10-23"
+   },
+   "returned": [
+    "outcome-report_1089",
+    "outcome-report_1090"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_744",
+    "metric": "live_mode_misrouting_rate",
+    "as_of": "2026-10-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_744",
+    "as_of": "2026-10-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_745",
+    "as_of": "2026-10-23"
+   },
+   "returned": [
+    "outcome-report_1091",
+    "outcome-report_1092"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_745",
+    "metric": "live_mode_misrouting_rate",
+    "as_of": "2026-10-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_745",
+    "as_of": "2026-10-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1263",
+    "as_of": "2026-10-23"
+   },
+   "returned": [
+    "ad-limit_844",
+    "ad-limit_843"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_1264",
+    "as_of": "2026-10-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_2212",
+     "delivery_2213",
+     "delivery_2214",
+     "delivery_2057",
+     "delivery_2159",
+     "delivery_742",
+     "delivery_743",
+     "delivery_744",
+     "delivery_745"
+    ],
+    "as_of": "2026-10-23"
+   },
+   "returned": [
+    "ab-test_376"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_204",
+   "scope": {
+    "scope_id": "scope_1263"
+   },
+   "spend_usd": 362.2,
+   "qualifying_outcomes": 34,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 10.65,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "live_mode_misrouting_rate",
+    "value": 0,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 2,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    0,
+    275
+   ],
+   "_deliveries": [
+    "delivery_2213"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5243"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2243"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_205",
+   "scope": {
+    "scope_id": "scope_1263"
+   },
+   "spend_usd": 362.2,
+   "qualifying_outcomes": 46,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 7.87,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "live_mode_misrouting_rate",
+    "value": 0,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 2,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    0,
+    220
+   ],
+   "_deliveries": [
+    "delivery_2212"
+   ],
+   "_outcome_reports": [
+    "outcome-report_5242"
+   ],
+   "_secondary_reports": [
+    "secondary-report_2242"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_205",
+   "scope_id": "scope_1263",
+   "funded": 140,
+   "reason": "funded in rank order; scope cap 140, ad limit ad-limit_843 140",
+   "limit_id": "ad-limit_843"
+  },
+  {
+   "ad_variant_id": "ad_204",
+   "scope_id": "scope_1263",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_376",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "The planned comparison changed the presentation",
+    "The traffic handoff also reports a CTA difference"
+   ],
+   "held_fixed": [
+    "eligible randomized audience",
+    "placement",
+    "delivery dates",
+    "qualifying cohort",
+    "Offer",
+    "destination"
+   ],
+   "finding": "arm_01 (ad_204): $10.65 per outcome (34 outcomes on $362.2); live_mode_misrouting_rate 0% (0/275), meets the <= 2% limit. arm_02 (ad_205): $7.87 per outcome (46 outcomes on $362.2); live_mode_misrouting_rate 0% (0/220), meets the <= 2% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. More than one element differs (or the change must be verified from the creative), so the result compares the full ads rather than crediting a single element.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_204",
+     "deliveries": [
+      "delivery_2213"
+     ],
+     "spend_usd": 362.2,
+     "qualifying_outcomes": 34,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 10.65,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "live_mode_misrouting_rate",
+      "value": 0,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 2,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_205",
+     "deliveries": [
+      "delivery_2212"
+     ],
+     "spend_usd": 362.2,
+     "qualifying_outcomes": 46,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 7.87,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "live_mode_misrouting_rate",
+      "value": 0,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 2,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": false,
+   "_change_text": "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_204",
+     "deliveries": [
+      "delivery_2213"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 362.2,
+      "qualifying_outcomes": 34,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 10.65,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "live_mode_misrouting_rate",
+       "value": 0,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 2,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       0,
+       275
+      ],
+      "_deliveries": [
+       "delivery_2213"
+      ],
+      "_outcome_reports": [
+       "outcome-report_5243"
+      ],
+      "_secondary_reports": [
+       "secondary-report_2243"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_205",
+     "deliveries": [
+      "delivery_2212"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 362.2,
+      "qualifying_outcomes": 46,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 7.87,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "live_mode_misrouting_rate",
+       "value": 0,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 2,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       0,
+       220
+      ],
+      "_deliveries": [
+       "delivery_2212"
+      ],
+      "_outcome_reports": [
+       "outcome-report_5242"
+      ],
+      "_secondary_reports": [
+       "secondary-report_2242"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  },
+  {
+   "status": "proposed",
+   "comparison_id": null,
+   "arms": [
+    "current ad_205 copy line",
+    "ad_205 with the edited copy line"
+   ],
+   "varied": [
+    "copy line"
+   ],
+   "held_fixed": [
+    "US Eastern audience",
+    "placement",
+    "CTA",
+    "offer",
+    "delivery dates",
+    "spend per arm"
+   ],
+   "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and live mode misrouting rate stays at or below 2% once both arms settle; otherwise keep the current copy line.",
+   "_base": [
+    "ad_205",
+    "scope_1263"
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_205",
+     "element": "copy line",
+     "proposed_change": "Edit the copy line to highlight test-mode checkout clearly based on the best-engaging segment.",
+     "reference": "00:24.4–00:25.8",
+     "reason": "Segment video-segment_584 shows peak retention at 88.7% and strong engagement, making it ideal for refining the callout.",
+     "source_id": "video-segment_584"
+    }
+   ],
+   "proposal": {
+    "arms": [
+     "current ad_205 copy line",
+     "ad_205 with the edited copy line"
+    ],
+    "varied": [
+     "copy line"
+    ],
+    "held_fixed": [
+     "US Eastern audience",
+     "placement",
+     "CTA",
+     "offer",
+     "delivery dates",
+     "spend per arm"
+    ],
+    "decision_rule": "Split the eligible audience at random. Switch to the edit if it lowers cost per qualifying outcome and live mode misrouting rate stays at or below 2% once both arms settle; otherwise keep the current copy line."
+   },
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_376",
+     "varied": [
+      "presentation",
+      "CTA"
+     ],
+     "what_changed": "The planned comparison changed the presentation. The traffic handoff also reports a CTA difference."
+    }
+   ],
+   "rationale": "The plan allocates $140 to ad_205 because it achieved a lower cost per outcome of $7.87 compared to ad_204 at $10.65, while maintaining a 0% live_mode_misrouting_rate well below the 2% limit. Unfunded options like ad_204 were skipped as scope caps were already reached and performance was inferior. Evidence showing higher conversion efficiency for ad_205 supports this allocation. New evidence showing changes in misrouting rates above 2% or shifts in primary metric costs would change the plan.",
+   "evidence": [
+    {
+     "source_id": "video-segment_584",
+     "detail": "Retained 88.7% of playbacks with 0.52 CTA clicks per 100 starts between 00:24.4 and 00:25.8."
+    },
+    {
+     "source_id": "ad_205",
+     "detail": "Achieved 46 qualifying outcomes on $362.2 spend at a cost per outcome of $7.87 and 0% live_mode_misrouting_rate."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_205",
+   "scope": {
+    "scope_id": "scope_1263"
+   },
+   "allocation_usd": 140
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

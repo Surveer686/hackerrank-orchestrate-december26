@@ -1,0 +1,329 @@
+{
+ "case_id": "case_60",
+ "as_of": "2026-05-23",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_16"
+   },
+   "returned": [
+    "campaign_16"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_60"
+   },
+   "returned": [
+    "scope_342",
+    "scope_343",
+    "scope_344"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_16"
+   },
+   "returned": [
+    "ad_167",
+    "ad_188",
+    "ad_71",
+    "ad_72",
+    "ad_73",
+    "ad_74"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_342",
+     "scope_343",
+     "scope_344"
+    ]
+   },
+   "returned": [
+    "delivery_834",
+    "delivery_835",
+    "delivery_836"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_834",
+    "as_of": "2026-05-23"
+   },
+   "returned": [
+    "outcome-report_1672",
+    "outcome-report_1673"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_834",
+    "metric": "invalid_campaign_code_rate",
+    "as_of": "2026-05-23"
+   },
+   "returned": [
+    "secondary-report_903"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_834",
+    "as_of": "2026-05-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_835",
+    "as_of": "2026-05-23"
+   },
+   "returned": [
+    "outcome-report_1674",
+    "outcome-report_1675"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_835",
+    "metric": "invalid_campaign_code_rate",
+    "as_of": "2026-05-23"
+   },
+   "returned": [
+    "secondary-report_904"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_835",
+    "as_of": "2026-05-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_836",
+    "as_of": "2026-05-23"
+   },
+   "returned": [
+    "outcome-report_1676",
+    "outcome-report_1677"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_836",
+    "metric": "invalid_campaign_code_rate",
+    "as_of": "2026-05-23"
+   },
+   "returned": [
+    "secondary-report_905"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_836",
+    "as_of": "2026-05-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_342",
+    "as_of": "2026-05-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_343",
+    "as_of": "2026-05-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_344",
+    "as_of": "2026-05-23"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_834",
+     "delivery_835",
+     "delivery_836"
+    ],
+    "as_of": "2026-05-23"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_72",
+   "scope": {
+    "scope_id": "scope_342"
+   },
+   "spend_usd": 373.48,
+   "qualifying_outcomes": 60,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 6.22,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_campaign_code_rate",
+    "value": 11,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": false
+   },
+   "_secondary_counts": [
+    44,
+    400
+   ],
+   "_deliveries": [
+    "delivery_834"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1673"
+   ],
+   "_secondary_reports": [
+    "secondary-report_903"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_71",
+   "scope": {
+    "scope_id": "scope_343"
+   },
+   "spend_usd": 373.48,
+   "qualifying_outcomes": 40,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 9.34,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_campaign_code_rate",
+    "value": 8,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    32,
+    400
+   ],
+   "_deliveries": [
+    "delivery_835"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1675"
+   ],
+   "_secondary_reports": [
+    "secondary-report_904"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_72",
+   "scope_id": "scope_342",
+   "funded": 0,
+   "reason": "secondary 11% misses the <= 10% limit"
+  },
+  {
+   "ad_variant_id": "ad_71",
+   "scope_id": "scope_343",
+   "funded": 150,
+   "reason": "funded in rank order; scope cap 150",
+   "limit_id": null
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_71",
+     "element": "store address and visual details",
+     "proposed_change": "Keep the current storefront render and address text as it successfully maintains compliance with the secondary metric limit.",
+     "reference": "PLOT NO.-29,GUTTA NO-170,MAHAVEER NAGAR CIDCO WALUJ MAHANAGAR ,SAMBHAJINAGAR,MAHARASHTRA-431136",
+     "reason": "Ad 71 earns the next $150 budget because its invalid campaign-code rate of 8% meets the required <= 10% limit.",
+     "source_id": "ad_71"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates the entire $150 budget to ad_71 because it successfully satisfies the secondary metric constraint with an invalid campaign-code rate of 8%, which is below the 10% cap. Ad_72 was left unfunded with zero dollars because its invalid campaign-code rate of 11% violates the maximum allowable threshold of 10%. Although ad_72 achieved a lower cost per outcome of 6.22 USD compared to ad_71's 9.34 USD, the strict secondary limit rule correctly prevents its funding. New evidence showing ad_72 reducing its invalid code rate to 10% or below would be required to shift budget allocation to that variant.",
+   "evidence": [
+    {
+     "source_id": "ad_71",
+     "detail": "Invalid campaign-code rate is 8%, which meets the <= 10% limit requirement."
+    },
+    {
+     "source_id": "ad_72",
+     "detail": "Invalid campaign-code rate is 11%, which misses the <= 10% limit requirement."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_71",
+   "scope": {
+    "scope_id": "scope_343"
+   },
+   "allocation_usd": 150
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

@@ -1,0 +1,490 @@
+{
+ "case_id": "case_458",
+ "as_of": "2026-12-19",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_11"
+   },
+   "returned": [
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_458"
+   },
+   "returned": [
+    "scope_169",
+    "scope_170"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_11"
+   },
+   "returned": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_169",
+     "scope_170"
+    ]
+   },
+   "returned": [
+    "delivery_587",
+    "delivery_588",
+    "delivery_589"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_587",
+    "as_of": "2026-12-19"
+   },
+   "returned": [
+    "outcome-report_1229",
+    "outcome-report_1230"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_587",
+    "metric": "late_gift_delivery_rate",
+    "as_of": "2026-12-19"
+   },
+   "returned": [
+    "secondary-report_678"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_587",
+    "as_of": "2026-12-19"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_588",
+    "as_of": "2026-12-19"
+   },
+   "returned": [
+    "outcome-report_1231",
+    "outcome-report_1232"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_588",
+    "metric": "late_gift_delivery_rate",
+    "as_of": "2026-12-19"
+   },
+   "returned": [
+    "secondary-report_679"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_588",
+    "as_of": "2026-12-19"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_589",
+    "as_of": "2026-12-19"
+   },
+   "returned": [
+    "outcome-report_1233",
+    "outcome-report_1234"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_589",
+    "metric": "late_gift_delivery_rate",
+    "as_of": "2026-12-19"
+   },
+   "returned": [
+    "secondary-report_680"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_589",
+    "as_of": "2026-12-19"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_169",
+    "as_of": "2026-12-19"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_170",
+    "as_of": "2026-12-19"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_587",
+     "delivery_588",
+     "delivery_589"
+    ],
+    "as_of": "2026-12-19"
+   },
+   "returned": [
+    "ab-test_458"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_159",
+   "scope": {
+    "scope_id": "scope_169"
+   },
+   "spend_usd": 728.28,
+   "qualifying_outcomes": 161,
+   "primary": {
+    "name": "net_value",
+    "value": 3457.72,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "late_gift_delivery_rate",
+    "value": 7.08,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    48,
+    678
+   ],
+   "_deliveries": [
+    "delivery_588"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1232"
+   ],
+   "_secondary_reports": [
+    "secondary-report_679"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_50",
+   "scope": {
+    "scope_id": "scope_169"
+   },
+   "spend_usd": 728.28,
+   "qualifying_outcomes": 98,
+   "primary": {
+    "name": "net_value",
+    "value": 1819.72,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "late_gift_delivery_rate",
+    "value": 7.14,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    43,
+    602
+   ],
+   "_deliveries": [
+    "delivery_587"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1230"
+   ],
+   "_secondary_reports": [
+    "secondary-report_678"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_159",
+   "scope_id": "scope_169",
+   "funded": 125,
+   "reason": "funded in rank order; scope cap 125",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_50",
+   "scope_id": "scope_169",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_458",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "added opening line “Check when the Cozy Cottage playset can arrive before ordering.”"
+   ],
+   "held_fixed": [
+    "audience eligibility",
+    "platform",
+    "placement",
+    "delivery dates",
+    "media asset",
+    "offer",
+    "original body copy",
+    "CTA label",
+    "total arm spend"
+   ],
+   "finding": "arm_01 (ad_50): net value $1819.72 (98 outcomes on $728.28); late_gift_delivery_rate 7.14% (43/602), meets the <= 8% limit. arm_02 (ad_159): net value $3457.72 (161 outcomes on $728.28); late_gift_delivery_rate 7.08% (48/678), meets the <= 8% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. The comparison isolates this one change, so it can take the credit.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_50",
+     "deliveries": [
+      "delivery_587"
+     ],
+     "spend_usd": 728.28,
+     "qualifying_outcomes": 98,
+     "primary": {
+      "name": "net_value",
+      "value": 1819.72,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "late_gift_delivery_rate",
+      "value": 7.14,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 8,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_159",
+     "deliveries": [
+      "delivery_588"
+     ],
+     "spend_usd": 728.28,
+     "qualifying_outcomes": 161,
+     "primary": {
+      "name": "net_value",
+      "value": 3457.72,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "late_gift_delivery_rate",
+      "value": 7.08,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 8,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": true,
+   "_change_text": "Added an opening line to the existing ad copy.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_50",
+     "deliveries": [
+      "delivery_587"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 728.28,
+      "qualifying_outcomes": 98,
+      "primary": {
+       "name": "net_value",
+       "value": 1819.72,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "late_gift_delivery_rate",
+       "value": 7.14,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 8,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       43,
+       602
+      ],
+      "_deliveries": [
+       "delivery_587"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1230"
+      ],
+      "_secondary_reports": [
+       "secondary-report_678"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_159",
+     "deliveries": [
+      "delivery_588"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 728.28,
+      "qualifying_outcomes": 161,
+      "primary": {
+       "name": "net_value",
+       "value": 3457.72,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "late_gift_delivery_rate",
+       "value": 7.08,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 8,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       48,
+       678
+      ],
+      "_deliveries": [
+       "delivery_588"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1232"
+      ],
+      "_secondary_reports": [
+       "secondary-report_679"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_159",
+     "element": "copy",
+     "proposed_change": "Keep the opening line added in ad_159: \"Check when the Cozy Cottage playset can arrive before ordering.\"",
+     "reference": "Check when the Cozy Cottage playset can arrive before ordering.",
+     "reason": "Ad_159 outperforms ad_50 in net value ($3457.72 vs $1819.72) while staying well within the secondary limit of 8% for late gift delivery rate.",
+     "source_id": "ad_159"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_458",
+     "varied": [
+      "added opening line ‘Check when the Cozy Cottage playset can arrive before ordering.’"
+     ],
+     "what_changed": "Arm 02 (ad_159) includes the added opening line \"Check when the Cozy Cottage playset can arrive before ordering.\", whereas Arm 01 (ad_50) uses only the original body copy."
+    }
+   ],
+   "rationale": "The plan allocates 125 USD to ad_159 because it successfully generated 3457.72 USD in net value with a 7.08% late gift delivery rate, satisfying the secondary limit of <= 8%. Ad_50 was skipped as a funded option due to scope cap already used and lower performance ($1819.72 net value). The completed test isolated the opening copy addition, attributing the performance lift directly to it. Evidence showing higher net contribution from retained playsets under ad_159 supports this allocation.",
+   "evidence": [
+    {
+     "source_id": "ad_159",
+     "detail": "Achieved net value of $3457.72 with 161 qualifying outcomes and a late_gift_delivery_rate of 7.08%."
+    },
+    {
+     "source_id": "ad_50",
+     "detail": "Achieved net value of $1819.72 with 98 qualifying outcomes and a late_gift_delivery_rate of 7.14%."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_159",
+   "scope": {
+    "scope_id": "scope_169"
+   },
+   "allocation_usd": 125
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

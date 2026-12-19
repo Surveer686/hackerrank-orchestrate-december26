@@ -1,0 +1,567 @@
+{
+ "case_id": "case_256",
+ "as_of": "2026-11-18",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_19"
+   },
+   "returned": [
+    "campaign_19"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_256"
+   },
+   "returned": [
+    "scope_800",
+    "scope_801"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_19"
+   },
+   "returned": [
+    "ad_171",
+    "ad_172",
+    "ad_189",
+    "ad_190",
+    "ad_216",
+    "ad_217",
+    "ad_85",
+    "ad_86",
+    "ad_87",
+    "ad_89",
+    "ad_90",
+    "ad_88",
+    "ad_91"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_800",
+     "scope_801"
+    ]
+   },
+   "returned": [
+    "delivery_1545",
+    "delivery_1546",
+    "delivery_1547"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": [
+     "ad_88",
+     "ad_91"
+    ]
+   },
+   "returned": [
+    "delivery_1984",
+    "delivery_2187",
+    "delivery_734",
+    "delivery_735",
+    "delivery_736",
+    "delivery_737"
+   ]
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1545",
+    "as_of": "2026-11-18"
+   },
+   "returned": [
+    "outcome-report_3247",
+    "outcome-report_3248"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1545",
+    "metric": "first_order_delivery_failure_rate",
+    "as_of": "2026-11-18"
+   },
+   "returned": [
+    "secondary-report_1614"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1545",
+    "as_of": "2026-11-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1546",
+    "as_of": "2026-11-18"
+   },
+   "returned": [
+    "outcome-report_3249",
+    "outcome-report_3250",
+    "outcome-report_3253"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1546",
+    "metric": "first_order_delivery_failure_rate",
+    "as_of": "2026-11-18"
+   },
+   "returned": [
+    "secondary-report_1615"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1546",
+    "as_of": "2026-11-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1547",
+    "as_of": "2026-11-18"
+   },
+   "returned": [
+    "outcome-report_3251",
+    "outcome-report_3252"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1547",
+    "metric": "first_order_delivery_failure_rate",
+    "as_of": "2026-11-18"
+   },
+   "returned": [
+    "secondary-report_1616"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1547",
+    "as_of": "2026-11-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1984",
+    "as_of": "2026-11-18"
+   },
+   "returned": [
+    "outcome-report_4169",
+    "outcome-report_4170"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1984",
+    "metric": "first_order_delivery_failure_rate",
+    "as_of": "2026-11-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1984",
+    "as_of": "2026-11-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_2187",
+    "as_of": "2026-11-18"
+   },
+   "returned": [
+    "outcome-report_4595",
+    "outcome-report_4594"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_2187",
+    "metric": "first_order_delivery_failure_rate",
+    "as_of": "2026-11-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_2187",
+    "as_of": "2026-11-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_734",
+    "as_of": "2026-11-18"
+   },
+   "returned": [
+    "outcome-report_1070",
+    "outcome-report_1069"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_734",
+    "metric": "first_order_delivery_failure_rate",
+    "as_of": "2026-11-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_734",
+    "as_of": "2026-11-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_735",
+    "as_of": "2026-11-18"
+   },
+   "returned": [
+    "outcome-report_1072",
+    "outcome-report_1071"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_735",
+    "metric": "first_order_delivery_failure_rate",
+    "as_of": "2026-11-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_735",
+    "as_of": "2026-11-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_736",
+    "as_of": "2026-11-18"
+   },
+   "returned": [
+    "outcome-report_1074",
+    "outcome-report_1073"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_736",
+    "metric": "first_order_delivery_failure_rate",
+    "as_of": "2026-11-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_736",
+    "as_of": "2026-11-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_737",
+    "as_of": "2026-11-18"
+   },
+   "returned": [
+    "outcome-report_1076",
+    "outcome-report_1075"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_737",
+    "metric": "first_order_delivery_failure_rate",
+    "as_of": "2026-11-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_737",
+    "as_of": "2026-11-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_800",
+    "as_of": "2026-11-18"
+   },
+   "returned": [
+    "ad-limit_231",
+    "ad-limit_230"
+   ]
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_801",
+    "as_of": "2026-11-18"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1545",
+     "delivery_1546",
+     "delivery_1547",
+     "delivery_1984",
+     "delivery_2187",
+     "delivery_734",
+     "delivery_735",
+     "delivery_736",
+     "delivery_737"
+    ],
+    "as_of": "2026-11-18"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_85",
+   "scope": {
+    "scope_id": "scope_800"
+   },
+   "spend_usd": 1027.56,
+   "qualifying_outcomes": 180,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.71,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_order_delivery_failure_rate",
+    "value": 7.65,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    156,
+    2040
+   ],
+   "_deliveries": [
+    "delivery_1546"
+   ],
+   "_outcome_reports": [
+    "outcome-report_3250"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1615"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_86",
+   "scope": {
+    "scope_id": "scope_800"
+   },
+   "spend_usd": 1027.56,
+   "qualifying_outcomes": 252,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 4.08,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_order_delivery_failure_rate",
+    "value": 7.14,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    120,
+    1680
+   ],
+   "_deliveries": [
+    "delivery_1545"
+   ],
+   "_outcome_reports": [
+    "outcome-report_3248"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1614"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_86",
+   "scope": {
+    "scope_id": "scope_801"
+   },
+   "spend_usd": 1091.88,
+   "qualifying_outcomes": 144,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 7.58,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_order_delivery_failure_rate",
+    "value": 7.41,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    72,
+    972
+   ],
+   "_deliveries": [
+    "delivery_1547"
+   ],
+   "_outcome_reports": [
+    "outcome-report_3252"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1616"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_86",
+   "scope_id": "scope_800",
+   "funded": 60,
+   "reason": "funded in rank order; scope cap 60, ad limit ad-limit_230 60",
+   "limit_id": "ad-limit_230"
+  },
+  {
+   "ad_variant_id": "ad_85",
+   "scope_id": "scope_800",
+   "funded": 0,
+   "reason": "scope cap already used"
+  },
+  {
+   "ad_variant_id": "ad_86",
+   "scope_id": "scope_801",
+   "funded": 35,
+   "reason": "funded in rank order; scope cap 35",
+   "limit_id": null
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_86",
+     "element": "visual",
+     "proposed_change": "Keep the red circular plastic fitness disc image on a plain white background with textured foot outlines and grey magnetic nodes.",
+     "reference": "media/flipkart/pet-accessory-first-order-4829636330599991.jpg",
+     "reason": "Ad 86 delivered confirmed positive results across scope_800 and scope_801 meeting all secondary limit requirements.",
+     "source_id": "ad_86"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "The plan allocates 60 USD to ad_86 in scope_800 and 35 USD to ad_86 in scope_801, utilizing the approved markets and available room while leaving 25 USD unallocated. Ad_85 was skipped because scope_800 cap was already used. The secondary limit for first_order_delivery_failure_rate is 10 percent, and ad_86 satisfies this with rates of 7.14 percent and 7.41 percent respectively. Evidence is derived strictly from confirmed placement metrics in the provided facts.",
+   "evidence": [
+    {
+     "source_id": "ad_86",
+     "detail": "Ad 86 in scope_800 generated 252 qualifying outcomes with a cost per outcome of 4.08 USD and a delivery failure rate of 7.14 percent."
+    },
+    {
+     "source_id": "ad_86",
+     "detail": "Ad 86 in scope_801 generated 144 qualifying outcomes with a cost per outcome of 7.58 USD and a delivery failure rate of 7.41 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_86",
+   "scope": {
+    "scope_id": "scope_800"
+   },
+   "allocation_usd": 60
+  },
+  {
+   "ad_variant_id": "ad_86",
+   "scope": {
+    "scope_id": "scope_801"
+   },
+   "allocation_usd": 35
+  }
+ ],
+ "unallocated_budget_usd": 25
+}

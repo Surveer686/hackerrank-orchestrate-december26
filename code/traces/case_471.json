@@ -1,0 +1,487 @@
+{
+ "case_id": "case_471",
+ "as_of": "2026-05-16",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_07"
+   },
+   "returned": [
+    "campaign_07"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_471"
+   },
+   "returned": [
+    "scope_152",
+    "scope_153"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_07"
+   },
+   "returned": [
+    "ad_153",
+    "ad_32",
+    "ad_33",
+    "ad_34",
+    "ad_35",
+    "ad_36"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_152",
+     "scope_153"
+    ]
+   },
+   "returned": [
+    "delivery_561",
+    "delivery_562",
+    "delivery_563"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_561",
+    "as_of": "2026-05-16"
+   },
+   "returned": [
+    "outcome-report_1177",
+    "outcome-report_1178"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_561",
+    "metric": "eligible_case_return_rate",
+    "as_of": "2026-05-16"
+   },
+   "returned": [
+    "secondary-report_651"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_561",
+    "as_of": "2026-05-16"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_562",
+    "as_of": "2026-05-16"
+   },
+   "returned": [
+    "outcome-report_1179",
+    "outcome-report_1180"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_562",
+    "metric": "eligible_case_return_rate",
+    "as_of": "2026-05-16"
+   },
+   "returned": [
+    "secondary-report_652"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_562",
+    "as_of": "2026-05-16"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_563",
+    "as_of": "2026-05-16"
+   },
+   "returned": [
+    "outcome-report_1181",
+    "outcome-report_1182"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_563",
+    "metric": "eligible_case_return_rate",
+    "as_of": "2026-05-16"
+   },
+   "returned": [
+    "secondary-report_653"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_563",
+    "as_of": "2026-05-16"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_152",
+    "as_of": "2026-05-16"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_153",
+    "as_of": "2026-05-16"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_561",
+     "delivery_562",
+     "delivery_563"
+    ],
+    "as_of": "2026-05-16"
+   },
+   "returned": [
+    "ab-test_471"
+   ]
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_153",
+   "scope": {
+    "scope_id": "scope_152"
+   },
+   "spend_usd": 981.6,
+   "qualifying_outcomes": 184,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 5.33,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_case_return_rate",
+    "value": 9.2,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    64,
+    696
+   ],
+   "_deliveries": [
+    "delivery_562"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1180"
+   ],
+   "_secondary_reports": [
+    "secondary-report_652"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_33",
+   "scope": {
+    "scope_id": "scope_152"
+   },
+   "spend_usd": 981.6,
+   "qualifying_outcomes": 112,
+   "primary": {
+    "name": "cost_per_outcome",
+    "value": 8.76,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_case_return_rate",
+    "value": 8.74,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 10,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    72,
+    824
+   ],
+   "_deliveries": [
+    "delivery_561"
+   ],
+   "_outcome_reports": [
+    "outcome-report_1178"
+   ],
+   "_secondary_reports": [
+    "secondary-report_651"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_153",
+   "scope_id": "scope_152",
+   "funded": 150,
+   "reason": "funded in rank order; scope cap 150",
+   "limit_id": null
+  },
+  {
+   "ad_variant_id": "ad_33",
+   "scope_id": "scope_152",
+   "funded": 0,
+   "reason": "scope cap already used"
+  }
+ ],
+ "comparisons": [
+  {
+   "status": "analyzed",
+   "comparison_id": "ab-test_471",
+   "arms": [
+    "arm_01",
+    "arm_02"
+   ],
+   "varied": [
+    "added opening line “Check your iPhone model before choosing a Stack Leatherette color.”"
+   ],
+   "held_fixed": [
+    "audience eligibility",
+    "platform",
+    "placement",
+    "delivery dates",
+    "media asset",
+    "offer",
+    "original body copy",
+    "CTA label",
+    "total arm spend"
+   ],
+   "finding": "arm_01 (ad_33): $8.76 per outcome (112 outcomes on $981.6); eligible_case_return_rate 8.74% (72/824), meets the <= 10% limit. arm_02 (ad_153): $5.33 per outcome (184 outcomes on $981.6); eligible_case_return_rate 9.2% (64/696), meets the <= 10% limit. arm_02 leads on the primary metric; arms meeting the secondary limit: arm_01, arm_02. The comparison isolates this one change, so it can take the credit.",
+   "arm_results": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_33",
+     "deliveries": [
+      "delivery_561"
+     ],
+     "spend_usd": 981.6,
+     "qualifying_outcomes": 112,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 8.76,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "eligible_case_return_rate",
+      "value": 8.74,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_153",
+     "deliveries": [
+      "delivery_562"
+     ],
+     "spend_usd": 981.6,
+     "qualifying_outcomes": 184,
+     "primary": {
+      "name": "cost_per_outcome",
+      "value": 5.33,
+      "unit": "USD",
+      "status": "confirmed"
+     },
+     "secondary": {
+      "name": "eligible_case_return_rate",
+      "value": 9.2,
+      "unit": "percent",
+      "status": "confirmed",
+      "operator": "<=",
+      "limit": 10,
+      "meets_limit": true
+     }
+    }
+   ],
+   "_isolated": true,
+   "_change_text": "Added an opening line to the existing ad copy.",
+   "_arm_metrics": [
+    {
+     "arm_id": "arm_01",
+     "ad_variant_id": "ad_33",
+     "deliveries": [
+      "delivery_561"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 981.6,
+      "qualifying_outcomes": 112,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 8.76,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "eligible_case_return_rate",
+       "value": 8.74,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       72,
+       824
+      ],
+      "_deliveries": [
+       "delivery_561"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1178"
+      ],
+      "_secondary_reports": [
+       "secondary-report_651"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    },
+    {
+     "arm_id": "arm_02",
+     "ad_variant_id": "ad_153",
+     "deliveries": [
+      "delivery_562"
+     ],
+     "excluded_deliveries": [],
+     "metrics": {
+      "spend_usd": 981.6,
+      "qualifying_outcomes": 184,
+      "primary": {
+       "name": "cost_per_outcome",
+       "value": 5.33,
+       "unit": "USD",
+       "status": "confirmed"
+      },
+      "secondary": {
+       "name": "eligible_case_return_rate",
+       "value": 9.2,
+       "unit": "percent",
+       "status": "confirmed",
+       "operator": "<=",
+       "limit": 10,
+       "meets_limit": true
+      },
+      "_secondary_counts": [
+       64,
+       696
+      ],
+      "_deliveries": [
+       "delivery_562"
+      ],
+      "_outcome_reports": [
+       "outcome-report_1180"
+      ],
+      "_secondary_reports": [
+       "secondary-report_652"
+      ],
+      "_settles_on": [],
+      "_primary_reason": null
+     }
+    }
+   ]
+  }
+ ],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_153",
+     "element": "ad copy",
+     "proposed_change": "Keep the opening line \"Check your iPhone model before choosing a Stack Leatherette color.\"",
+     "reference": "\"Check your iPhone model before choosing a Stack Leatherette color.\"",
+     "reason": "Ad_153 outperformed ad_33 with 184 qualifying outcomes at a cost of $5.33 per outcome while keeping the eligible case return rate at 9.2%, meeting the <= 10% limit.",
+     "source_id": "ad_153"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [
+    {
+     "comparison_id": "ab-test_471",
+     "varied": [
+      "added opening line “Check your iPhone model before choosing a Stack Leatherette color.”"
+     ],
+     "what_changed": "Arm_01 utilized ad_33 without the opening line, whereas arm_02 utilized ad_153 with the added opening line in the copy."
+    }
+   ],
+   "rationale": "The plan allocates the $150 budget to ad_153 because it achieved a superior cost per outcome of $5.33 compared to $8.76 for ad_33. Both variants satisfied the secondary eligible case return rate limit of 10%, with ad_153 at 9.2% and ad_33 at 8.74%. Ad_33 received $0 because the scope cap was already used. The team can apply the successful creative edit as validated by 184 qualifying outcomes. Evidence from the completed test supports maintaining this allocation.",
+   "evidence": [
+    {
+     "source_id": "ad_153",
+     "detail": "Generated 184 qualifying outcomes with a primary cost per outcome of $5.33 and a secondary eligible case return rate of 9.2%."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_153",
+   "scope": {
+    "scope_id": "scope_152"
+   },
+   "allocation_usd": 150
+  }
+ ],
+ "unallocated_budget_usd": 0
+}

@@ -1,0 +1,318 @@
+{
+ "case_id": "case_577",
+ "as_of": "2026-12-20",
+ "tool_calls": [
+  {
+   "tool": "get_brief",
+   "args": {
+    "campaign_id": "campaign_11"
+   },
+   "returned": [
+    "campaign_11"
+   ]
+  },
+  {
+   "tool": "get_scopes",
+   "args": {
+    "case_id": "case_577"
+   },
+   "returned": [
+    "scope_630",
+    "scope_631"
+   ]
+  },
+  {
+   "tool": "get_ads",
+   "args": {
+    "campaign_id": "campaign_11"
+   },
+   "returned": [
+    "ad_159",
+    "ad_50",
+    "ad_51",
+    "ad_52",
+    "ad_53"
+   ]
+  },
+  {
+   "tool": "get_deliveries",
+   "args": {
+    "scope_ids": [
+     "scope_630",
+     "scope_631"
+    ]
+   },
+   "returned": [
+    "delivery_1275",
+    "delivery_1276",
+    "delivery_1277"
+   ]
+  },
+  {
+   "tool": "get_peer_deliveries",
+   "args": {
+    "ad_ids": []
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1275",
+    "as_of": "2026-12-20"
+   },
+   "returned": [
+    "outcome-report_2678",
+    "outcome-report_2679"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1275",
+    "metric": "late_gift_delivery_rate",
+    "as_of": "2026-12-20"
+   },
+   "returned": [
+    "secondary-report_1344"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1275",
+    "as_of": "2026-12-20"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1276",
+    "as_of": "2026-12-20"
+   },
+   "returned": [
+    "outcome-report_2680",
+    "outcome-report_2681"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1276",
+    "metric": "late_gift_delivery_rate",
+    "as_of": "2026-12-20"
+   },
+   "returned": [
+    "secondary-report_1345"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1276",
+    "as_of": "2026-12-20"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_outcomes",
+   "args": {
+    "delivery_id": "delivery_1277",
+    "as_of": "2026-12-20"
+   },
+   "returned": [
+    "outcome-report_2682",
+    "outcome-report_2683"
+   ]
+  },
+  {
+   "tool": "get_secondary",
+   "args": {
+    "delivery_id": "delivery_1277",
+    "metric": "late_gift_delivery_rate",
+    "as_of": "2026-12-20"
+   },
+   "returned": [
+    "secondary-report_1346"
+   ]
+  },
+  {
+   "tool": "get_video_segments",
+   "args": {
+    "delivery_id": "delivery_1277",
+    "as_of": "2026-12-20"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_630",
+    "as_of": "2026-12-20"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ad_limits",
+   "args": {
+    "scope_id": "scope_631",
+    "as_of": "2026-12-20"
+   },
+   "returned": []
+  },
+  {
+   "tool": "get_ab_tests",
+   "args": {
+    "delivery_ids": [
+     "delivery_1275",
+     "delivery_1276",
+     "delivery_1277"
+    ],
+    "as_of": "2026-12-20"
+   },
+   "returned": []
+  }
+ ],
+ "question_rules": {
+  "min_outcomes": null,
+  "block_mode": false,
+  "require_positive_net": false,
+  "value_per_outcome": {}
+ },
+ "metrics": [
+  {
+   "ad_variant_id": "ad_50",
+   "scope": {
+    "scope_id": "scope_630"
+   },
+   "spend_usd": 1191.36,
+   "qualifying_outcomes": 228,
+   "primary": {
+    "name": "net_value",
+    "value": 4736.64,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "late_gift_delivery_rate",
+    "value": 9,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": false
+   },
+   "_secondary_counts": [
+    81,
+    900
+   ],
+   "_deliveries": [
+    "delivery_1275"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2679"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1344"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  },
+  {
+   "ad_variant_id": "ad_51",
+   "scope": {
+    "scope_id": "scope_630"
+   },
+   "spend_usd": 1191.36,
+   "qualifying_outcomes": 168,
+   "primary": {
+    "name": "net_value",
+    "value": 3176.64,
+    "unit": "USD",
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "late_gift_delivery_rate",
+    "value": 6,
+    "unit": "percent",
+    "status": "confirmed",
+    "operator": "<=",
+    "limit": 8,
+    "meets_limit": true
+   },
+   "_secondary_counts": [
+    72,
+    1200
+   ],
+   "_deliveries": [
+    "delivery_1276"
+   ],
+   "_outcome_reports": [
+    "outcome-report_2681"
+   ],
+   "_secondary_reports": [
+    "secondary-report_1345"
+   ],
+   "_settles_on": [],
+   "_primary_reason": null,
+   "_eligible": true
+  }
+ ],
+ "allocation_decisions": [
+  {
+   "ad_variant_id": "ad_50",
+   "scope_id": "scope_630",
+   "funded": 0,
+   "reason": "secondary 9% misses the <= 8% limit"
+  },
+  {
+   "ad_variant_id": "ad_51",
+   "scope_id": "scope_630",
+   "funded": 125,
+   "reason": "funded in rank order; scope cap 125",
+   "limit_id": null
+  }
+ ],
+ "comparisons": [],
+ "writer": {
+  "used": true,
+  "notes": [],
+  "output": {
+   "creative_recommendations": [
+    {
+     "ad_variant_id": "ad_51",
+     "element": "visuals",
+     "proposed_change": "Highlight the Red Roof Country Home Gift Set with festive holiday party scenes and young girl playing with the figurines.",
+     "reference": "00:02-00:08",
+     "reason": "This captures the core engagement showing the product in use.",
+     "source_id": "ad_51"
+    }
+   ],
+   "proposal": null,
+   "comparison_notes": [],
+   "rationale": "Ad 51 is funded for the next 125 USD because ad 50 misses the late gift delivery rate secondary limit of 8 percent, scoring 9 percent instead, while ad 51 successfully meets the limit with 6 percent. Unfunded options were skipped due to failing the secondary limit. Evidence showing ad 51 meets the secondary limit while delivering positive net value would change the plan if thresholds were adjusted.",
+   "evidence": [
+    {
+     "source_id": "ad_51",
+     "detail": "Ad variant ad_51 achieves a late gift delivery rate of 6 percent, meeting the <= 8 percent limit, with a net value of 3176.64 USD."
+    },
+    {
+     "source_id": "ad_50",
+     "detail": "Ad variant ad_50 misses the secondary limit with a late gift delivery rate of 9 percent."
+    }
+   ]
+  }
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_51",
+   "scope": {
+    "scope_id": "scope_630"
+   },
+   "allocation_usd": 125
+  }
+ ],
+ "unallocated_budget_usd": 0
+}
